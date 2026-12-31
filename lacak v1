@@ -1,0 +1,1570 @@
+====================================================================
+=== SNAPSHOT #1 | PLACE: 107709631459673 | GAME: 10797140027 | VER: 117 ===
+Waktu Client : 290.42
+Posisi Player: (1203.2, 502.7, 3998.2) | Attrs={CTE3_PLACED=true, CTE3_STARTED=true, CTE3_T_BODY=5.65, CTE3_T_GAME=2.21, CTE3_T_OPEN=6.1, CTE3_T_START=3.11, CTE3_WALLS=3.1, CTE3_WALLS_MISSING=7, Rank3=2}
+Char Meta    : Workspace.kimtan380
+
+[A] TOMBOL INTERAKSI 3D (ProximityPrompt & ClickDetector):
+  [Prompt] Workspace.CTE3HallLive.PhoneSpot.ProximityPrompt | Enabled=false Action="BICARA" Obj="" Hold=0.00 Dist=4209.8m Pos=(-58.6, 4.0, 13.0)
+
+[B] MODEL NPC / ANOMALI / ENTITY AKTIF (NON-PLAYER):
+  (Belum ada Model Humanoid/AnimController non-player di Workspace)
+
+[C] OBJEK & PART PENTING DEKAT PEMAIN (<= 75 STUD):
+  [  0.8m] [MeshPart] Workspace.CTE3Hands.Button Pos=(1202.6, 503.1, 3997.9) Size=(0.1, 0.1, 0.1) Trans=0.00 CanCollide=false | Attrs={Off=CF(0.0, -0.1, 0.2), Pivot=(0.0, -0.1, 0.1), live=true}
+  [  0.8m] [MeshPart] Workspace.CTE3Hands.charm1 Pos=(1202.4, 502.7, 3998.0) Size=(0.2, 0.2, 0.1) Trans=0.00 CanCollide=false | Attrs={Off=CF(0.0, -0.4, 0.0), live=true}
+  [  0.8m] [MeshPart] Workspace.CTE3Hands.Remote Pos=(1202.6, 503.0, 3997.9) Size=(0.4, 0.9, 0.1) Trans=0.00 CanCollide=false | Attrs={Off=CF(0.0, -0.2, 0.0), Pivot=(0.0, 0.0, 0.0), live=true}
+  [  0.8m] [MeshPart] Workspace.CTE3Hands.Thumb Pos=(1202.4, 503.0, 3998.0) Size=(0.2, 0.1, 0.2) Trans=0.00 CanCollide=false | Attrs={Off=CF(-0.5, -0.4, 0.3), Pivot=(-0.8, -0.4, 0.2), live=true}
+  [  0.9m] [MeshPart] Workspace.CTE3Hands.ArmL Pos=(1202.3, 502.6, 3998.0) Size=(0.8, 1.3, 1.0) Trans=0.00 CanCollide=false | Attrs={Off=CF(-0.7, -1.5, -0.0), Pivot=(0.0, 0.0, 0.0), live=true}
+  [  0.9m] [MeshPart] Workspace.CTE3Hands.Screen Pos=(1202.6, 503.3, 3997.9) Size=(0.2, 0.1, 0.0) Trans=0.00 CanCollide=false | Attrs={Off=CF(0.0, 0.3, 0.2), Pivot=(0.0, 0.3, 0.1), emissive=true, live=true, own=true}
+  [  0.9m] [MeshPart] Workspace.CTE3Hands.Lamp4 Pos=(1202.7, 503.4, 3997.9) Size=(0.1, 0.0, 0.0) Trans=1.00 CanCollide=false | Attrs={Off=CF(0.3, 0.6, 0.2), Pivot=(0.3, 0.6, 0.1), emissive=true, live=true}
+  [  0.9m] [MeshPart] Workspace.CTE3Hands.Lamp3 Pos=(1202.6, 503.4, 3997.9) Size=(0.1, 0.0, 0.0) Trans=1.00 CanCollide=false | Attrs={Off=CF(0.1, 0.6, 0.2), Pivot=(0.1, 0.6, 0.1), emissive=true, live=true}
+  [  1.0m] [MeshPart] Workspace.CTE3Hands.Lamp2 Pos=(1202.5, 503.4, 3997.9) Size=(0.1, 0.0, 0.0) Trans=0.00 CanCollide=false | Attrs={Off=CF(-0.1, 0.6, 0.2), Pivot=(-0.1, 0.6, 0.1), emissive=true, live=true}
+  [  1.0m] [MeshPart] Workspace.CTE3Hands.Lamp1 Pos=(1202.5, 503.4, 3997.9) Size=(0.1, 0.0, 0.0) Trans=0.00 CanCollide=false | Attrs={Off=CF(-0.3, 0.6, 0.2), Pivot=(-0.3, 0.6, 0.1), emissive=true, live=true}
+  [  1.3m] [MeshPart] Workspace.CTE3Hands.ThumbUp Pos=(1204.2, 502.3, 3997.5) Size=(0.1, 0.3, 0.2) Trans=1.00 CanCollide=false | Attrs={Off=CF(-0.2, 0.7, 0.3), Pivot=(-0.2, 0.4, 0.4), live=true}
+  [  1.7m] [MeshPart] Workspace.CTE3Hands.ArmR Pos=(1204.4, 501.7, 3997.6) Size=(0.5, 0.5, 1.4) Trans=0.00 CanCollide=false | Attrs={Off=CF(0.0, 0.0, 1.8), Pivot=(0.0, 0.0, 0.0), live=true}
+  [  3.8m] [MeshPart] Workspace.CTE3Ride.Cabin.HatchFloorR Pos=(1201.2, 499.9, 4000.0) Size=(2.5, 0.2, 5.0) Trans=0.00 CanCollide=false | Attrs={Off=CF(1.2, -0.1, 0.0), Pivot=(2.5, 0.0, 0.0), live=true}
+  [  4.6m] [MeshPart] Workspace.CTE3Ride.Cabin.ShellSides Pos=(1200.0, 505.5, 4000.0) Size=(20.9, 11.0, 20.0) Trans=0.00 CanCollide=false | Attrs={Off=CF(0.0, 5.5, 0.0), Pivot=(0.0, 0.0, 0.0)}
+  [  4.9m] [MeshPart] Workspace.CTE3Ride.Cabin.ShaftSegment Pos=(1200.0, 506.0, 4000.0) Size=(26.9, 12.0, 22.0) Trans=0.00 CanCollide=false | Attrs={Off=CF(0.0, 6.0, 0.0), Pivot=(0.0, 0.0, 0.0)}
+  [  5.2m] [Part] Workspace.CTE3Bays.Bay4.Floor Pos=(1200.0, 499.0, 4000.0) Size=(24.0, 2.0, 20.0) Trans=1.00 CanCollide=true
+  [  5.5m] [MeshPart] Workspace.CTE3Ride.Cabin.HatchFloorL Pos=(1198.8, 499.9, 4000.0) Size=(2.5, 0.2, 5.0) Trans=0.00 CanCollide=false | Attrs={Off=CF(-1.2, -0.1, 0.0), Pivot=(-2.5, 0.0, 0.0), live=true}
+  [  6.5m] [MeshPart] Workspace.CTE3Ride.H43 Pos=(1208.7, 502.9, 4001.4) Size=(2.7, 5.8, 1.9) Trans=0.00 CanCollide=false | Attrs={H=5.4, Off=CF(0.0, 2.9, -0.1)}
+  [  6.7m] [Model] Workspace.CTE3Bays.Bay4 Pos=(1200.0, 508.0, 4000.7)
+  [  6.7m] [MeshPart] Workspace.CTE3Ride.Cabin.ShellFloor Pos=(1200.0, 497.0, 4000.0) Size=(20.0, 6.0, 20.0) Trans=0.00 CanCollide=false | Attrs={Off=CF(0.0, -3.0, 0.0), Pivot=(0.0, 0.0, 0.0)}
+  [  7.5m] [MeshPart] Workspace.CTE3Ride.Cabin.BenchR Pos=(1208.9, 501.5, 4002.9) Size=(2.1, 3.0, 12.1) Trans=0.00 CanCollide=false | Attrs={Off=CF(8.9, 1.5, 2.8), Pivot=(8.9, 0.0, 2.8)}
+  [  7.8m] [MeshPart] Workspace.CTE3Ride.H97 Pos=(1208.1, 502.7, 4004.2) Size=(2.2, 5.5, 2.3) Trans=0.00 CanCollide=false | Attrs={H=5.4, Off=CF(-0.2, 2.7, 0.5)}
+  [  8.1m] [MeshPart] Workspace.CTE3Ride.Cabin.LatticeR Pos=(1210.1, 506.3, 4000.0) Size=(0.2, 6.0, 18.3) Trans=0.00 CanCollide=false | Attrs={Off=CF(10.1, 6.3, 0.0), Pivot=(10.2, 3.4, 0.0), live=true}
+  [  8.5m] [MeshPart] Workspace.CTE3Ride.Cabin.LampGlass Pos=(1200.0, 510.4, 3996.6) Size=(7.1, 0.8, 7.1) Trans=0.00 CanCollide=false | Attrs={Drawn="rbxassetid://139589070236907", Mask=0.6, Off=CF(0.0, 10.4, -3.4), Pivot=(0.0, 11.0, -3.4), emissive=true, live=true}
+  [  8.5m] [MeshPart] Workspace.CTE3Ride.Cabin.Duck Pos=(1206.6, 503.9, 3990.5) Size=(0.7, 0.8, 0.8) Trans=0.00 CanCollide=false | Attrs={Off=CF(0.0, 0.5, -0.0), Pivot=(0.0, 0.0, 0.0), live=true}
+  [  8.9m] [Part] Workspace.CTE3Bays.Bay4.Gate Pos=(1200.0, 504.3, 3990.0) Size=(9.0, 8.6, 1.2) Trans=1.00 CanCollide=true
+  [  9.0m] [MeshPart] Workspace.CTE3Ride.Cabin.Cake Pos=(1207.6, 503.9, 3990.5) Size=(0.7, 0.8, 0.7) Trans=0.00 CanCollide=false | Attrs={Off=CF(0.0, 0.4, 0.0), Pivot=(0.0, 0.0, 0.0), live=true}
+  [  9.0m] [MeshPart] Workspace.CTE3Ride.Cabin.ShellFront Pos=(1200.0, 505.5, 3990.2) Size=(20.2, 11.0, 1.7) Trans=0.00 CanCollide=false | Attrs={Off=CF(0.0, 5.5, -9.8), Pivot=(0.0, 0.0, 0.0)}
+  [  9.0m] [MeshPart] Workspace.CTE3Ride.Cabin.Shelf Pos=(1207.6, 504.0, 3990.5) Size=(3.2, 1.2, 0.9) Trans=0.00 CanCollide=false | Attrs={Off=CF(7.6, 4.0, -9.5), Pivot=(7.6, 3.5, -10.0)}
+  [  9.1m] [MeshPart] Workspace.CTE3Ride.Cabin.DoorR Pos=(1206.6, 504.3, 3989.9) Size=(4.5, 8.6, 0.4) Trans=0.00 CanCollide=false | Attrs={Off=CF(2.2, 4.3, -10.1), Pivot=(0.0, 0.0, -10.1), live=true}
+  [  9.3m] [MeshPart] Workspace.CTE3Ride.Cabin.LanternR_glass Pos=(1205.0, 508.3, 3991.0) Size=(0.6, 0.7, 0.5) Trans=0.00 CanCollide=false | Attrs={Drawn="rbxassetid://139589070236907", Mask=0.6, Off=CF(5.0, 8.3, -9.0), Pivot=(5.0, 9.2, -9.0), emissive=true, live=true}
+  [  9.3m] [MeshPart] Workspace.CTE3Ride.Cabin.LanternR Pos=(1205.0, 508.4, 3991.0) Size=(0.8, 1.5, 0.7) Trans=0.00 CanCollide=false | Attrs={Off=CF(5.0, 8.4, -9.0), Pivot=(5.0, 9.2, -9.0), live=true}
+  [  9.4m] [MeshPart] Workspace.CTE3Ride.Cabin.DoorR_glass Pos=(1206.5, 505.1, 3989.8) Size=(3.9, 6.3, 0.0) Trans=0.00 CanCollide=false | Attrs={Off=CF(2.2, 5.1, -10.2), Pivot=(0.0, 0.0, -10.1), glass=true, live=true, transparent=true}
+  [  9.4m] [MeshPart] Workspace.CTE3Ride.Cabin.ShaftSegment Pos=(1200.0, 494.0, 4000.0) Size=(26.9, 12.0, 22.0) Trans=0.00 CanCollide=false | Attrs={Off=CF(0.0, 6.0, 0.0), Pivot=(0.0, 0.0, 0.0)}
+  [  9.6m] [MeshPart] Workspace.CTE3Ride.Cabin.Camera Pos=(1208.7, 503.9, 3990.5) Size=(0.7, 0.8, 0.6) Trans=0.00 CanCollide=false | Attrs={Off=CF(0.1, 0.5, -0.0), Pivot=(0.0, 0.0, 0.0), live=true}
+  [ 10.0m] [MeshPart] Workspace.CTE3Ride.H96 Pos=(1203.2, 502.7, 4008.2) Size=(2.9, 5.5, 2.0) Trans=0.00 CanCollide=false | Attrs={H=5.35, Off=CF(-0.1, 2.7, 0.3)}
+  [ 10.2m] [Part] Workspace.CTE3Ride.Cabin.Doorlight Pos=(1200.0, 504.3, 3988.6) Size=(9.0, 8.6, 0.1) Trans=1.00 CanCollide=false
+  [ 10.2m] [MeshPart] Workspace.CTE3Ride.Cabin.ShaftLampR Pos=(1212.8, 505.6, 4000.0) Size=(0.6, 1.0, 0.8) Trans=0.00 CanCollide=false | Attrs={Drawn="rbxassetid://110108238792786", Mask=0.6, Off=CF(12.8, 5.6, 0.0), Pivot=(13.0, 5.6, 0.0), emissive=true, live=true}
+  [ 10.4m] [MeshPart] Workspace.CTE3Ride.Cabin.HatchTop Pos=(1200.0, 511.0, 4003.5) Size=(4.5, 0.3, 4.5) Trans=0.00 CanCollide=false | Attrs={Off=CF(0.0, 11.0, 3.5), Pivot=(0.0, 11.0, 5.8), live=true}
+  [ 10.5m] [MeshPart] Workspace.CTE3Ride.Cabin.Bell Pos=(1203.2, 509.6, 3990.3) Size=(0.8, 0.7, 0.8) Trans=0.00 CanCollide=false | Attrs={Off=CF(3.2, 9.6, -9.7), Pivot=(3.2, 9.9, -9.7), live=true}
+  [ 10.5m] [MeshPart] Workspace.CTE3Ride.Cabin.DialNumber Pos=(1200.0, 509.3, 3990.6) Size=(0.7, 0.4, 0.0) Trans=1.00 CanCollide=false | Attrs={Off=CF(0.0, 9.3, -9.4), Pivot=(0.0, 9.3, -9.4), live=true, own=true}
+  [ 10.5m] [MeshPart] Workspace.CTE3Ride.Cabin.ShellCeiling Pos=(1200.0, 512.5, 4000.0) Size=(19.8, 4.9, 19.8) Trans=0.00 CanCollide=false | Attrs={Off=CF(0.0, 12.6, 0.0), Pivot=(0.0, 0.0, 0.0)}
+  [ 10.8m] [MeshPart] Workspace.CTE3Ride.Cabin.Needle Pos=(1200.2, 509.8, 3990.6) Size=(1.1, 1.5, 0.1) Trans=0.00 CanCollide=false | Attrs={Off=CF(0.0, 9.8, -9.4), Pivot=(0.0, 9.0, -9.4), live=true}
+  [ 11.1m] [MeshPart] Workspace.CTE3Ride.Cabin.Dial Pos=(1200.0, 509.8, 3990.3) Size=(3.9, 2.0, 0.6) Trans=0.00 CanCollide=false | Attrs={Off=CF(0.0, 9.8, -9.7), Pivot=(0.0, 9.0, -10.0)}
+  [ 11.9m] [MeshPart] Workspace.CTE3Ride.H91 Pos=(1196.9, 502.7, 4008.3) Size=(2.0, 5.4, 2.4) Trans=0.00 CanCollide=false | Attrs={H=5.3, Off=CF(-0.0, 2.7, 0.2)}
+  [ 12.0m] [MeshPart] Workspace.CTE3Ride.H87 Pos=(1191.6, 502.6, 4001.4) Size=(2.7, 5.3, 2.1) Trans=0.00 CanCollide=false | Attrs={H=5.2, Off=CF(-0.0, 2.6, 0.2)}
+  [ 12.2m] [MeshPart] Workspace.CTE3Ride.Cabin.LanternL_glass Pos=(1195.0, 508.3, 3991.0) Size=(0.6, 0.7, 0.5) Trans=0.00 CanCollide=false | Attrs={Drawn="rbxassetid://139589070236907", Mask=0.6, Off=CF(-5.0, 8.3, -9.0), Pivot=(-5.0, 9.2, -9.0), emissive=true, live=true}
+  [ 12.2m] [MeshPart] Workspace.CTE3Ride.Cabin.LanternL Pos=(1195.0, 508.4, 3991.0) Size=(0.8, 1.5, 0.7) Trans=0.00 CanCollide=false | Attrs={Off=CF(-5.0, 8.4, -9.0), Pivot=(-5.0, 9.2, -9.0), live=true}
+  [ 12.2m] [MeshPart] Workspace.CTE3Ride.Cabin.Portrait5 Pos=(1203.7, 506.4, 4009.8) Size=(1.9, 2.5, 0.2) Trans=0.00 CanCollide=false | Attrs={Off=CF(3.7, 6.4, 9.8), Pivot=(3.7, 6.4, 9.9), live=true}
+  [ 12.3m] [MeshPart] Workspace.CTE3Ride.Cabin.ShellBack Pos=(1200.0, 505.5, 4009.7) Size=(20.2, 11.0, 0.8) Trans=0.00 CanCollide=false | Attrs={Off=CF(0.0, 5.5, 9.7), Pivot=(0.0, 0.0, 0.0)}
+  [ 12.3m] [MeshPart] Workspace.CTE3Ride.Cabin.Portrait5_pic Pos=(1203.7, 506.3, 4009.9) Size=(1.4, 1.8, 0.0) Trans=1.00 CanCollide=false | Attrs={Off=CF(3.7, 6.3, 9.9), Pivot=(3.7, 6.4, 9.9), live=true, own=true}
+  [ 12.4m] [MeshPart] Workspace.CTE3Ride.Cabin.Portrait6 Pos=(1201.2, 506.4, 4009.8) Size=(1.9, 2.5, 0.2) Trans=0.00 CanCollide=false | Attrs={Off=CF(1.2, 6.4, 9.8), Pivot=(1.2, 6.4, 9.9), live=true}
+  [ 12.4m] [MeshPart] Workspace.CTE3Ride.Cabin.Portrait6_pic Pos=(1201.2, 506.3, 4009.9) Size=(1.4, 1.8, 0.0) Trans=1.00 CanCollide=false | Attrs={Off=CF(1.2, 6.3, 9.9), Pivot=(1.2, 6.4, 9.9), live=true, own=true}
+  [ 12.8m] [MeshPart] Workspace.CTE3Ride.Cabin.DoorL Pos=(1193.4, 504.3, 3989.9) Size=(4.5, 8.6, 0.4) Trans=0.00 CanCollide=false | Attrs={Off=CF(-2.2, 4.3, -10.1), Pivot=(0.0, 0.0, -10.1), live=true}
+  [ 13.0m] [MeshPart] Workspace.CTE3Ride.Cabin.BenchL Pos=(1191.1, 501.5, 4002.9) Size=(2.1, 3.0, 12.1) Trans=0.00 CanCollide=false | Attrs={Off=CF(-8.9, 1.5, 2.8), Pivot=(-9.0, 0.0, 0.0)}
+  [ 13.0m] [MeshPart] Workspace.CTE3Ride.Cabin.Portrait7 Pos=(1198.8, 506.4, 4009.8) Size=(1.9, 2.5, 0.2) Trans=0.00 CanCollide=false | Attrs={Off=CF(-1.2, 6.4, 9.8), Pivot=(-1.2, 6.4, 9.9), live=true}
+  [ 13.0m] [MeshPart] Workspace.CTE3Ride.Cabin.DoorL_glass Pos=(1193.5, 505.1, 3989.8) Size=(3.9, 6.3, 0.0) Trans=0.00 CanCollide=false | Attrs={Off=CF(-2.2, 5.1, -10.2), Pivot=(0.0, 0.0, -10.1), glass=true, live=true, transparent=true}
+  [ 13.0m] [MeshPart] Workspace.CTE3Ride.Cabin.Portrait7_pic Pos=(1198.8, 506.3, 4009.9) Size=(1.4, 1.8, 0.0) Trans=1.00 CanCollide=false | Attrs={Off=CF(-1.2, 6.3, 9.9), Pivot=(-1.2, 6.4, 9.9), live=true, own=true}
+  [ 13.1m] [MeshPart] Workspace.CTE3Ride.Cabin.MedalsL Pos=(1207.7, 506.4, 4009.8) Size=(2.7, 4.9, 0.3) Trans=0.00 CanCollide=false | Attrs={Off=CF(7.7, 6.4, 9.8), Pivot=(7.7, 6.4, 10.0)}
+  [ 13.2m] [MeshPart] Workspace.CTE3Ride.Cabin.Portrait1 Pos=(1203.7, 508.9, 4009.8) Size=(1.9, 2.5, 0.2) Trans=0.00 CanCollide=false | Attrs={Off=CF(3.7, 8.9, 9.8), Pivot=(3.7, 8.9, 9.9), live=true}
+  [ 13.3m] [MeshPart] Workspace.CTE3Ride.Cabin.Portrait1_pic Pos=(1203.7, 508.9, 4009.9) Size=(1.4, 1.8, 0.0) Trans=1.00 CanCollide=false | Attrs={Off=CF(3.7, 8.9, 9.9), Pivot=(3.7, 8.9, 9.9), live=true, own=true}
+  [ 13.3m] [MeshPart] Workspace.CTE3Ride.Cabin.ShaftLampR Pos=(1212.8, 493.6, 4000.0) Size=(0.6, 1.0, 0.8) Trans=0.00 CanCollide=false | Attrs={Drawn="rbxassetid://110108238792786", Mask=0.6, Off=CF(12.8, 5.6, 0.0), Pivot=(13.0, 5.6, 0.0), emissive=true, live=true}
+  [ 13.4m] [MeshPart] Workspace.CTE3Ride.Cabin.Portrait2 Pos=(1201.2, 508.9, 4009.8) Size=(1.9, 2.5, 0.2) Trans=0.00 CanCollide=false | Attrs={Off=CF(1.2, 8.9, 9.8), Pivot=(1.2, 8.9, 9.9), live=true}
+  [ 13.4m] [MeshPart] Workspace.CTE3Ride.H19 Pos=(1191.3, 502.6, 4004.4) Size=(2.3, 5.3, 1.6) Trans=0.00 CanCollide=false | Attrs={H=5.2, Off=CF(-0.0, 2.6, -0.1)}
+  [ 13.4m] [MeshPart] Workspace.CTE3Ride.Cabin.Portrait2_pic Pos=(1201.2, 508.9, 4009.9) Size=(1.4, 1.8, 0.0) Trans=1.00 CanCollide=false | Attrs={Off=CF(1.2, 8.9, 9.9), Pivot=(1.2, 8.9, 9.9), live=true, own=true}
+  [ 13.6m] [MeshPart] Workspace.CTE3Ride.Cabin.Panel Pos=(1192.4, 505.0, 3990.1) Size=(1.4, 2.9, 0.2) Trans=0.00 CanCollide=false | Attrs={Off=CF(-7.6, 4.9, -9.9), Pivot=(-7.6, 4.9, -10.0)}
+  [ 13.7m] [MeshPart] Workspace.CTE3Ride.Cabin.Lever Pos=(1192.4, 505.9, 3990.3) Size=(0.3, 0.8, 0.4) Trans=0.00 CanCollide=false | Attrs={Off=CF(-7.6, 5.9, -9.7), Pivot=(-7.6, 5.6, -9.8), live=true}
+  [ 13.9m] [MeshPart] Workspace.CTE3Ride.Cabin.LatticeL Pos=(1189.9, 506.3, 4000.0) Size=(0.2, 6.0, 18.3) Trans=0.00 CanCollide=false | Attrs={Off=CF(-10.1, 6.3, 0.0), Pivot=(-10.2, 3.4, 0.0), live=true}
+  [ 13.9m] [MeshPart] Workspace.CTE3Ride.Cabin.Portrait3 Pos=(1198.8, 508.9, 4009.8) Size=(1.9, 2.5, 0.2) Trans=0.00 CanCollide=false | Attrs={Off=CF(-1.2, 8.9, 9.8), Pivot=(-1.2, 8.9, 9.9), live=true}
+  [ 14.0m] [MeshPart] Workspace.CTE3Ride.Cabin.Portrait3_pic Pos=(1198.8, 508.9, 4009.9) Size=(1.4, 1.8, 0.0) Trans=1.00 CanCollide=false | Attrs={Off=CF(-1.2, 8.9, 9.9), Pivot=(-1.2, 8.9, 9.9), live=true, own=true}
+  [ 14.0m] [MeshPart] Workspace.CTE3Ride.Cabin.Portrait8 Pos=(1196.3, 506.4, 4009.8) Size=(1.9, 2.5, 0.2) Trans=0.00 CanCollide=false | Attrs={Off=CF(-3.7, 6.4, 9.8), Pivot=(-3.7, 6.4, 9.9), live=true}
+  [ 14.1m] [MeshPart] Workspace.CTE3Ride.Cabin.Portrait8_pic Pos=(1196.3, 506.3, 4009.9) Size=(1.4, 1.8, 0.0) Trans=1.00 CanCollide=false | Attrs={Off=CF(-3.7, 6.3, 9.9), Pivot=(-3.7, 6.4, 9.9), live=true, own=true}
+  [ 14.9m] [MeshPart] Workspace.CTE3Ride.Cabin.Portrait4 Pos=(1196.3, 508.9, 4009.8) Size=(1.9, 2.5, 0.2) Trans=0.00 CanCollide=false | Attrs={Off=CF(-3.7, 8.9, 9.8), Pivot=(-3.7, 8.9, 9.9), live=true}
+  [ 14.9m] [MeshPart] Workspace.CTE3Ride.Cabin.Portrait4_pic Pos=(1196.3, 508.9, 4009.9) Size=(1.4, 1.8, 0.0) Trans=1.00 CanCollide=false | Attrs={Off=CF(-3.7, 8.9, 9.9), Pivot=(-3.7, 8.9, 9.9), live=true, own=true}
+  [ 15.8m] [MeshPart] Workspace.CTE3Ride.Cabin.ShaftSegment Pos=(1200.0, 518.0, 4000.0) Size=(26.9, 12.0, 22.0) Trans=0.00 CanCollide=false | Attrs={Off=CF(0.0, 6.0, 0.0), Pivot=(0.0, 0.0, 0.0)}
+  [ 16.3m] [MeshPart] Workspace.CTE3Ride.Cabin.ShaftLampL Pos=(1187.2, 505.6, 4000.0) Size=(0.6, 1.0, 0.8) Trans=0.00 CanCollide=false | Attrs={Drawn="rbxassetid://110108238792786", Mask=0.6, Off=CF(-12.8, 5.6, 0.0), Pivot=(-13.0, 5.6, 0.0), emissive=true, live=true}
+  [ 16.4m] [MeshPart] Workspace.CTE3Ride.Cabin.MedalsR Pos=(1192.3, 506.4, 4009.8) Size=(2.7, 4.9, 0.3) Trans=0.00 CanCollide=false | Attrs={Off=CF(-7.7, 6.4, 9.8), Pivot=(-7.7, 6.4, 10.0)}
+  [ 17.9m] [MeshPart] Workspace.CTE3Ride.Cabin.ShaftLampR Pos=(1212.8, 517.6, 4000.0) Size=(0.6, 1.0, 0.8) Trans=0.00 CanCollide=false | Attrs={Drawn="rbxassetid://110108238792786", Mask=0.6, Off=CF(12.8, 5.6, 0.0), Pivot=(13.0, 5.6, 0.0), emissive=true, live=true}
+  [ 18.4m] [MeshPart] Workspace.CTE3Ride.Cabin.ShaftLampL Pos=(1187.2, 493.6, 4000.0) Size=(0.6, 1.0, 0.8) Trans=0.00 CanCollide=false | Attrs={Drawn="rbxassetid://110108238792786", Mask=0.6, Off=CF(-12.8, 5.6, 0.0), Pivot=(-13.0, 5.6, 0.0), emissive=true, live=true}
+  [ 21.9m] [MeshPart] Workspace.CTE3Ride.Cabin.ShaftLampL Pos=(1187.2, 517.6, 4000.0) Size=(0.6, 1.0, 0.8) Trans=0.00 CanCollide=false | Attrs={Drawn="rbxassetid://110108238792786", Mask=0.6, Off=CF(-12.8, 5.6, 0.0), Pivot=(-13.0, 5.6, 0.0), emissive=true, live=true}
+
+[D] VALUE & ATTRIBUTE AKTIF (Workspace & ReplicatedStorage):
+  [Folder] ReplicatedStorage.CTE3Models | Attrs={ch_101=88681103018807, ch_201=88962577426939, ch_202=136494446985320, ch_203=77396624041839, ch_204=118243726791104, ch_501=131373160202865, ch_502=90531644750922, ch_503=136019548023000, ch_504=106853417484106, ch_505=102548771571712, ch_506=80157500375082, ch_507=140116376381061, ch_508=109257763447919, ch_509=108691850350191, ch_510=121173870296676, ch_511=96410347593746, ch_512=116030752180992, ch_513=96246773007188, ch_514=93724601841329, ch_515=118425640442138, ch_516=77518117340250, ch_517=98784646678159, ch_518=70472458624994, ch_519=108730676523599, ch_520=83993547560250, ch_521=103705576747277, ch_522=94217492044827, ch_523=88891942166155, ch_524=131671120785699, ch_525=117292574792165, ch_526=122502810927675, ch_527=134219117747813, ch_528=119538620652789, ch_529=126033757452390, ch_530=86353444788218, ch_531=103702664519349, ch_532=110801957884503, ch_533=117303315036350, ch_534=91518981912073, ch_535=99689184866354, ch_536=95393966800667, ch_537=125233857792874, ch_538=73541168161291, ch_539=100036996785084, ch_540=133452795662566, ch_543=81631511923624, ch_544=75699796440974, ch_545=101194495626028, ch_546=80271657720782, ch_547=132016038149694, ch_548=113965641704002, ch_549=120610593026306, ch_550=85058926717840, ch_551=137119839164719, ch_552=80361899872670, ch_553=85886296453613, ch_554=72457036019262, ch_555=109098054207783, ch_556=133223586986447, ch_557=99155943186450, ch_558=91990005867551, ch_559=75871353486933, ch_560=122514355480141, ch_561=133513541059719, ch_562=138040661082627, ch_563=112205207328062, ch_564=104186036197351, ch_565=111737573264143, ch_566=138707463754455, ch_567=105881944658107, ch_568=78219471438899, ch_569=125861154123246, ch_570=97924624145969, ch_571=123714593597147, ch_572=89101303026268, ch_573=75000700875844, ch_574=107978822618644, ch_575=72297712689910, ch_576=117171686625487, ch_577=104466869854948, ch_578=139493909462438, ch_579=81091488598713, ch_580=93350776057053, ch_581=135872513550588, ch_582=121205127725524, ch_583=94308526788860, ch_584=99391303908423, ch_585=104178098098381, ch_586=88219685506903, ch_587=98489475904267, ch_588=123222872144234, ch_589=101281009777224, ch_590=125066638531418, ch_591=88579712532656, ch_592=120340567991981, ch_593=110465431891899, ch_594=93347518476971, ch_595=124075543541818, ch_596=71471515538578, ch_597=97936984448864, ch_598=74017618789806, ch_599=133297256531569, ch_600=83179562374281, ch_601=72110272571376, ch_602=86041088195260, ch_603=118084117018448, ch_604=93343653099335, ch_605=120439881423369, ch_606=81100193135890, ch_607=101596556060274, ch_608=137721633677624, ch_609=128224353842920, ch_610=90695204660932, ch_611=124392345715752, ch_612=133674272389050, ch_613=132097354379626, ch_614=81824296922321, ch_615=90678126674353, ch_616=127385607289503, ch_617=134460706048996, ch_618=125915283972124, ch_619=106332052766261, ch_620=81900318900761, ch_621=91153726405570, ch_622=140139532533098, ch_623=101811774119205, ch_624=123184257064617, ch_625=134263192014994, ch_626=121610361310424, ch_627=111441352251497, ch_628=100984425591196, ch_629=98207970254898, ch_630=117874844856201, ch_631=117415629355783, ch_632=83562419984219, ch_633=82790840350778, ch_634=134460362513241, ch_635=93980899116418, ch_636=137836182600132, ch_637=96712717290616, ch_638=77213938352049, ch_639=124763598676796, ch_640=126754417102448, ch_641=110247156823178, ch_642=78889535074722, ch_643=84162377742000, ch_644=131476080039296, ch_645=123144176103455, ch_646=103345066083360, ch_647=108147759832393, ch_648=82170341127977, ch_649=91057095207550, ch_650=84727536567285, ch_651=101391312811156, ch_652=113502621805075, ch_653=121462469389423, ch_654=96118757987100, ch_655=100507845739282, ch_656=99489085054521, ch_657=114058375023364, ch_658=111220872660005, ch_659=92030112258570, ch_660=132494449134293, ch_661=80503662421698, ch_662=129985302496166, ch_663=82122748077842, ch_664=121945594006360, ch_665=100622693420436, ch_666=81701210242669, ch_667=137021468719442, ch_668=71367992819607, ch_669=123871016166950, ch_670=82342280091801, ch_671=136709469070454, ch_672=132982708563772, ch_673=112821479520919, ch_674=74201046738063, ch_675=85770804815984, ch_676=94678854138934, ch_677=109438041429710, ch_678=80283005212722, ch_679=117960268548445, ch_680=109802833687894, ch_681=121259747128961, ch_682=95071617424501, ch_683=116643881414410, ch_684=87089906509454, ch_685=105259741469202, ch_686=129627338358660, ch_687=77127492101490, ch_688=96014052338100, ch_689=85742428182739, ch_690=138464224896663, ch_691=90037537482700, ch_692=139168094248092, ch_693=87328322955962, ch_694=121513197508749, ch_695=119648994247493, ch_696=74351721270868, ch_697=96518588292021, ch_698=88081120698330, ch_699=135262185355039, ch_700=134662365290190, ch_701=80960385975535, ch_702=93254575608744, ch_703=139278919322357, ch_704=122148537049062, ch_705=131736925493895, ch_706=84727238367438, ch_707=93881693890686, ch_708=122629884306653, ch_709=82847885816981, ch_710=139221912610888, ch_711=75464783569426, ch_712=94417812265522, ch_713=70953425289781, ch_714=74032408927123, ch_715=86299082630115, ch_716=134493015649679, ch_717=79145048442237, hl_102=88403925912091, hl_201=112289997544434, hl_203=117068688165108, hl_204=140202262519083, hl_205=105809353980541, hl_207=116658137472304, hl_247=80527854750207, hl_401=121749898052802, hl_402=120811627104731, hl_501=128458657000483, hl_502=110400788932629, hl_503=111643189145983, hl_504=126249012177264, hl_505=91560723265725, hl_506=72467803630558, hl_507=109068458629999, hl_508=124702923558895, hl_509=86397187696986, hl_510=103639017736501, hl_511=140416785964370, hl_512=93512544618556, hl_513=136981565844268, hl_514=115136144312168, hl_515=73528533279107, hl_516=76040828790037, hl_517=82491645714950, hl_518=132636647160381, hl_519=71054988630122, hl_520=88263969110073, hl_521=123102981004184, hl_522=77162159446684, hl_523=110304456823841, hl_524=107469790192459, hl_525=131540191725153, hl_526=114071410559477, hl_527=131192470247684, hl_528=79963261892458, hl_529=91543519964272, hl_530=135161815180192, hl_531=140044090833557, hl_532=118596336260138, hl_533=87444245560504, hl_534=124584992635303, hl_535=118737140812777, hl_536=97974060768547, hl_537=122773342026442, hl_538=129028597138261, hl_539=71884314507016, hl_540=81001980530080, hl_541=139579804514420, hl_542=128904064004386, hl_543=95492350058447, hl_544=134174701322380, hl_545=117955009990088, hl_546=95634165304289, hl_547=76333063773953, hl_548=83084695255212, hl_549=116728768058708, hl_550=119552033738954, hl_551=79825516645879, hl_552=103412541331326, hl_553=114890918935977, hl_554=129321903594355, hl_555=119713048865241, hl_556=72411941780766, hl_557=92615914559302, hl_558=79218809439247, hl_559=122666505780472, hl_560=108475747365284, hl_561=131922327087625, hl_562=85003832790043, hl_563=76786321125820, hl_564=126135473200828, hl_565=126472566294879, hl_566=92544591791192, hl_567=89869954196269, hl_568=136142756091205, hl_569=107062501544598, hl_570=138696817294743, hl_571=72842580493595, hl_572=83530192201500, hl_573=112859121190016, hl_574=86225345097856, hl_575=94242289490376, hl_576=79679797472135, hl_577=126695603731797, hl_578=95047557195246, hl_579=138666720113697, hl_580=117293901748353, hl_581=98118795801884, hl_582=76278608360931, hl_583=106897383706006}
+  [Folder] ReplicatedStorage.CTE3Models.Cabin | Attrs={crack1="rbxassetid://123673051808218", crack2="rbxassetid://82288288357839", crack3="rbxassetid://124759045751138", glass_off="rbxassetid://104124730690844", glass_red="rbxassetid://80905721737086", lobby_light="rbxassetid://99069587499503", lobby_shine="rbxassetid://79614297481130", marks="rbxassetid://134101254971550"}
+  [Folder] ReplicatedStorage.CTE3 | Attrs={Stock=true}
+  [Folder] ReplicatedStorage.CTE3.halls | Attrs={All="23 11 27 26 25 1 12 21 20 17 18 2 19 24 16 13 14 10 15 22 82 6 66 79 57 31 46 81 71 83 4 61 36 7 35 50 53 75 7..."}
+  [Folder] ReplicatedStorage.CTE3.scenes | Attrs={All="door n07 k01 s06 dad d11 k07 n04 waddle d07 d01 finale s07 d04 flop legs k10 n06 ink e03 s05 k05 k12 static fl..."}
+  [Folder] ReplicatedStorage.CTE3.chars | Attrs={All="H51 H29 H08 H10 H14 H19 H01 H32 H17 H12 H37 H58 H06 H60 H55 H02 H39 H53 H45 H43 H54 H34 H25 H16 H11 H15 H13 H5..."}
+  [ModuleScript] ReplicatedStorage.CTE3.chars.M96 | Attrs={Needs="H79"}
+  [ModuleScript] ReplicatedStorage.CTE3.chars.M188 | Attrs={Needs="H79"}
+  [StringValue] ReplicatedStorage.CTE3State.Photos = "[]"
+  [StringValue] ReplicatedStorage.CTE3State.Likes = "{"goal":100,"n":9}"
+  [StringValue] ReplicatedStorage.CTE3State.Prize = "{"total":400,"rows":[{"id":11988815006,"name":"SAM","floors":207},{"id":3219324732,"name":"ahkdanb4ban","floor..."
+  [StringValue] ReplicatedStorage.CTE3State.Leaders = "{"deep":[{"id":3138736631,"name":"al0","value":2}],"stopped":[{"id":8078877119,"name":"Mirusefa11","value":152..."
+
+[E] PLAYERGUI AKTIF:
+  --- ScreenGui: CTE3Hud (Enabled=true) ---
+    [Frame] Players.kimtan380.PlayerGui.CTE3Hud.Top | Vis=true
+    [TextLabel] Players.kimtan380.PlayerGui.CTE3Hud.Top.Panel.Floor | Vis=true Text="LANTAI 12"
+    [TextLabel] Players.kimtan380.PlayerGui.CTE3Hud.Top.Panel.Count | Vis=true Text="6 / 15"
+    [TextLabel] Players.kimtan380.PlayerGui.CTE3Hud.Top.Plus | Vis=false Text="+1"
+    [Frame] Players.kimtan380.PlayerGui.CTE3Hud.Names | Vis=true
+    [TextLabel] Players.kimtan380.PlayerGui.CTE3Hud.Names.Row1.Disc.Letter | Vis=true Text="O"
+    [TextLabel] Players.kimtan380.PlayerGui.CTE3Hud.Names.Row1.Name | Vis=true Text="OoSmileAzoO"
+    [TextLabel] Players.kimtan380.PlayerGui.CTE3Hud.Names.Row1.Sleep | Vis=false Text="Zz"
+    [TextLabel] Players.kimtan380.PlayerGui.CTE3Hud.Names.Row2.Disc.Letter | Vis=true Text="C"
+    [TextLabel] Players.kimtan380.PlayerGui.CTE3Hud.Names.Row2.Name | Vis=true Text="CKs_Kimtan"
+    [TextLabel] Players.kimtan380.PlayerGui.CTE3Hud.Names.Row2.Sleep | Vis=false Text="Zz"
+    [TextLabel] Players.kimtan380.PlayerGui.CTE3Hud.Names.Row3.Sleep | Vis=false Text="Zz"
+    [TextLabel] Players.kimtan380.PlayerGui.CTE3Hud.Names.Row4.Sleep | Vis=false Text="Zz"
+    [TextButton] Players.kimtan380.PlayerGui.CTE3Hud.Names.React | Vis=true Act=true Text=""
+    [Frame] Players.kimtan380.PlayerGui.CTE3Hud.Close | Vis=true
+    [TextLabel] Players.kimtan380.PlayerGui.CTE3Hud.Close.Mouth.Word | Vis=true Text="TUTUP"
+    [TextButton] Players.kimtan380.PlayerGui.CTE3Hud.Close.Key | Vis=true Act=true Text=""
+    [TextLabel] Players.kimtan380.PlayerGui.CTE3Hud.Close.Lamp1.Letter | Vis=true Text="O"
+    [TextLabel] Players.kimtan380.PlayerGui.CTE3Hud.Close.Lamp2.Letter | Vis=true Text="C"
+    [Frame] Players.kimtan380.PlayerGui.CTE3Hud.Hold | Vis=false
+    [TextButton] Players.kimtan380.PlayerGui.CTE3Hud.Hold.Key | Vis=true Act=true Text=""
+    [TextLabel] Players.kimtan380.PlayerGui.CTE3Hud.Hold.Key.Body.Word | Vis=true Text="TAHAN"
+    [Frame] Players.kimtan380.PlayerGui.CTE3Hud.Zoom | Vis=true
+    [TextButton] Players.kimtan380.PlayerGui.CTE3Hud.Zoom.Key | Vis=true Act=true Text=""
+    [Frame] Players.kimtan380.PlayerGui.CTE3Hud.Use | Vis=true
+    [TextButton] Players.kimtan380.PlayerGui.CTE3Hud.Use.Key | Vis=true Act=true Text=""
+    [TextLabel] Players.kimtan380.PlayerGui.CTE3Hud.Use.Key.Body.Word | Vis=true Text="LEMPAR"
+    [Frame] Players.kimtan380.PlayerGui.CTE3Hud.Inventory | Vis=true
+    [TextButton] Players.kimtan380.PlayerGui.CTE3Hud.Inventory.Slot1 | Vis=true Act=true Text=""
+    [TextLabel] Players.kimtan380.PlayerGui.CTE3Hud.Inventory.Slot1.Body.Count | Vis=true Text="1"
+    [TextButton] Players.kimtan380.PlayerGui.CTE3Hud.Inventory.Slot2 | Vis=true Act=true Text=""
+    [TextLabel] Players.kimtan380.PlayerGui.CTE3Hud.Inventory.Slot2.Body.Count | Vis=true Text="1"
+    [TextButton] Players.kimtan380.PlayerGui.CTE3Hud.Inventory.Slot3 | Vis=true Act=true Text=""
+    [TextLabel] Players.kimtan380.PlayerGui.CTE3Hud.Inventory.Slot3.Body.Count | Vis=true Text="1"
+    [TextButton] Players.kimtan380.PlayerGui.CTE3Hud.Inventory.Slot4 | Vis=true Act=true Text=""
+    [Frame] Players.kimtan380.PlayerGui.CTE3Hud.Big | Vis=false
+    [Frame] Players.kimtan380.PlayerGui.CTE3Hud.Result | Vis=false
+    [TextLabel] Players.kimtan380.PlayerGui.CTE3Hud.Result.Plate.Text | Vis=true Text="Monster berhasil masuk"
+    [Frame] Players.kimtan380.PlayerGui.CTE3Hud.Say | Vis=false
+    [TextLabel] Players.kimtan380.PlayerGui.CTE3Hud.Say.Text | Vis=true Text="Tutup!"
+    [Frame] Players.kimtan380.PlayerGui.CTE3Hud.Count | Vis=false
+    [TextLabel] Players.kimtan380.PlayerGui.CTE3Hud.Count.Time | Vis=true Text="0:00"
+    [TextLabel] Players.kimtan380.PlayerGui.CTE3Hud.Count.Text | Vis=true Text="MENUNGGU PENUMPANG  1/4"
+    [Frame] Players.kimtan380.PlayerGui.CTE3Hud.Wash | Vis=true
+    [TextLabel] Players.kimtan380.PlayerGui.CTE3Hud.Wash.Time | Vis=true Text="7:46:45"
+    [Frame] Players.kimtan380.PlayerGui.CTE3Hud.Medal | Vis=false
+    [Frame] Players.kimtan380.PlayerGui.CTE3Hud.Bag | Vis=false
+    [TextButton] Players.kimtan380.PlayerGui.CTE3Hud.Bag.Key | Vis=true Act=true Text=""
+    [TextLabel] Players.kimtan380.PlayerGui.CTE3Hud.Bag.Key.Body.Word | Vis=true Text="TAS"
+    [Frame] Players.kimtan380.PlayerGui.CTE3Hud.Quick | Vis=false
+    [TextButton] Players.kimtan380.PlayerGui.CTE3Hud.Quick.Key | Vis=true Act=true Text=""
+    [TextLabel] Players.kimtan380.PlayerGui.CTE3Hud.Quick.Key.Cap.Text | Vis=true Text="MAIN CEPAT"
+    [Frame] Players.kimtan380.PlayerGui.CTE3Hud.Heart | Vis=false
+    [TextLabel] Players.kimtan380.PlayerGui.CTE3Hud.Heart.Title | Vis=true Text="−1 HATI"
+    [TextLabel] Players.kimtan380.PlayerGui.CTE3Hud.Heart.Left | Vis=true Text="HATI TERAKHIR!"
+    [TextLabel] Players.kimtan380.PlayerGui.CTE3Hud.Heart.Who | Vis=true Text="Monster membawa Atlet angkat besi!"
+    [Frame] Players.kimtan380.PlayerGui.CTE3Hud.HeartBand | Vis=false
+    [Frame] Players.kimtan380.PlayerGui.CTE3Hud.Skip | Vis=false
+    [TextButton] Players.kimtan380.PlayerGui.CTE3Hud.Skip.Key | Vis=true Act=true Text=""
+    [TextLabel] Players.kimtan380.PlayerGui.CTE3Hud.Skip.Key.Body.Word | Vis=true Text="Lewati"
+    [Frame] Players.kimtan380.PlayerGui.CTE3Hud.Toast1 | Vis=false
+    [TextLabel] Players.kimtan380.PlayerGui.CTE3Hud.Toast1.Text | Vis=true Text="Menuju OoSmileAzoO"
+    [Frame] Players.kimtan380.PlayerGui.CTE3Hud.HiTip | Vis=true
+    [TextLabel] Players.kimtan380.PlayerGui.CTE3Hud.HiTip.Plate.Text | Vis=true Text="Sapa OoSmileAzoO!"
+  --- ScreenGui: CTE3Bar (Enabled=true) ---
+    [TextButton] Players.kimtan380.PlayerGui.CTE3Bar.Menu | Vis=true Act=true Text=""
+  --- ScreenGui: CTE3Breath (Enabled=true) ---
+    [Frame] Players.kimtan380.PlayerGui.CTE3Breath.Edge1 | Vis=false
+    [Frame] Players.kimtan380.PlayerGui.CTE3Breath.Edge2 | Vis=false
+    [Frame] Players.kimtan380.PlayerGui.CTE3Breath.Edge3 | Vis=false
+    [Frame] Players.kimtan380.PlayerGui.CTE3Breath.Edge4 | Vis=false
+  --- ScreenGui: CTE3Dusk (Enabled=true) ---
+    [Frame] Players.kimtan380.PlayerGui.CTE3Dusk.Edge1 | Vis=true
+    [Frame] Players.kimtan380.PlayerGui.CTE3Dusk.Edge2 | Vis=true
+    [Frame] Players.kimtan380.PlayerGui.CTE3Dusk.Edge3 | Vis=true
+    [Frame] Players.kimtan380.PlayerGui.CTE3Dusk.Edge4 | Vis=true
+  --- ScreenGui: CTE3Veil (Enabled=true) ---
+    [Frame] Players.kimtan380.PlayerGui.CTE3Veil.Edge1 | Vis=false
+    [Frame] Players.kimtan380.PlayerGui.CTE3Veil.Edge2 | Vis=false
+    [Frame] Players.kimtan380.PlayerGui.CTE3Veil.Edge3 | Vis=false
+    [Frame] Players.kimtan380.PlayerGui.CTE3Veil.Edge4 | Vis=false
+    [Frame] Players.kimtan380.PlayerGui.CTE3Veil.Dark | Vis=false
+    [Frame] Players.kimtan380.PlayerGui.CTE3Veil.Flash | Vis=false
+    [Frame] Players.kimtan380.PlayerGui.CTE3Veil.Arrow | Vis=false
+  --- ScreenGui: CTE3Stock (Enabled=false) ---
+  --- ScreenGui: CTE3Windows (Enabled=true) ---
+  --- ScreenGui: CTE3Prize (Enabled=true) ---
+    [TextButton] Players.kimtan380.PlayerGui.CTE3Prize.Prize | Vis=true Act=true Text=""
+    [TextLabel] Players.kimtan380.PlayerGui.CTE3Prize.Prize.Plate.Word | Vis=true Text="#82"
+  --- ScreenGui: CTE3Papers (Enabled=true) ---
+
+[F] STRUKTUR WORKSPACE (3 LAPIS ATAS - NON PLAYER):
+  - Lobby3 [Model] (6 anak) | Attrs={Pieces=207, Plain=}
+      * Solid [Folder] (89 anak)
+          > Floor [Part]
+          > Roof [Part]
+          > WestWall [Part]
+          > EastWall1 [Part]
+          > EastWall2 [Part]
+          > StairsShut [Part]
+          > SouthWall [Part]
+          > NorthWall [Part]
+          > NorthWall [Part]
+          > NorthWall [Part]
+          > NorthWall [Part]
+          > NorthWall [Part]
+          > Lintel [Part]
+          > PortalFoot [Part]
+          > PortalFoot [Part]
+          > Lintel [Part]
+          > PortalFoot [Part]
+          > PortalFoot [Part]
+          > Lintel [Part]
+          > PortalFoot [Part]
+      * House [Folder] (207 anak)
+          > Floor [MeshPart] | Attrs={Off=CF(0.0, 0.0, -1.5)}
+          > Ceiling [MeshPart] | Attrs={Off=CF(0.0, 17.4, -1.5)}
+          > Dome [MeshPart] | Attrs={Off=CF(0.0, 18.5, 0.0)}
+          > Carpet [MeshPart] | Attrs={Off=CF(-0.0, 0.1, -2.1)}
+          > Column [MeshPart] | Attrs={Off=CF(0.0, 8.5, 0.0)}
+          > Column [MeshPart] | Attrs={Off=CF(0.0, 8.5, 0.0)}
+          > Column [MeshPart] | Attrs={Off=CF(0.0, 8.5, 0.0)}
+          > Column [MeshPart] | Attrs={Off=CF(0.0, 8.5, 0.0)}
+          > Column [MeshPart] | Attrs={Off=CF(0.0, 8.5, 0.0)}
+          > Column [MeshPart] | Attrs={Off=CF(0.0, 8.5, 0.0)}
+          > Chandelier [MeshPart] | Attrs={Off=CF(0.0, 0.1, 0.0)}
+          > Chandelier [MeshPart] | Attrs={Off=CF(0.0, 0.1, 0.0)}
+          > Pendant [MeshPart] | Attrs={Off=CF(0.0, 0.7, 0.4)}
+          > Pendant [MeshPart] | Attrs={Off=CF(0.0, 0.7, 0.4)}
+          > Pendant [MeshPart] | Attrs={Off=CF(0.0, 0.7, 0.4)}
+          > Pendant [MeshPart] | Attrs={Off=CF(0.0, 0.7, 0.4)}
+          > Pendant [MeshPart] | Attrs={Off=CF(0.0, 0.7, 0.4)}
+          > Pendant [MeshPart] | Attrs={Off=CF(0.0, 0.7, 0.4)}
+          > Portal [MeshPart] | Attrs={Lift=1, Off=CF(0.0, 9.0, -0.6)}
+          > Portal [MeshPart] | Attrs={Lift=2, Off=CF(0.0, 9.0, -0.6)}
+      * Lamps [Folder] (18 anak)
+          > chandelier1 [Part] | Attrs={Kind="chandelier"}
+          > chandelier2 [Part] | Attrs={Kind="chandelier"}
+          > pendant1 [Part] | Attrs={Kind="pendant"}
+          > pendant2 [Part] | Attrs={Kind="pendant"}
+          > pendant3 [Part] | Attrs={Kind="pendant"}
+          > pendant4 [Part] | Attrs={Kind="pendant"}
+          > pendant5 [Part] | Attrs={Kind="pendant"}
+          > pendant6 [Part] | Attrs={Kind="pendant"}
+          > lift1 [Part] | Attrs={Kind="lift"}
+          > lift2 [Part] | Attrs={Kind="lift"}
+          > lift3 [Part] | Attrs={Kind="lift"}
+          > lift4 [Part] | Attrs={Kind="lift"}
+          > fire1 [Part] | Attrs={Kind="fire"}
+          > spot1 [Part] | Attrs={Kind="spot"}
+          > floorlamp1 [Part] | Attrs={Kind="floorlamp"}
+          > floorlamp2 [Part] | Attrs={Kind="floorlamp"}
+          > floorlamp3 [Part] | Attrs={Kind="floorlamp"}
+          > desklamp1 [Part] | Attrs={Kind="desklamp"}
+      * Spots [Folder] (8 anak)
+          > Spot_leaders2 [Part] | Tags=[CTE3Window] Attrs={Reach=8, Window="leaders"}
+          > Spot_prize [Part] | Tags=[CTE3Window] Attrs={Reach=8, Window="prize"}
+          > Spot_lift [Part] | Tags=[CTE3Window] Attrs={Reach=6.5, Window="lift"}
+          > Spot_desk [Part] | Tags=[CTE3Window] Attrs={Reach=11, Window="desk"}
+          > Spot_gifts [Part] | Tags=[CTE3Window] Attrs={Reach=7, Window="gifts"}
+          > Spot_wash [Part] | Tags=[CTE3Window] Attrs={Reach=7, Window="wash"}
+          > Spot_leaders1 [Part] | Tags=[CTE3Window] Attrs={Reach=8, Window="leaders"}
+          > Spot_board [Part] | Tags=[CTE3Window] Attrs={Reach=14, Window="board"}
+      * FloorLight [Part] (1 anak)
+          > Light [Decal]
+      * HallSpawn [SpawnLocation] (0 anak)
+  - CTE3Lost [Folder] (0 anak)
+  - CTE3Bays [Folder] (14 anak)
+      * Lift1 [Model] (19 anak)
+          > Floor [Part]
+          > Ceiling [Part]
+          > Back [Part]
+          > Side [Part]
+          > Front [Part]
+          > Bench [Part]
+          > Side [Part]
+          > Front [Part]
+          > Bench [Part]
+          > Over [Part]
+          > Gate [Part]
+          > Seat3 [Seat]
+          > Seat4 [Seat]
+          > Seat6 [Seat]
+          > Seat7 [Seat]
+          > Seat10 [Seat]
+          > Seat11 [Seat]
+          > Seat16 [Seat]
+          > Seat17 [Seat]
+      * Lift2 [Model] (19 anak)
+          > Floor [Part]
+          > Ceiling [Part]
+          > Back [Part]
+          > Side [Part]
+          > Front [Part]
+          > Bench [Part]
+          > Side [Part]
+          > Front [Part]
+          > Bench [Part]
+          > Over [Part]
+          > Seat3 [Seat]
+          > Seat4 [Seat]
+          > Seat6 [Seat]
+          > Seat7 [Seat]
+          > Seat10 [Seat]
+          > Seat11 [Seat]
+          > Seat16 [Seat]
+          > Seat17 [Seat]
+          > Gate [Part]
+      * Lift3 [Model] (19 anak)
+          > Floor [Part]
+          > Ceiling [Part]
+          > Back [Part]
+          > Side [Part]
+          > Front [Part]
+          > Bench [Part]
+          > Side [Part]
+          > Front [Part]
+          > Bench [Part]
+          > Over [Part]
+          > Seat3 [Seat]
+          > Seat4 [Seat]
+          > Seat6 [Seat]
+          > Seat7 [Seat]
+          > Seat10 [Seat]
+          > Seat11 [Seat]
+          > Seat16 [Seat]
+          > Seat17 [Seat]
+          > Gate [Part]
+      * Lift4 [Model] (19 anak)
+          > Floor [Part]
+          > Ceiling [Part]
+          > Back [Part]
+          > Side [Part]
+          > Front [Part]
+          > Bench [Part]
+          > Side [Part]
+          > Front [Part]
+          > Bench [Part]
+          > Over [Part]
+          > Gate [Part]
+          > Seat3 [Seat]
+          > Seat4 [Seat]
+          > Seat6 [Seat]
+          > Seat7 [Seat]
+          > Seat10 [Seat]
+          > Seat11 [Seat]
+          > Seat16 [Seat]
+          > Seat17 [Seat]
+      * Bay1 [Model] (19 anak)
+          > Floor [Part]
+          > Ceiling [Part]
+          > Back [Part]
+          > Side [Part]
+          > Front [Part]
+          > Bench [Part]
+          > Side [Part]
+          > Front [Part]
+          > Bench [Part]
+          > Over [Part]
+          > Gate [Part]
+          > Seat3 [Seat]
+          > Seat4 [Seat]
+          > Seat6 [Seat]
+          > Seat7 [Seat]
+          > Seat10 [Seat]
+          > Seat11 [Seat]
+          > Seat16 [Seat]
+          > Seat17 [Seat]
+      * Bay2 [Model] (19 anak)
+          > Floor [Part]
+          > Ceiling [Part]
+          > Back [Part]
+          > Side [Part]
+          > Front [Part]
+          > Bench [Part]
+          > Side [Part]
+          > Front [Part]
+          > Bench [Part]
+          > Over [Part]
+          > Gate [Part]
+          > Seat3 [Seat]
+          > Seat4 [Seat]
+          > Seat6 [Seat]
+          > Seat7 [Seat]
+          > Seat10 [Seat]
+          > Seat11 [Seat]
+          > Seat16 [Seat]
+          > Seat17 [Seat]
+      * Bay3 [Model] (19 anak)
+          > Floor [Part]
+          > Ceiling [Part]
+          > Back [Part]
+          > Side [Part]
+          > Front [Part]
+          > Bench [Part]
+          > Side [Part]
+          > Front [Part]
+          > Bench [Part]
+          > Over [Part]
+          > Gate [Part]
+          > Seat3 [Seat]
+          > Seat4 [Seat]
+          > Seat6 [Seat]
+          > Seat7 [Seat]
+          > Seat10 [Seat]
+          > Seat11 [Seat]
+          > Seat16 [Seat]
+          > Seat17 [Seat]
+      * Bay4 [Model] (19 anak)
+          > Floor [Part]
+          > Ceiling [Part]
+          > Back [Part]
+          > Side [Part]
+          > Front [Part]
+          > Bench [Part]
+          > Side [Part]
+          > Front [Part]
+          > Bench [Part]
+          > Over [Part]
+          > Gate [Part]
+          > Seat3 [Seat]
+          > Seat4 [Seat]
+          > Seat7 [Seat]
+          > Seat10 [Seat]
+          > Seat11 [Seat]
+          > Seat16 [Seat]
+          > Seat17 [Seat]
+          > Seat6 [Seat]
+      * Bay5 [Model] (19 anak)
+          > Side [Part]
+          > Front [Part]
+          > Bench [Part]
+          > Side [Part]
+          > Front [Part]
+          > Bench [Part]
+          > Over [Part]
+          > Gate [Part]
+          > Seat3 [Seat]
+          > Seat4 [Seat]
+          > Seat6 [Seat]
+          > Seat7 [Seat]
+          > Seat10 [Seat]
+          > Seat11 [Seat]
+          > Seat16 [Seat]
+          > Seat17 [Seat]
+          > Floor [Part]
+          > Ceiling [Part]
+          > Back [Part]
+      * Bay6 [Model] (19 anak)
+          > Seat17 [Seat]
+          > Floor [Part]
+          > Ceiling [Part]
+          > Back [Part]
+          > Side [Part]
+          > Front [Part]
+          > Bench [Part]
+          > Side [Part]
+          > Front [Part]
+          > Bench [Part]
+          > Over [Part]
+          > Gate [Part]
+          > Seat3 [Seat]
+          > Seat4 [Seat]
+          > Seat6 [Seat]
+          > Seat7 [Seat]
+          > Seat10 [Seat]
+          > Seat11 [Seat]
+          > Seat16 [Seat]
+      * Bay7 [Model] (19 anak)
+          > Floor [Part]
+          > Ceiling [Part]
+          > Back [Part]
+          > Side [Part]
+          > Front [Part]
+          > Bench [Part]
+          > Side [Part]
+          > Front [Part]
+          > Bench [Part]
+          > Over [Part]
+          > Gate [Part]
+          > Seat3 [Seat]
+          > Seat4 [Seat]
+          > Seat6 [Seat]
+          > Seat7 [Seat]
+          > Seat10 [Seat]
+          > Seat11 [Seat]
+          > Seat16 [Seat]
+          > Seat17 [Seat]
+      * Bay8 [Model] (19 anak)
+          > Floor [Part]
+          > Ceiling [Part]
+          > Back [Part]
+          > Side [Part]
+          > Front [Part]
+          > Bench [Part]
+          > Side [Part]
+          > Front [Part]
+          > Bench [Part]
+          > Over [Part]
+          > Gate [Part]
+          > Seat3 [Seat]
+          > Seat4 [Seat]
+          > Seat6 [Seat]
+          > Seat7 [Seat]
+          > Seat10 [Seat]
+          > Seat11 [Seat]
+          > Seat16 [Seat]
+          > Seat17 [Seat]
+      * Bay9 [Model] (19 anak)
+          > Floor [Part]
+          > Ceiling [Part]
+          > Back [Part]
+          > Side [Part]
+          > Front [Part]
+          > Bench [Part]
+          > Side [Part]
+          > Front [Part]
+          > Bench [Part]
+          > Over [Part]
+          > Gate [Part]
+          > Seat3 [Seat]
+          > Seat4 [Seat]
+          > Seat6 [Seat]
+          > Seat7 [Seat]
+          > Seat10 [Seat]
+          > Seat11 [Seat]
+          > Seat16 [Seat]
+          > Seat17 [Seat]
+      * Below [Part] (0 anak)
+  - CTE3Sounds [Part] (24 anak)
+      * Attachment [Attachment] (1 anak)
+          > Sound [Sound]
+      * Attachment [Attachment] (1 anak)
+          > Sound [Sound]
+      * Attachment [Attachment] (1 anak)
+          > Sound [Sound]
+      * Attachment [Attachment] (1 anak)
+          > Sound [Sound]
+      * Attachment [Attachment] (1 anak)
+          > Sound [Sound]
+      * Attachment [Attachment] (1 anak)
+          > Sound [Sound]
+      * Attachment [Attachment] (1 anak)
+          > Sound [Sound]
+      * Attachment [Attachment] (1 anak)
+          > Sound [Sound]
+      * Attachment [Attachment] (1 anak)
+          > Sound [Sound]
+      * Attachment [Attachment] (1 anak)
+          > Sound [Sound]
+      * Attachment [Attachment] (1 anak)
+          > Sound [Sound]
+      * Attachment [Attachment] (1 anak)
+          > Sound [Sound]
+      * Attachment [Attachment] (1 anak)
+          > Sound [Sound]
+      * Attachment [Attachment] (1 anak)
+          > Sound [Sound]
+      * Attachment [Attachment] (1 anak)
+          > Sound [Sound]
+      * Attachment [Attachment] (1 anak)
+          > Sound [Sound]
+      * Attachment [Attachment] (1 anak)
+          > Sound [Sound]
+      * Attachment [Attachment] (1 anak)
+          > Sound [Sound]
+      * Attachment [Attachment] (1 anak)
+          > Sound [Sound]
+      * Attachment [Attachment] (1 anak)
+          > Sound [Sound]
+      * Attachment [Attachment] (1 anak)
+          > Sound [Sound]
+      * Attachment [Attachment] (1 anak)
+          > Sound [Sound]
+      * Attachment [Attachment] (1 anak)
+          > Sound [Sound]
+      * Attachment [Attachment] (1 anak)
+          > Sound [Sound]
+  - CTE3Fx [Folder] (93 anak)
+      * Carrier [Part] (6 anak)
+          > dust [Attachment]
+          > dust [Attachment]
+          > dust [Attachment]
+          > smoke [Attachment]
+          > smoke [Attachment]
+          > smoke [Attachment]
+      * Bit [Part] (0 anak)
+      * Bit [Part] (0 anak)
+      * Bit [Part] (0 anak)
+      * Bit [Part] (0 anak)
+      * Bit [Part] (0 anak)
+      * Bit [Part] (0 anak)
+      * Bit [Part] (0 anak)
+      * Bit [Part] (0 anak)
+      * Bit [Part] (0 anak)
+      * Bit [Part] (0 anak)
+      * Bit [Part] (0 anak)
+      * Bit [Part] (0 anak)
+      * Bit [Part] (0 anak)
+      * Bit [Part] (0 anak)
+      * Bit [Part] (0 anak)
+      * Bit [Part] (0 anak)
+      * Bit [Part] (0 anak)
+      * Bit [Part] (0 anak)
+      * Bit [Part] (0 anak)
+      * Bit [Part] (0 anak)
+      * Bit [Part] (0 anak)
+      * Bit [Part] (0 anak)
+      * Bit [Part] (0 anak)
+      * Bit [Part] (0 anak)
+      * Bit [Part] (0 anak)
+      * Bit [Part] (0 anak)
+      * Bit [Part] (0 anak)
+      * Bit [Part] (0 anak)
+      * Bit [Part] (0 anak)
+      * Bit [Part] (0 anak)
+      * Bit [Part] (0 anak)
+      * Bit [Part] (0 anak)
+      * Bit [Part] (0 anak)
+      * Bit [Part] (0 anak)
+      * Bit [Part] (0 anak)
+      * Bit [Part] (0 anak)
+      * Bit [Part] (0 anak)
+      * Bit [Part] (0 anak)
+      * Bit [Part] (0 anak)
+  - CTE3Hands [Folder] (17 anak)
+      * Remote [MeshPart] (0 anak) | Attrs={Off=CF(0.0, -0.2, 0.0), Pivot=(0.0, 0.0, 0.0), live=true}
+      * Button [MeshPart] (0 anak) | Attrs={Off=CF(0.0, -0.1, 0.2), Pivot=(0.0, -0.1, 0.1), live=true}
+      * Lamp1 [MeshPart] (0 anak) | Attrs={Off=CF(-0.3, 0.6, 0.2), Pivot=(-0.3, 0.6, 0.1), emissive=true, live=true}
+      * Lamp2 [MeshPart] (0 anak) | Attrs={Off=CF(-0.1, 0.6, 0.2), Pivot=(-0.1, 0.6, 0.1), emissive=true, live=true}
+      * Lamp3 [MeshPart] (0 anak) | Attrs={Off=CF(0.1, 0.6, 0.2), Pivot=(0.1, 0.6, 0.1), emissive=true, live=true}
+      * Lamp4 [MeshPart] (0 anak) | Attrs={Off=CF(0.3, 0.6, 0.2), Pivot=(0.3, 0.6, 0.1), emissive=true, live=true}
+      * Screen [MeshPart] (0 anak) | Attrs={Off=CF(0.0, 0.3, 0.2), Pivot=(0.0, 0.3, 0.1), emissive=true, live=true, own=true}
+      * ArmL [MeshPart] (0 anak) | Attrs={Off=CF(-0.7, -1.5, -0.0), Pivot=(0.0, 0.0, 0.0), live=true}
+      * Thumb [MeshPart] (0 anak) | Attrs={Off=CF(-0.5, -0.4, 0.3), Pivot=(-0.8, -0.4, 0.2), live=true}
+      * Pane [Part] (2 anak)
+          > Paint [SurfaceGui]
+          > Attachment [Attachment]
+      * ArmR [MeshPart] (0 anak) | Attrs={Off=CF(0.0, 0.0, 1.8), Pivot=(0.0, 0.0, 0.0), live=true}
+      * ThumbUp [MeshPart] (0 anak) | Attrs={Off=CF(-0.2, 0.7, 0.3), Pivot=(-0.2, 0.4, 0.4), live=true}
+      * ThumbUp [MeshPart] (0 anak) | Attrs={Off=CF(-0.2, 0.7, 0.3), Pivot=(-0.2, 0.4, 0.4), live=true}
+      * ThumbUp [MeshPart] (0 anak) | Attrs={Off=CF(-0.2, 0.7, 0.3), Pivot=(-0.2, 0.4, 0.4), live=true}
+      * ThumbUp [MeshPart] (0 anak) | Attrs={Off=CF(-0.2, 0.7, 0.3), Pivot=(-0.2, 0.4, 0.4), live=true}
+      * ThumbUp [MeshPart] (0 anak) | Attrs={Off=CF(-0.2, 0.7, 0.3), Pivot=(-0.2, 0.4, 0.4), live=true}
+      * charm1 [MeshPart] (0 anak) | Attrs={Off=CF(0.0, -0.4, 0.0), live=true}
+  - CTE3HallLifts [Folder] (4 anak)
+      * Cabin [Model] (39 anak)
+          > ShellFront [MeshPart] | Attrs={Off=CF(0.0, 5.5, -9.8), Pivot=(0.0, 0.0, 0.0)}
+          > ShellBack [MeshPart] | Attrs={Off=CF(0.0, 5.5, 9.7), Pivot=(0.0, 0.0, 0.0)}
+          > ShellSides [MeshPart] | Attrs={Off=CF(0.0, 5.5, 0.0), Pivot=(0.0, 0.0, 0.0)}
+          > ShellCeiling [MeshPart] | Attrs={Off=CF(0.0, 12.6, 0.0), Pivot=(0.0, 0.0, 0.0)}
+          > LampGlass [MeshPart] | Attrs={Drawn="rbxassetid://139589070236907", Mask=0.6, Off=CF(0.0, 10.4, -3.4), Pivot=(0.0, 11.0, -3.4), emissive=true, live=true}
+          > HatchTop [MeshPart] | Attrs={Off=CF(0.0, 11.0, 3.5), Pivot=(0.0, 11.0, 5.8), live=true}
+          > ShellFloor [MeshPart] | Attrs={Off=CF(0.0, -3.0, 0.0), Pivot=(0.0, 0.0, 0.0)}
+          > HatchFloorR [MeshPart] | Attrs={Off=CF(1.2, -0.1, 0.0), Pivot=(2.5, 0.0, 0.0), live=true}
+          > HatchFloorL [MeshPart] | Attrs={Off=CF(-1.2, -0.1, 0.0), Pivot=(-2.5, 0.0, 0.0), live=true}
+          > DoorL [MeshPart] | Attrs={Off=CF(-2.2, 4.3, -10.1), Pivot=(0.0, 0.0, -10.1), live=true}
+          > DoorL_glass [MeshPart] | Attrs={Off=CF(-2.2, 5.1, -10.2), Pivot=(0.0, 0.0, -10.1), glass=true, live=true, transparent=true}
+          > DoorR [MeshPart] | Attrs={Off=CF(2.2, 4.3, -10.1), Pivot=(0.0, 0.0, -10.1), live=true}
+          > DoorR_glass [MeshPart] | Attrs={Off=CF(2.2, 5.1, -10.2), Pivot=(0.0, 0.0, -10.1), glass=true, live=true, transparent=true}
+          > Dial [MeshPart] | Attrs={Off=CF(0.0, 9.8, -9.7), Pivot=(0.0, 9.0, -10.0)}
+          > Needle [MeshPart] | Attrs={Off=CF(0.0, 9.8, -9.4), Pivot=(0.0, 9.0, -9.4), live=true}
+          > DialNumber [MeshPart] | Attrs={Off=CF(0.0, 9.3, -9.4), Pivot=(0.0, 9.3, -9.4), live=true, own=true}
+          > Bell [MeshPart] | Attrs={Off=CF(3.2, 9.6, -9.7), Pivot=(3.2, 9.9, -9.7), live=true}
+          > LanternR [MeshPart] | Attrs={Off=CF(5.0, 8.4, -9.0), Pivot=(5.0, 9.2, -9.0), live=true}
+          > LanternR_glass [MeshPart] | Attrs={Drawn="rbxassetid://139589070236907", Mask=0.6, Off=CF(5.0, 8.3, -9.0), Pivot=(5.0, 9.2, -9.0), emissive=true, live=true}
+          > LanternL [MeshPart] | Attrs={Off=CF(-5.0, 8.4, -9.0), Pivot=(-5.0, 9.2, -9.0), live=true}
+      * Cabin [Model] (47 anak)
+          > ShellFront [MeshPart] | Attrs={Off=CF(0.0, 5.5, -9.8), Pivot=(0.0, 0.0, 0.0)}
+          > ShellBack [MeshPart] | Attrs={Off=CF(0.0, 5.5, 9.7), Pivot=(0.0, 0.0, 0.0)}
+          > ShellSides [MeshPart] | Attrs={Off=CF(0.0, 5.5, 0.0), Pivot=(0.0, 0.0, 0.0)}
+          > ShellCeiling [MeshPart] | Attrs={Off=CF(0.0, 12.6, 0.0), Pivot=(0.0, 0.0, 0.0)}
+          > LampGlass [MeshPart] | Attrs={Drawn="rbxassetid://139589070236907", Mask=0.6, Off=CF(0.0, 10.4, -3.4), Pivot=(0.0, 11.0, -3.4), emissive=true, live=true}
+          > HatchTop [MeshPart] | Attrs={Off=CF(0.0, 11.0, 3.5), Pivot=(0.0, 11.0, 5.8), live=true}
+          > ShellFloor [MeshPart] | Attrs={Off=CF(0.0, -3.0, 0.0), Pivot=(0.0, 0.0, 0.0)}
+          > HatchFloorR [MeshPart] | Attrs={Off=CF(1.2, -0.1, 0.0), Pivot=(2.5, 0.0, 0.0), live=true}
+          > HatchFloorL [MeshPart] | Attrs={Off=CF(-1.2, -0.1, 0.0), Pivot=(-2.5, 0.0, 0.0), live=true}
+          > DoorL [MeshPart] | Attrs={Off=CF(-2.2, 4.3, -10.1), Pivot=(0.0, 0.0, -10.1), live=true}
+          > DoorL_glass [MeshPart] | Attrs={Off=CF(-2.2, 5.1, -10.2), Pivot=(0.0, 0.0, -10.1), glass=true, live=true, transparent=true}
+          > DoorR [MeshPart] | Attrs={Off=CF(2.2, 4.3, -10.1), Pivot=(0.0, 0.0, -10.1), live=true}
+          > DoorR_glass [MeshPart] | Attrs={Off=CF(2.2, 5.1, -10.2), Pivot=(0.0, 0.0, -10.1), glass=true, live=true, transparent=true}
+          > Dial [MeshPart] | Attrs={Off=CF(0.0, 9.8, -9.7), Pivot=(0.0, 9.0, -10.0)}
+          > Needle [MeshPart] | Attrs={Off=CF(0.0, 9.8, -9.4), Pivot=(0.0, 9.0, -9.4), live=true}
+          > DialNumber [MeshPart] | Attrs={Off=CF(0.0, 9.3, -9.4), Pivot=(0.0, 9.3, -9.4), live=true, own=true}
+          > Bell [MeshPart] | Attrs={Off=CF(3.2, 9.6, -9.7), Pivot=(3.2, 9.9, -9.7), live=true}
+          > LanternR [MeshPart] | Attrs={Off=CF(5.0, 8.4, -9.0), Pivot=(5.0, 9.2, -9.0), live=true}
+          > LanternR_glass [MeshPart] | Attrs={Drawn="rbxassetid://139589070236907", Mask=0.6, Off=CF(5.0, 8.3, -9.0), Pivot=(5.0, 9.2, -9.0), emissive=true, live=true}
+          > LanternL [MeshPart] | Attrs={Off=CF(-5.0, 8.4, -9.0), Pivot=(-5.0, 9.2, -9.0), live=true}
+      * Cabin [Model] (39 anak)
+          > ShellFront [MeshPart] | Attrs={Off=CF(0.0, 5.5, -9.8), Pivot=(0.0, 0.0, 0.0)}
+          > ShellBack [MeshPart] | Attrs={Off=CF(0.0, 5.5, 9.7), Pivot=(0.0, 0.0, 0.0)}
+          > ShellSides [MeshPart] | Attrs={Off=CF(0.0, 5.5, 0.0), Pivot=(0.0, 0.0, 0.0)}
+          > ShellCeiling [MeshPart] | Attrs={Off=CF(0.0, 12.6, 0.0), Pivot=(0.0, 0.0, 0.0)}
+          > LampGlass [MeshPart] | Attrs={Drawn="rbxassetid://139589070236907", Mask=0.6, Off=CF(0.0, 10.4, -3.4), Pivot=(0.0, 11.0, -3.4), emissive=true, live=true}
+          > HatchTop [MeshPart] | Attrs={Off=CF(0.0, 11.0, 3.5), Pivot=(0.0, 11.0, 5.8), live=true}
+          > ShellFloor [MeshPart] | Attrs={Off=CF(0.0, -3.0, 0.0), Pivot=(0.0, 0.0, 0.0)}
+          > HatchFloorR [MeshPart] | Attrs={Off=CF(1.2, -0.1, 0.0), Pivot=(2.5, 0.0, 0.0), live=true}
+          > HatchFloorL [MeshPart] | Attrs={Off=CF(-1.2, -0.1, 0.0), Pivot=(-2.5, 0.0, 0.0), live=true}
+          > DoorL [MeshPart] | Attrs={Off=CF(-2.2, 4.3, -10.1), Pivot=(0.0, 0.0, -10.1), live=true}
+          > DoorL_glass [MeshPart] | Attrs={Off=CF(-2.2, 5.1, -10.2), Pivot=(0.0, 0.0, -10.1), glass=true, live=true, transparent=true}
+          > DoorR [MeshPart] | Attrs={Off=CF(2.2, 4.3, -10.1), Pivot=(0.0, 0.0, -10.1), live=true}
+          > DoorR_glass [MeshPart] | Attrs={Off=CF(2.2, 5.1, -10.2), Pivot=(0.0, 0.0, -10.1), glass=true, live=true, transparent=true}
+          > Dial [MeshPart] | Attrs={Off=CF(0.0, 9.8, -9.7), Pivot=(0.0, 9.0, -10.0)}
+          > Needle [MeshPart] | Attrs={Off=CF(0.0, 9.8, -9.4), Pivot=(0.0, 9.0, -9.4), live=true}
+          > DialNumber [MeshPart] | Attrs={Off=CF(0.0, 9.3, -9.4), Pivot=(0.0, 9.3, -9.4), live=true, own=true}
+          > Bell [MeshPart] | Attrs={Off=CF(3.2, 9.6, -9.7), Pivot=(3.2, 9.9, -9.7), live=true}
+          > LanternR [MeshPart] | Attrs={Off=CF(5.0, 8.4, -9.0), Pivot=(5.0, 9.2, -9.0), live=true}
+          > LanternR_glass [MeshPart] | Attrs={Drawn="rbxassetid://139589070236907", Mask=0.6, Off=CF(5.0, 8.3, -9.0), Pivot=(5.0, 9.2, -9.0), emissive=true, live=true}
+          > LanternL [MeshPart] | Attrs={Off=CF(-5.0, 8.4, -9.0), Pivot=(-5.0, 9.2, -9.0), live=true}
+      * Cabin [Model] (39 anak)
+          > ShellFront [MeshPart] | Attrs={Off=CF(0.0, 5.5, -9.8), Pivot=(0.0, 0.0, 0.0)}
+          > ShellBack [MeshPart] | Attrs={Off=CF(0.0, 5.5, 9.7), Pivot=(0.0, 0.0, 0.0)}
+          > ShellSides [MeshPart] | Attrs={Off=CF(0.0, 5.5, 0.0), Pivot=(0.0, 0.0, 0.0)}
+          > ShellCeiling [MeshPart] | Attrs={Off=CF(0.0, 12.6, 0.0), Pivot=(0.0, 0.0, 0.0)}
+          > LampGlass [MeshPart] | Attrs={Drawn="rbxassetid://139589070236907", Mask=0.6, Off=CF(0.0, 10.4, -3.4), Pivot=(0.0, 11.0, -3.4), emissive=true, live=true}
+          > HatchTop [MeshPart] | Attrs={Off=CF(0.0, 11.0, 3.5), Pivot=(0.0, 11.0, 5.8), live=true}
+          > ShellFloor [MeshPart] | Attrs={Off=CF(0.0, -3.0, 0.0), Pivot=(0.0, 0.0, 0.0)}
+          > HatchFloorR [MeshPart] | Attrs={Off=CF(1.2, -0.1, 0.0), Pivot=(2.5, 0.0, 0.0), live=true}
+          > HatchFloorL [MeshPart] | Attrs={Off=CF(-1.2, -0.1, 0.0), Pivot=(-2.5, 0.0, 0.0), live=true}
+          > DoorL [MeshPart] | Attrs={Off=CF(-2.2, 4.3, -10.1), Pivot=(0.0, 0.0, -10.1), live=true}
+          > DoorL_glass [MeshPart] | Attrs={Off=CF(-2.2, 5.1, -10.2), Pivot=(0.0, 0.0, -10.1), glass=true, live=true, transparent=true}
+          > DoorR [MeshPart] | Attrs={Off=CF(2.2, 4.3, -10.1), Pivot=(0.0, 0.0, -10.1), live=true}
+          > DoorR_glass [MeshPart] | Attrs={Off=CF(2.2, 5.1, -10.2), Pivot=(0.0, 0.0, -10.1), glass=true, live=true, transparent=true}
+          > Dial [MeshPart] | Attrs={Off=CF(0.0, 9.8, -9.7), Pivot=(0.0, 9.0, -10.0)}
+          > Needle [MeshPart] | Attrs={Off=CF(0.0, 9.8, -9.4), Pivot=(0.0, 9.0, -9.4), live=true}
+          > DialNumber [MeshPart] | Attrs={Off=CF(0.0, 9.3, -9.4), Pivot=(0.0, 9.3, -9.4), live=true, own=true}
+          > Bell [MeshPart] | Attrs={Off=CF(3.2, 9.6, -9.7), Pivot=(3.2, 9.9, -9.7), live=true}
+          > LanternR [MeshPart] | Attrs={Off=CF(5.0, 8.4, -9.0), Pivot=(5.0, 9.2, -9.0), live=true}
+          > LanternR_glass [MeshPart] | Attrs={Drawn="rbxassetid://139589070236907", Mask=0.6, Off=CF(5.0, 8.3, -9.0), Pivot=(5.0, 9.2, -9.0), emissive=true, live=true}
+          > LanternL [MeshPart] | Attrs={Off=CF(-5.0, 8.4, -9.0), Pivot=(-5.0, 9.2, -9.0), live=true}
+  - CTE3HallLive [Folder] (98 anak)
+      * Eye [Part] (0 anak)
+      * Eye [Part] (0 anak)
+      * LiftSign1 [Part] (1 anak)
+          > LiftSign1 [SurfaceGui]
+      * Bulb [Part] (0 anak)
+      * Bulb [Part] (0 anak)
+      * Bulb [Part] (0 anak)
+      * Bulb [Part] (0 anak)
+      * Bulb [Part] (0 anak)
+      * Bulb [Part] (0 anak)
+      * LiftSign2 [Part] (1 anak)
+          > LiftSign2 [SurfaceGui]
+      * Bulb [Part] (0 anak)
+      * Bulb [Part] (0 anak)
+      * Bulb [Part] (0 anak)
+      * Bulb [Part] (0 anak)
+      * Bulb [Part] (0 anak)
+      * Bulb [Part] (0 anak)
+      * LiftSign3 [Part] (1 anak)
+          > LiftSign3 [SurfaceGui]
+      * Bulb [Part] (0 anak)
+      * Bulb [Part] (0 anak)
+      * Bulb [Part] (0 anak)
+      * Bulb [Part] (0 anak)
+      * Bulb [Part] (0 anak)
+      * Bulb [Part] (0 anak)
+      * LiftSign4 [Part] (1 anak)
+          > LiftSign4 [SurfaceGui]
+      * Bulb [Part] (0 anak)
+      * Bulb [Part] (0 anak)
+      * Bulb [Part] (0 anak)
+      * Bulb [Part] (0 anak)
+      * Bulb [Part] (0 anak)
+      * Bulb [Part] (0 anak)
+      * WallOf61 [Part] (1 anak)
+          > WallOf61 [SurfaceGui]
+      * WallTitle [Part] (1 anak)
+          > WallTitle [SurfaceGui]
+      * Records1 [Part] (1 anak)
+          > Records1 [SurfaceGui]
+      * Ten1 [Part] (1 anak)
+          > Ten1 [SurfaceGui]
+      * Records2 [Part] (1 anak)
+          > Records2 [SurfaceGui]
+      * Ten2 [Part] (1 anak)
+          > Ten2 [SurfaceGui]
+      * News [Part] (1 anak)
+          > News [SurfaceGui]
+      * Reception [Part] (1 anak)
+          > Reception [SurfaceGui]
+      * StairsSign [Part] (1 anak)
+          > StairsSign [SurfaceGui]
+      * Bulb [Part] (0 anak)
+  - Buzz [HapticEffect] (0 anak)
+  - Buzz [HapticEffect] (0 anak)
+  - Buzz [HapticEffect] (0 anak)
+  - Buzz [HapticEffect] (0 anak)
+  - Buzz [HapticEffect] (0 anak)
+  - Buzz [HapticEffect] (0 anak)
+  - Buzz [HapticEffect] (0 anak)
+  - Buzz [HapticEffect] (0 anak)
+  - Buzz [HapticEffect] (0 anak)
+  - CTE3Ride [Folder] (20 anak)
+      * Cabin [Model] (64 anak)
+          > ShellFront [MeshPart] | Attrs={Off=CF(0.0, 5.5, -9.8), Pivot=(0.0, 0.0, 0.0)}
+          > ShellBack [MeshPart] | Attrs={Off=CF(0.0, 5.5, 9.7), Pivot=(0.0, 0.0, 0.0)}
+          > ShellSides [MeshPart] | Attrs={Off=CF(0.0, 5.5, 0.0), Pivot=(0.0, 0.0, 0.0)}
+          > ShellCeiling [MeshPart] | Attrs={Off=CF(0.0, 12.6, 0.0), Pivot=(0.0, 0.0, 0.0)}
+          > LampGlass [MeshPart] | Attrs={Drawn="rbxassetid://139589070236907", Mask=0.6, Off=CF(0.0, 10.4, -3.4), Pivot=(0.0, 11.0, -3.4), emissive=true, live=true}
+          > HatchTop [MeshPart] | Attrs={Off=CF(0.0, 11.0, 3.5), Pivot=(0.0, 11.0, 5.8), live=true}
+          > ShellFloor [MeshPart] | Attrs={Off=CF(0.0, -3.0, 0.0), Pivot=(0.0, 0.0, 0.0)}
+          > HatchFloorR [MeshPart] | Attrs={Off=CF(1.2, -0.1, 0.0), Pivot=(2.5, 0.0, 0.0), live=true}
+          > HatchFloorL [MeshPart] | Attrs={Off=CF(-1.2, -0.1, 0.0), Pivot=(-2.5, 0.0, 0.0), live=true}
+          > DoorL [MeshPart] | Attrs={Off=CF(-2.2, 4.3, -10.1), Pivot=(0.0, 0.0, -10.1), live=true}
+          > DoorL_glass [MeshPart] | Attrs={Off=CF(-2.2, 5.1, -10.2), Pivot=(0.0, 0.0, -10.1), glass=true, live=true, transparent=true}
+          > DoorR [MeshPart] | Attrs={Off=CF(2.2, 4.3, -10.1), Pivot=(0.0, 0.0, -10.1), live=true}
+          > DoorR_glass [MeshPart] | Attrs={Off=CF(2.2, 5.1, -10.2), Pivot=(0.0, 0.0, -10.1), glass=true, live=true, transparent=true}
+          > Dial [MeshPart] | Attrs={Off=CF(0.0, 9.8, -9.7), Pivot=(0.0, 9.0, -10.0)}
+          > Needle [MeshPart] | Attrs={Off=CF(0.0, 9.8, -9.4), Pivot=(0.0, 9.0, -9.4), live=true}
+          > DialNumber [MeshPart] | Attrs={Off=CF(0.0, 9.3, -9.4), Pivot=(0.0, 9.3, -9.4), live=true, own=true}
+          > Bell [MeshPart] | Attrs={Off=CF(3.2, 9.6, -9.7), Pivot=(3.2, 9.9, -9.7), live=true}
+          > LanternR [MeshPart] | Attrs={Off=CF(5.0, 8.4, -9.0), Pivot=(5.0, 9.2, -9.0), live=true}
+          > LanternR_glass [MeshPart] | Attrs={Drawn="rbxassetid://139589070236907", Mask=0.6, Off=CF(5.0, 8.3, -9.0), Pivot=(5.0, 9.2, -9.0), emissive=true, live=true}
+          > LanternL [MeshPart] | Attrs={Off=CF(-5.0, 8.4, -9.0), Pivot=(-5.0, 9.2, -9.0), live=true}
+      * H96 [MeshPart] (1 anak) | Attrs={H=5.35, Off=CF(-0.1, 2.7, 0.3)}
+          > H96__hips [Bone]
+      * H19 [MeshPart] (1 anak) | Attrs={H=5.2, Off=CF(-0.0, 2.6, -0.1)}
+          > H19__hips [Bone]
+      * H97 [MeshPart] (1 anak) | Attrs={H=5.4, Off=CF(-0.2, 2.7, 0.5)}
+          > H97__hips [Bone]
+      * H91 [MeshPart] (1 anak) | Attrs={H=5.3, Off=CF(-0.0, 2.7, 0.2)}
+          > H91__hips [Bone]
+      * Hall45 [Model] (40 anak)
+          > static [MeshPart] | Attrs={Off=CF(3.3, 22.8, -44.8)}
+          > static_1 [MeshPart] | Attrs={Off=CF(-0.1, 20.0, -43.5)}
+          > static_2 [MeshPart] | Attrs={Off=CF(-8.1, 22.3, -44.8)}
+          > halo0 [MeshPart] | Attrs={Off=CF(-20.1, 33.3, -67.8), emissive=true, live=true, transparent=true}
+          > sky [MeshPart] | Attrs={Drawn="rbxassetid://82024598409470", Mask=0.6, Off=CF(0.0, 34.7, -44.7), emissive=true, live=true}
+          > boot [MeshPart] | Attrs={Off=CF(-0.4, 0.6, 1.8), live=true}
+          > taillight [MeshPart] | Attrs={Off=CF(0.0, -0.1, -0.0), emissive=true, live=true}
+          > shade [MeshPart] | Attrs={Off=CF(0.6, 0.0, -17.8), live=true, transparent=true}
+          > bulb [MeshPart] | Attrs={Off=CF(-0.0, -0.2, 0.0), emissive=true, live=true}
+          > dummy [MeshPart] | Attrs={Off=CF(-0.0, 0.6, 0.0), live=true}
+          > steam0 [MeshPart] | Attrs={Off=CF(-0.1, 0.0, 0.0), live=true, transparent=true}
+          > steam1 [MeshPart] | Attrs={Off=CF(-0.0, 0.1, -0.0), live=true, transparent=true}
+          > steam2 [MeshPart] | Attrs={Off=CF(-0.0, -0.0, -0.1), live=true, transparent=true}
+          > Side1 [Part]
+          > Side1 [Part]
+          > Side1 [Part]
+          > Side1 [Part]
+          > Side1 [Part]
+          > Side1 [Part]
+          > Side1 [Part]
+      * H90 [MeshPart] (1 anak) | Attrs={H=5.4, Off=CF(-0.0, 2.8, -0.0)}
+          > H90__hips [Bone]
+      * M79 [MeshPart] (1 anak) | Attrs={H=6.05, Off=CF(-0.0, 3.0, 0.0)}
+          > M79__hips [Bone]
+      * Meet [Model] (48 anak)
+          > Cabin [Model]
+          > Plate [Part]
+          > Post [Part]
+          > Edge [Part]
+          > Rivet [Part]
+          > Rivet [Part]
+          > Rivet [Part]
+          > Rivet [Part]
+          > Rivet [Part]
+          > Rivet [Part]
+          > Glow [Part]
+          > Plate [Part]
+          > Post [Part]
+          > Edge [Part]
+          > Rivet [Part]
+          > Rivet [Part]
+          > Rivet [Part]
+          > Rivet [Part]
+          > Rivet [Part]
+          > Rivet [Part]
+      * Blob [Part] (0 anak)
+      * Blob [Part] (0 anak)
+      * H87 [MeshPart] (1 anak) | Attrs={H=5.2, Off=CF(-0.0, 2.6, 0.2)}
+          > H87__hips [Bone]
+      * FigureLight [Part] (1 anak)
+          > PointLight [PointLight]
+      * Blob [Part] (0 anak)
+      * H43 [MeshPart] (1 anak) | Attrs={H=5.4, Off=CF(0.0, 2.9, -0.1)}
+          > H43__hips [Bone]
+      * Blob [Part] (0 anak)
+      * Blob [Part] (0 anak)
+      * Blob [Part] (0 anak)
+      * H45 [MeshPart] (1 anak) | Attrs={H=5.08, Off=CF(0.0, 2.6, -0.1)}
+          > H45__hips [Bone]
+      * Hall12 [Model] (33 anak)
+          > static [MeshPart] | Attrs={Off=CF(-0.0, 8.7, -33.6)}
+          > static_1 [MeshPart] | Attrs={Off=CF(4.5, 7.8, -35.3)}
+          > static_2 [MeshPart] | Attrs={Off=CF(-3.9, 7.6, -35.3)}
+          > sky [MeshPart] | Attrs={Drawn="rbxassetid://125867605898425", Mask=0.6, Off=CF(0.0, 37.0, -44.0), emissive=true, live=true}
+          > head [MeshPart] | Attrs={Off=CF(0.2, -0.7, -0.0), live=true}
+          > head_g [MeshPart] | Attrs={Off=CF(0.2, -1.0, 0.0), emissive=true, live=true}
+          > can [MeshPart] | Attrs={Off=CF(0.0, 1.8, -0.0), live=true}
+          > guy [MeshPart] | Attrs={Off=CF(-0.1, 3.0, -0.3), live=true}
+          > guy_eyes [MeshPart] | Attrs={Off=CF(0.2, 3.2, 0.3), emissive=true, live=true}
+          > shade [MeshPart] | Attrs={Off=CF(-2.0, -0.6, -4.3), live=true, transparent=true}
+          > bit0 [MeshPart] | Attrs={Off=CF(0.0, 0.1, -0.0), live=true}
+          > bit1 [MeshPart] | Attrs={Off=CF(-0.0, 0.0, -0.0), live=true}
+          > bit2 [MeshPart] | Attrs={Off=CF(-0.0, 0.0, 0.1), live=true}
+          > bit3 [MeshPart] | Attrs={Off=CF(-0.0, -0.0, -0.1), live=true}
+          > bit4 [MeshPart] | Attrs={Off=CF(0.0, 0.0, -0.1), live=true}
+          > bit5 [MeshPart] | Attrs={Off=CF(0.1, 0.1, 0.0), live=true}
+          > smoke0 [MeshPart] | Attrs={Off=CF(0.6, 0.4, -0.2), live=true, transparent=true}
+          > smoke1 [MeshPart] | Attrs={Off=CF(0.5, 0.4, 0.0), live=true, transparent=true}
+          > smoke2 [MeshPart] | Attrs={Off=CF(0.5, 0.4, -0.1), live=true, transparent=true}
+          > Side1 [Part]
+  - Buzz [HapticEffect] (0 anak)
+
+[G] ISI REPLICATEDSTORAGE (Remote, Module, Folder):
+  [Folder] ReplicatedStorage.CTE3Models | Attrs={ch_101=88681103018807, ch_201=88962577426939, ch_202=136494446985320, ch_203=77396624041839, ch_204=118243726791104, ch_501=131373160202865, ch_502=90531644750922, ch_503=136019548023000, ch_504=106853417484106, ch_505=102548771571712, ch_506=80157500375082, ch_507=140116376381061, ch_508=109257763447919, ch_509=108691850350191, ch_510=121173870296676, ch_511=96410347593746, ch_512=116030752180992, ch_513=96246773007188, ch_514=93724601841329, ch_515=118425640442138, ch_516=77518117340250, ch_517=98784646678159, ch_518=70472458624994, ch_519=108730676523599, ch_520=83993547560250, ch_521=103705576747277, ch_522=94217492044827, ch_523=88891942166155, ch_524=131671120785699, ch_525=117292574792165, ch_526=122502810927675, ch_527=134219117747813, ch_528=119538620652789, ch_529=126033757452390, ch_530=86353444788218, ch_531=103702664519349, ch_532=110801957884503, ch_533=117303315036350, ch_534=91518981912073, ch_535=99689184866354, ch_536=95393966800667, ch_537=125233857792874, ch_538=73541168161291, ch_539=100036996785084, ch_540=133452795662566, ch_543=81631511923624, ch_544=75699796440974, ch_545=101194495626028, ch_546=80271657720782, ch_547=132016038149694, ch_548=113965641704002, ch_549=120610593026306, ch_550=85058926717840, ch_551=137119839164719, ch_552=80361899872670, ch_553=85886296453613, ch_554=72457036019262, ch_555=109098054207783, ch_556=133223586986447, ch_557=99155943186450, ch_558=91990005867551, ch_559=75871353486933, ch_560=122514355480141, ch_561=133513541059719, ch_562=138040661082627, ch_563=112205207328062, ch_564=104186036197351, ch_565=111737573264143, ch_566=138707463754455, ch_567=105881944658107, ch_568=78219471438899, ch_569=125861154123246, ch_570=97924624145969, ch_571=123714593597147, ch_572=89101303026268, ch_573=75000700875844, ch_574=107978822618644, ch_575=72297712689910, ch_576=117171686625487, ch_577=104466869854948, ch_578=139493909462438, ch_579=81091488598713, ch_580=93350776057053, ch_581=135872513550588, ch_582=121205127725524, ch_583=94308526788860, ch_584=99391303908423, ch_585=104178098098381, ch_586=88219685506903, ch_587=98489475904267, ch_588=123222872144234, ch_589=101281009777224, ch_590=125066638531418, ch_591=88579712532656, ch_592=120340567991981, ch_593=110465431891899, ch_594=93347518476971, ch_595=124075543541818, ch_596=71471515538578, ch_597=97936984448864, ch_598=74017618789806, ch_599=133297256531569, ch_600=83179562374281, ch_601=72110272571376, ch_602=86041088195260, ch_603=118084117018448, ch_604=93343653099335, ch_605=120439881423369, ch_606=81100193135890, ch_607=101596556060274, ch_608=137721633677624, ch_609=128224353842920, ch_610=90695204660932, ch_611=124392345715752, ch_612=133674272389050, ch_613=132097354379626, ch_614=81824296922321, ch_615=90678126674353, ch_616=127385607289503, ch_617=134460706048996, ch_618=125915283972124, ch_619=106332052766261, ch_620=81900318900761, ch_621=91153726405570, ch_622=140139532533098, ch_623=101811774119205, ch_624=123184257064617, ch_625=134263192014994, ch_626=121610361310424, ch_627=111441352251497, ch_628=100984425591196, ch_629=98207970254898, ch_630=117874844856201, ch_631=117415629355783, ch_632=83562419984219, ch_633=82790840350778, ch_634=134460362513241, ch_635=93980899116418, ch_636=137836182600132, ch_637=96712717290616, ch_638=77213938352049, ch_639=124763598676796, ch_640=126754417102448, ch_641=110247156823178, ch_642=78889535074722, ch_643=84162377742000, ch_644=131476080039296, ch_645=123144176103455, ch_646=103345066083360, ch_647=108147759832393, ch_648=82170341127977, ch_649=91057095207550, ch_650=84727536567285, ch_651=101391312811156, ch_652=113502621805075, ch_653=121462469389423, ch_654=96118757987100, ch_655=100507845739282, ch_656=99489085054521, ch_657=114058375023364, ch_658=111220872660005, ch_659=92030112258570, ch_660=132494449134293, ch_661=80503662421698, ch_662=129985302496166, ch_663=82122748077842, ch_664=121945594006360, ch_665=100622693420436, ch_666=81701210242669, ch_667=137021468719442, ch_668=71367992819607, ch_669=123871016166950, ch_670=82342280091801, ch_671=136709469070454, ch_672=132982708563772, ch_673=112821479520919, ch_674=74201046738063, ch_675=85770804815984, ch_676=94678854138934, ch_677=109438041429710, ch_678=80283005212722, ch_679=117960268548445, ch_680=109802833687894, ch_681=121259747128961, ch_682=95071617424501, ch_683=116643881414410, ch_684=87089906509454, ch_685=105259741469202, ch_686=129627338358660, ch_687=77127492101490, ch_688=96014052338100, ch_689=85742428182739, ch_690=138464224896663, ch_691=90037537482700, ch_692=139168094248092, ch_693=87328322955962, ch_694=121513197508749, ch_695=119648994247493, ch_696=74351721270868, ch_697=96518588292021, ch_698=88081120698330, ch_699=135262185355039, ch_700=134662365290190, ch_701=80960385975535, ch_702=93254575608744, ch_703=139278919322357, ch_704=122148537049062, ch_705=131736925493895, ch_706=84727238367438, ch_707=93881693890686, ch_708=122629884306653, ch_709=82847885816981, ch_710=139221912610888, ch_711=75464783569426, ch_712=94417812265522, ch_713=70953425289781, ch_714=74032408927123, ch_715=86299082630115, ch_716=134493015649679, ch_717=79145048442237, hl_102=88403925912091, hl_201=112289997544434, hl_203=117068688165108, hl_204=140202262519083, hl_205=105809353980541, hl_207=116658137472304, hl_247=80527854750207, hl_401=121749898052802, hl_402=120811627104731, hl_501=128458657000483, hl_502=110400788932629, hl_503=111643189145983, hl_504=126249012177264, hl_505=91560723265725, hl_506=72467803630558, hl_507=109068458629999, hl_508=124702923558895, hl_509=86397187696986, hl_510=103639017736501, hl_511=140416785964370, hl_512=93512544618556, hl_513=136981565844268, hl_514=115136144312168, hl_515=73528533279107, hl_516=76040828790037, hl_517=82491645714950, hl_518=132636647160381, hl_519=71054988630122, hl_520=88263969110073, hl_521=123102981004184, hl_522=77162159446684, hl_523=110304456823841, hl_524=107469790192459, hl_525=131540191725153, hl_526=114071410559477, hl_527=131192470247684, hl_528=79963261892458, hl_529=91543519964272, hl_530=135161815180192, hl_531=140044090833557, hl_532=118596336260138, hl_533=87444245560504, hl_534=124584992635303, hl_535=118737140812777, hl_536=97974060768547, hl_537=122773342026442, hl_538=129028597138261, hl_539=71884314507016, hl_540=81001980530080, hl_541=139579804514420, hl_542=128904064004386, hl_543=95492350058447, hl_544=134174701322380, hl_545=117955009990088, hl_546=95634165304289, hl_547=76333063773953, hl_548=83084695255212, hl_549=116728768058708, hl_550=119552033738954, hl_551=79825516645879, hl_552=103412541331326, hl_553=114890918935977, hl_554=129321903594355, hl_555=119713048865241, hl_556=72411941780766, hl_557=92615914559302, hl_558=79218809439247, hl_559=122666505780472, hl_560=108475747365284, hl_561=131922327087625, hl_562=85003832790043, hl_563=76786321125820, hl_564=126135473200828, hl_565=126472566294879, hl_566=92544591791192, hl_567=89869954196269, hl_568=136142756091205, hl_569=107062501544598, hl_570=138696817294743, hl_571=72842580493595, hl_572=83530192201500, hl_573=112859121190016, hl_574=86225345097856, hl_575=94242289490376, hl_576=79679797472135, hl_577=126695603731797, hl_578=95047557195246, hl_579=138666720113697, hl_580=117293901748353, hl_581=98118795801884, hl_582=76278608360931, hl_583=106897383706006}
+  [Folder] ReplicatedStorage.CTE3Models.Chars
+  [Folder] ReplicatedStorage.CTE3Models.Cabin | Attrs={crack1="rbxassetid://123673051808218", crack2="rbxassetid://82288288357839", crack3="rbxassetid://124759045751138", glass_off="rbxassetid://104124730690844", glass_red="rbxassetid://80905721737086", lobby_light="rbxassetid://99069587499503", lobby_shine="rbxassetid://79614297481130", marks="rbxassetid://134101254971550"}
+  [Folder] ReplicatedStorage.CTE3Models.Halls
+  [Folder] ReplicatedStorage.CTE3Models.Lobby
+  [Folder] ReplicatedStorage.CTE3 | Attrs={Stock=true}
+  [ModuleScript] ReplicatedStorage.CTE3.Plan3
+  [ModuleScript] ReplicatedStorage.CTE3.LobbyData
+  [ModuleScript] ReplicatedStorage.CTE3.MetaPeople
+  [ModuleScript] ReplicatedStorage.CTE3.Words3
+  [ModuleScript] ReplicatedStorage.CTE3.Net
+  [RemoteEvent] ReplicatedStorage.CTE3.Net.Net
+  [UnreliableRemoteEvent] ReplicatedStorage.CTE3.Net.NetU
+  [ModuleScript] ReplicatedStorage.CTE3.MetaRules
+  [ModuleScript] ReplicatedStorage.CTE3.Config
+  [ModuleScript] ReplicatedStorage.CTE3.Words3Names
+  [ModuleScript] ReplicatedStorage.CTE3.Rules
+  [ModuleScript] ReplicatedStorage.CTE3.Words3More
+  [ModuleScript] ReplicatedStorage.CTE3.SoundVoices
+  [ModuleScript] ReplicatedStorage.CTE3.FaceImages
+  [ModuleScript] ReplicatedStorage.CTE3.SoundBank
+  [ModuleScript] ReplicatedStorage.CTE3.LobbyImages
+  [ModuleScript] ReplicatedStorage.CTE3.Portraits
+  [ModuleScript] ReplicatedStorage.CTE3.SoundScenes
+  [ModuleScript] ReplicatedStorage.CTE3.Words3Voice
+  [ModuleScript] ReplicatedStorage.CTE3.HallFx
+  [ModuleScript] ReplicatedStorage.CTE3.Words3Say
+  [ModuleScript] ReplicatedStorage.CTE3.ModelData
+  [ModuleScript] ReplicatedStorage.CTE3.FirstLook
+  [ModuleScript] ReplicatedStorage.CTE3.Tempo
+  [ModuleScript] ReplicatedStorage.CTE3.StockNeeds
+  [Folder] ReplicatedStorage.CTE3.anim
+  [ModuleScript] ReplicatedStorage.CTE3.anim.Hulls
+  [ModuleScript] ReplicatedStorage.CTE3.anim.Rig
+  [ModuleScript] ReplicatedStorage.CTE3.anim.Clips
+  [ModuleScript] ReplicatedStorage.CTE3.anim.ClipData3
+  [ModuleScript] ReplicatedStorage.CTE3.anim.GlassActs
+  [ModuleScript] ReplicatedStorage.CTE3.anim.SceneHost
+  [ModuleScript] ReplicatedStorage.CTE3.anim.HidePlaces
+  [ModuleScript] ReplicatedStorage.CTE3.anim.Puppet
+  [ModuleScript] ReplicatedStorage.CTE3.anim.GlassEat
+  [ModuleScript] ReplicatedStorage.CTE3.anim.Moves
+  [ModuleScript] ReplicatedStorage.CTE3.anim.Actors
+  [ModuleScript] ReplicatedStorage.CTE3.anim.ClipData2
+  [ModuleScript] ReplicatedStorage.CTE3.anim.ClipData1
+  [ModuleScript] ReplicatedStorage.CTE3.anim.ClipData4
+  [ModuleScript] ReplicatedStorage.CTE3.anim.EyePlaces
+  [ModuleScript] ReplicatedStorage.CTE3.anim.Sideway
+  [ModuleScript] ReplicatedStorage.CTE3.anim.Oddities
+  [ModuleScript] ReplicatedStorage.CTE3.anim.Snatch
+  [Folder] ReplicatedStorage.CTE3.halls | Attrs={All="23 11 27 26 25 1 12 21 20 17 18 2 19 24 16 13 14 10 15 22 82 6 66 79 57 31 46 81 71 83 4 61 36 7 35 50 53 75 7..."}
+  [ModuleScript] ReplicatedStorage.CTE3.halls.26
+  [ModuleScript] ReplicatedStorage.CTE3.halls.12
+  [ModuleScript] ReplicatedStorage.CTE3.halls.18
+  [ModuleScript] ReplicatedStorage.CTE3.halls.13
+  [ModuleScript] ReplicatedStorage.CTE3.halls.15
+  [ModuleScript] ReplicatedStorage.CTE3.halls.71
+  [ModuleScript] ReplicatedStorage.CTE3.halls.61
+  [ModuleScript] ReplicatedStorage.CTE3.halls.36
+  [ModuleScript] ReplicatedStorage.CTE3.halls.50
+  [ModuleScript] ReplicatedStorage.CTE3.halls.53
+  [ModuleScript] ReplicatedStorage.CTE3.halls.44
+  [ModuleScript] ReplicatedStorage.CTE3.halls.41
+  [ModuleScript] ReplicatedStorage.CTE3.halls.32
+  [ModuleScript] ReplicatedStorage.CTE3.halls.69
+  [ModuleScript] ReplicatedStorage.CTE3.halls.51
+  [ModuleScript] ReplicatedStorage.CTE3.halls.38
+  [ModuleScript] ReplicatedStorage.CTE3.halls.52
+  [ModuleScript] ReplicatedStorage.CTE3.halls.67
+  [ModuleScript] ReplicatedStorage.CTE3.halls.73
+  [ModuleScript] ReplicatedStorage.CTE3.halls.55
+  [ModuleScript] ReplicatedStorage.CTE3.halls.14
+  [ModuleScript] ReplicatedStorage.CTE3.halls.75
+  [ModuleScript] ReplicatedStorage.CTE3.halls.28
+  [ModuleScript] ReplicatedStorage.CTE3.halls.45
+  [ModuleScript] ReplicatedStorage.CTE3.halls.7
+  [ModuleScript] ReplicatedStorage.CTE3.halls.10
+  [Folder] ReplicatedStorage.CTE3.scenes | Attrs={All="door n07 k01 s06 dad d11 k07 n04 waddle d07 d01 finale s07 d04 flop legs k10 n06 ink e03 s05 k05 k12 static fl..."}
+  [ModuleScript] ReplicatedStorage.CTE3.scenes.k05
+  [ModuleScript] ReplicatedStorage.CTE3.scenes.giant
+  [ModuleScript] ReplicatedStorage.CTE3.scenes.k02
+  [ModuleScript] ReplicatedStorage.CTE3.scenes.sixseven
+  [ModuleScript] ReplicatedStorage.CTE3.scenes.gift
+  [ModuleScript] ReplicatedStorage.CTE3.scenes.n10
+  [Folder] ReplicatedStorage.CTE3.scenes.lib
+  [ModuleScript] ReplicatedStorage.CTE3.scenes.lib.Kit8
+  [ModuleScript] ReplicatedStorage.CTE3.scenes.lib.Kit2
+  [ModuleScript] ReplicatedStorage.CTE3.scenes.lib.Kit3
+  [ModuleScript] ReplicatedStorage.CTE3.scenes.lib.Kit7
+  [ModuleScript] ReplicatedStorage.CTE3.scenes.lib.BeePoints
+  [ModuleScript] ReplicatedStorage.CTE3.scenes.lib.Kit9
+  [ModuleScript] ReplicatedStorage.CTE3.scenes.lib.Kit6
+  [ModuleScript] ReplicatedStorage.CTE3.scenes.lib.Kit5
+  [ModuleScript] ReplicatedStorage.CTE3.scenes.lib.Kit4
+  [ModuleScript] ReplicatedStorage.CTE3.scenes.lib.Kit1
+  [ModuleScript] ReplicatedStorage.CTE3.scenes.lib.Kit11
+  [ModuleScript] ReplicatedStorage.CTE3.scenes.lib.Kit10
+  [ModuleScript] ReplicatedStorage.CTE3.scenes.d07
+  [ModuleScript] ReplicatedStorage.CTE3.scenes.hen
+  [ModuleScript] ReplicatedStorage.CTE3.scenes.d05
+  [Folder] ReplicatedStorage.CTE3.chars | Attrs={All="H51 H29 H08 H10 H14 H19 H01 H32 H17 H12 H37 H58 H06 H60 H55 H02 H39 H53 H45 H43 H54 H34 H25 H16 H11 H15 H13 H5..."}
+  [ModuleScript] ReplicatedStorage.CTE3.chars.H19
+  [ModuleScript] ReplicatedStorage.CTE3.chars.H01
+  [ModuleScript] ReplicatedStorage.CTE3.chars.H32
+  [ModuleScript] ReplicatedStorage.CTE3.chars.H58
+  [ModuleScript] ReplicatedStorage.CTE3.chars.H02
+  [ModuleScript] ReplicatedStorage.CTE3.chars.H45
+  [ModuleScript] ReplicatedStorage.CTE3.chars.H43
+  [ModuleScript] ReplicatedStorage.CTE3.chars.H61
+  [ModuleScript] ReplicatedStorage.CTE3.chars.H04
+  [ModuleScript] ReplicatedStorage.CTE3.chars.P_beardballoon
+  [ModuleScript] ReplicatedStorage.CTE3.chars.P_cuckoo
+  [ModuleScript] ReplicatedStorage.CTE3.chars.H96
+  [ModuleScript] ReplicatedStorage.CTE3.chars.P_oakdoor
+  [ModuleScript] ReplicatedStorage.CTE3.chars.M75
+  [ModuleScript] ReplicatedStorage.CTE3.chars.P_eggbag
+  [ModuleScript] ReplicatedStorage.CTE3.chars.P_bearer1
+  [ModuleScript] ReplicatedStorage.CTE3.chars.P_sock
+  [ModuleScript] ReplicatedStorage.CTE3.chars.M134
+  [ModuleScript] ReplicatedStorage.CTE3.chars.P_rug
+  [ModuleScript] ReplicatedStorage.CTE3.chars.P_curtain
+  [ModuleScript] ReplicatedStorage.CTE3.chars.P_bearer2
+  [ModuleScript] ReplicatedStorage.CTE3.chars.H70
+  [ModuleScript] ReplicatedStorage.CTE3.chars.P_sleeperbig
+  [ModuleScript] ReplicatedStorage.CTE3.chars.P_beebig
+  [ModuleScript] ReplicatedStorage.CTE3.chars.P_canvas
+  [ModuleScript] ReplicatedStorage.CTE3.chars.H98
+  [ModuleScript] ReplicatedStorage.CTE3.chars.P_primabig
+  [ModuleScript] ReplicatedStorage.CTE3.chars.P_rabbitpeek
+  [ModuleScript] ReplicatedStorage.CTE3.chars.P_inkman
+  [ModuleScript] ReplicatedStorage.CTE3.chars.P_bush
+  [ModuleScript] ReplicatedStorage.CTE3.chars.P_airmail
+  [ModuleScript] ReplicatedStorage.CTE3.chars.P_santabig
+  [ModuleScript] ReplicatedStorage.CTE3.chars.P_prima14
+  [ModuleScript] ReplicatedStorage.CTE3.chars.M93
+  [ModuleScript] ReplicatedStorage.CTE3.chars.P_bird
+  [ModuleScript] ReplicatedStorage.CTE3.chars.P_birdbig
+  [ModuleScript] ReplicatedStorage.CTE3.chars.P_rugroll
+  [ModuleScript] ReplicatedStorage.CTE3.chars.P_hole
+  [ModuleScript] ReplicatedStorage.CTE3.chars.P_tinyH
+  [ModuleScript] ReplicatedStorage.CTE3.chars.P_rugflat
+  [ModuleScript] ReplicatedStorage.CTE3.chars.P_bearer4
+  [ModuleScript] ReplicatedStorage.CTE3.chars.P_washer
+  [ModuleScript] ReplicatedStorage.CTE3.chars.P_giftmouth
+  [ModuleScript] ReplicatedStorage.CTE3.chars.H97
+  [ModuleScript] ReplicatedStorage.CTE3.chars.M95
+  [ModuleScript] ReplicatedStorage.CTE3.chars.P_lattice
+  [ModuleScript] ReplicatedStorage.CTE3.chars.M71
+  [ModuleScript] ReplicatedStorage.CTE3.chars.P_glitchbig
+  [ModuleScript] ReplicatedStorage.CTE3.chars.P_fifth
+  [ModuleScript] ReplicatedStorage.CTE3.chars.P_rabbitear
+  [ModuleScript] ReplicatedStorage.CTE3.chars.H89
+  [ModuleScript] ReplicatedStorage.CTE3.chars.P_brownhat
+  [ModuleScript] ReplicatedStorage.CTE3.chars.P_moonboot
+  [ModuleScript] ReplicatedStorage.CTE3.chars.P_tinyM
+  [ModuleScript] ReplicatedStorage.CTE3.chars.P_operator
+  [ModuleScript] ReplicatedStorage.CTE3.chars.M16
+  [ModuleScript] ReplicatedStorage.CTE3.chars.M86
+  [ModuleScript] ReplicatedStorage.CTE3.chars.M24
+  [ModuleScript] ReplicatedStorage.CTE3.chars.P_porthole
+  [ModuleScript] ReplicatedStorage.CTE3.chars.H91
+  [ModuleScript] ReplicatedStorage.CTE3.chars.P_tophat
+  [ModuleScript] ReplicatedStorage.CTE3.chars.M87
+  [ModuleScript] ReplicatedStorage.CTE3.chars.P_giftbox
+  [ModuleScript] ReplicatedStorage.CTE3.chars.P_bearer3
+  [ModuleScript] ReplicatedStorage.CTE3.chars.P_necklump
+  [ModuleScript] ReplicatedStorage.CTE3.chars.P_opbig
+  [ModuleScript] ReplicatedStorage.CTE3.chars.H77
+  [ModuleScript] ReplicatedStorage.CTE3.chars.P_rabbitbig
+  [ModuleScript] ReplicatedStorage.CTE3.chars.P_bighat
+  [ModuleScript] ReplicatedStorage.CTE3.chars.P_neck
+  [ModuleScript] ReplicatedStorage.CTE3.chars.P_senderbig
+  [ModuleScript] ReplicatedStorage.CTE3.chars.M133
+  [ModuleScript] ReplicatedStorage.CTE3.chars.M203
+  [ModuleScript] ReplicatedStorage.CTE3.chars.H78
+  [ModuleScript] ReplicatedStorage.CTE3.chars.H86
+  [ModuleScript] ReplicatedStorage.CTE3.chars.M174
+  [ModuleScript] ReplicatedStorage.CTE3.chars.H63
+  [ModuleScript] ReplicatedStorage.CTE3.chars.M01
+  [ModuleScript] ReplicatedStorage.CTE3.chars.M171
+  [ModuleScript] ReplicatedStorage.CTE3.chars.H87
+  [ModuleScript] ReplicatedStorage.CTE3.chars.M76
+  [ModuleScript] ReplicatedStorage.CTE3.chars.H76
+  [ModuleScript] ReplicatedStorage.CTE3.chars.M52
+  [ModuleScript] ReplicatedStorage.CTE3.chars.M73
+  [ModuleScript] ReplicatedStorage.CTE3.chars.M103
+  [ModuleScript] ReplicatedStorage.CTE3.chars.H90
+  [ModuleScript] ReplicatedStorage.CTE3.chars.M109
+  [ModuleScript] ReplicatedStorage.CTE3.chars.M79
+  [ModuleScript] ReplicatedStorage.CTE3.chars.M80
+  [ModuleScript] ReplicatedStorage.CTE3.chars.M157
+  [ModuleScript] ReplicatedStorage.CTE3.chars.H54
+  [ModuleScript] ReplicatedStorage.CTE3.chars.M74
+  [ModuleScript] ReplicatedStorage.CTE3.chars.H79
+  [ModuleScript] ReplicatedStorage.CTE3.chars.M96 | Attrs={Needs="H79"}
+  [ModuleScript] ReplicatedStorage.CTE3.chars.H93
+  [ModuleScript] ReplicatedStorage.CTE3.chars.M124
+  [ModuleScript] ReplicatedStorage.CTE3.chars.H94
+  [ModuleScript] ReplicatedStorage.CTE3.chars.H81
+  [ModuleScript] ReplicatedStorage.CTE3.chars.H03
+  [ModuleScript] ReplicatedStorage.CTE3.chars.M192
+  [ModuleScript] ReplicatedStorage.CTE3.chars.H64
+  [ModuleScript] ReplicatedStorage.CTE3.chars.H06
+  [ModuleScript] ReplicatedStorage.CTE3.chars.M188 | Attrs={Needs="H79"}
+  [ModuleScript] ReplicatedStorage.CTE3.chars.M102
+  [Folder] ReplicatedStorage.CTE3.client
+  [ModuleScript] ReplicatedStorage.CTE3.client.PrizeKey
+  [ModuleScript] ReplicatedStorage.CTE3.client.Meet
+  [ModuleScript] ReplicatedStorage.CTE3.client.Gags
+  [ModuleScript] ReplicatedStorage.CTE3.client.HudWhy
+  [ModuleScript] ReplicatedStorage.CTE3.client.HudHeart
+  [ModuleScript] ReplicatedStorage.CTE3.client.Gate
+  [ModuleScript] ReplicatedStorage.CTE3.client.HudLine
+  [ModuleScript] ReplicatedStorage.CTE3.client.HudGot
+  [ModuleScript] ReplicatedStorage.CTE3.client.HudAim
+  [ModuleScript] ReplicatedStorage.CTE3.client.Omen
+  [ModuleScript] ReplicatedStorage.CTE3.client.Sides
+  [ModuleScript] ReplicatedStorage.CTE3.client.Hard
+  [ModuleScript] ReplicatedStorage.CTE3.client.HudEmote
+  [ModuleScript] ReplicatedStorage.CTE3.client.Line
+  [ModuleScript] ReplicatedStorage.CTE3.client.Eyes
+  [ModuleScript] ReplicatedStorage.CTE3.client.Twin
+  [ModuleScript] ReplicatedStorage.CTE3.client.SideHand
+  [ModuleScript] ReplicatedStorage.CTE3.client.Auto
+  [ModuleScript] ReplicatedStorage.CTE3.client.HallLifts
+  [ModuleScript] ReplicatedStorage.CTE3.client.Director
+  [ModuleScript] ReplicatedStorage.CTE3.client.Film
+  [ModuleScript] ReplicatedStorage.CTE3.client.HallFolk
+  [ModuleScript] ReplicatedStorage.CTE3.client.Buzz
+  [ModuleScript] ReplicatedStorage.CTE3.client.HallWorld
+  [ModuleScript] ReplicatedStorage.CTE3.client.Hud
+  [ModuleScript] ReplicatedStorage.CTE3.client.Life
+  [ModuleScript] ReplicatedStorage.CTE3.client.Skin
+  [ModuleScript] ReplicatedStorage.CTE3.client.Scenes
+  [ModuleScript] ReplicatedStorage.CTE3.client.Talk
+  [ModuleScript] ReplicatedStorage.CTE3.client.Ear
+  [ModuleScript] ReplicatedStorage.CTE3.client.Cabin
+  [ModuleScript] ReplicatedStorage.CTE3.client.Over
+  [ModuleScript] ReplicatedStorage.CTE3.client.Dark
+  [ModuleScript] ReplicatedStorage.CTE3.client.Reels
+  [ModuleScript] ReplicatedStorage.CTE3.client.Faces
+  [ModuleScript] ReplicatedStorage.CTE3.client.Glow
+  [ModuleScript] ReplicatedStorage.CTE3.client.Sfx
+  [ModuleScript] ReplicatedStorage.CTE3.client.Wire
+  [ModuleScript] ReplicatedStorage.CTE3.client.Safe
+  [ModuleScript] ReplicatedStorage.CTE3.client.Shaft
+  [ModuleScript] ReplicatedStorage.CTE3.client.Signs
+  [ModuleScript] ReplicatedStorage.CTE3.client.CabinLook
+  [ModuleScript] ReplicatedStorage.CTE3.client.Stage
+  [ModuleScript] ReplicatedStorage.CTE3.client.CabinGlass
+  [ModuleScript] ReplicatedStorage.CTE3.client.Play
+  [ModuleScript] ReplicatedStorage.CTE3.client.Hands
+  [ModuleScript] ReplicatedStorage.CTE3.client.Input
+  [ModuleScript] ReplicatedStorage.CTE3.client.HallSigns
+  [ModuleScript] ReplicatedStorage.CTE3.client.Stock
+  [ModuleScript] ReplicatedStorage.CTE3.client.Bodies
+  [ModuleScript] ReplicatedStorage.CTE3.client.Cards
+  [ModuleScript] ReplicatedStorage.CTE3.client.Fx
+  [ModuleScript] ReplicatedStorage.CTE3.client.Riders
+  [ModuleScript] ReplicatedStorage.CTE3.client.Stuck
+  [ModuleScript] ReplicatedStorage.CTE3.client.Roof
+  [ModuleScript] ReplicatedStorage.CTE3.client.Halls
+  [ModuleScript] ReplicatedStorage.CTE3.client.Avatar
+  [ModuleScript] ReplicatedStorage.CTE3.client.Veil
+  [ModuleScript] ReplicatedStorage.CTE3.client.Demo
+  [ModuleScript] ReplicatedStorage.CTE3.client.Loop
+  [ModuleScript] ReplicatedStorage.CTE3.client.View
+  [Folder] ReplicatedStorage.CTE3.client.Windows
+  [ModuleScript] ReplicatedStorage.CTE3.client.Windows.Admin
+  [ModuleScript] ReplicatedStorage.CTE3.client.Windows.HallNook
+  [ModuleScript] ReplicatedStorage.CTE3.client.Windows.HallParts
+  [ModuleScript] ReplicatedStorage.CTE3.client.Windows.HallLift
+  [ModuleScript] ReplicatedStorage.CTE3.client.Windows.HallPrize
+  [ModuleScript] ReplicatedStorage.CTE3.client.Windows.HallWash
+  [ModuleScript] ReplicatedStorage.CTE3.client.Windows.HallGifts
+  [ModuleScript] ReplicatedStorage.CTE3.client.Windows.Notify
+  [ModuleScript] ReplicatedStorage.CTE3.client.Windows.Revive
+  [ModuleScript] ReplicatedStorage.CTE3.client.Windows.Summary
+  [ModuleScript] ReplicatedStorage.CTE3.client.Windows.Things
+  [ModuleScript] ReplicatedStorage.CTE3.client.Windows.HallLeaders
+
+====================================================================
+=== SNAPSHOT #2 | PLACE: 107709631459673 | GAME: 10797140027 | VER: 117 ===
+Waktu Client : 295.10
+Posisi Player: (1203.2, 502.7, 3998.2) | Attrs={CTE3_PLACED=true, CTE3_STARTED=true, CTE3_T_BODY=5.65, CTE3_T_GAME=2.21, CTE3_T_OPEN=6.1, CTE3_T_START=3.11, CTE3_WALLS=3.1, CTE3_WALLS_MISSING=7, Rank3=2}
+Char Meta    : Workspace.kimtan380
+
+[A] TOMBOL INTERAKSI 3D (ProximityPrompt & ClickDetector):
+  [Prompt] Workspace.CTE3HallLive.PhoneSpot.ProximityPrompt | Enabled=false Action="BICARA" Obj="" Hold=0.00 Dist=4209.8m Pos=(-58.6, 4.0, 13.0)
+
+[B] MODEL NPC / ANOMALI / ENTITY AKTIF (NON-PLAYER):
+  (Belum ada Model Humanoid/AnimController non-player di Workspace)
+
+[C] OBJEK & PART PENTING DEKAT PEMAIN (<= 75 STUD):
+  [  1.3m] [MeshPart] Workspace.CTE3Hands.charm1 Pos=(1202.1, 503.4, 3997.9) Size=(0.2, 0.2, 0.1) Trans=0.00 CanCollide=false | Attrs={Off=CF(0.0, -0.4, 0.0), live=true}
+  [  1.3m] [MeshPart] Workspace.CTE3Hands.ArmL Pos=(1202.0, 503.2, 3997.9) Size=(0.8, 1.3, 1.0) Trans=0.00 CanCollide=false | Attrs={Off=CF(-0.7, -1.5, -0.0), Pivot=(0.0, 0.0, 0.0), live=true}
+  [  1.4m] [MeshPart] Workspace.CTE3Hands.Remote Pos=(1202.3, 503.6, 3997.8) Size=(0.4, 0.9, 0.1) Trans=0.00 CanCollide=false | Attrs={Off=CF(0.0, -0.2, 0.0), Pivot=(0.0, 0.0, 0.0), live=true}
+  [  1.4m] [MeshPart] Workspace.CTE3Hands.Button Pos=(1202.3, 503.7, 3997.8) Size=(0.1, 0.1, 0.1) Trans=0.00 CanCollide=false | Attrs={Off=CF(0.0, -0.1, 0.2), Pivot=(0.0, -0.1, 0.1), live=true}
+  [  1.4m] [MeshPart] Workspace.CTE3Hands.Thumb Pos=(1202.1, 503.6, 3997.9) Size=(0.2, 0.1, 0.2) Trans=0.00 CanCollide=false | Attrs={Off=CF(-0.5, -0.4, 0.3), Pivot=(-0.8, -0.4, 0.2), live=true}
+  [  1.5m] [MeshPart] Workspace.CTE3Hands.Screen Pos=(1202.3, 503.9, 3997.8) Size=(0.2, 0.1, 0.0) Trans=0.00 CanCollide=false | Attrs={Off=CF(0.0, 0.3, 0.2), Pivot=(0.0, 0.3, 0.1), emissive=true, live=true, own=true}
+  [  1.6m] [MeshPart] Workspace.CTE3Hands.ThumbUp Pos=(1204.5, 502.8, 3997.4) Size=(0.1, 0.3, 0.2) Trans=1.00 CanCollide=false | Attrs={Off=CF(-0.2, 0.7, 0.3), Pivot=(-0.2, 0.4, 0.4), live=true}
+  [  1.6m] [MeshPart] Workspace.CTE3Hands.Lamp4 Pos=(1202.4, 504.0, 3997.7) Size=(0.1, 0.0, 0.0) Trans=1.00 CanCollide=false | Attrs={Off=CF(0.3, 0.6, 0.2), Pivot=(0.3, 0.6, 0.1), emissive=true, live=true}
+  [  1.6m] [MeshPart] Workspace.CTE3Hands.Lamp3 Pos=(1202.3, 504.0, 3997.8) Size=(0.1, 0.0, 0.0) Trans=1.00 CanCollide=false | Attrs={Off=CF(0.1, 0.6, 0.2), Pivot=(0.1, 0.6, 0.1), emissive=true, live=true}
+  [  1.6m] [MeshPart] Workspace.CTE3Hands.Lamp2 Pos=(1202.3, 504.0, 3997.8) Size=(0.1, 0.0, 0.0) Trans=0.00 CanCollide=false | Attrs={Off=CF(-0.1, 0.6, 0.2), Pivot=(-0.1, 0.6, 0.1), emissive=true, live=true}
+  [  1.7m] [MeshPart] Workspace.CTE3Hands.Lamp1 Pos=(1202.2, 504.0, 3997.8) Size=(0.1, 0.0, 0.0) Trans=0.00 CanCollide=false | Attrs={Off=CF(-0.3, 0.6, 0.2), Pivot=(-0.3, 0.6, 0.1), emissive=true, live=true}
+  [  1.7m] [MeshPart] Workspace.CTE3Hands.ArmR Pos=(1204.7, 502.2, 3997.6) Size=(0.5, 0.5, 1.4) Trans=1.00 CanCollide=false | Attrs={Off=CF(0.0, 0.0, 1.8), Pivot=(0.0, 0.0, 0.0), live=true}
+  [  3.8m] [MeshPart] Workspace.CTE3Ride.Cabin.HatchFloorR Pos=(1201.2, 499.9, 4000.0) Size=(2.5, 0.2, 5.0) Trans=0.00 CanCollide=false | Attrs={Off=CF(1.2, -0.1, 0.0), Pivot=(2.5, 0.0, 0.0), live=true}
+  [  4.6m] [MeshPart] Workspace.CTE3Ride.Cabin.ShellSides Pos=(1200.0, 505.5, 4000.0) Size=(20.9, 11.0, 20.0) Trans=0.00 CanCollide=false | Attrs={Off=CF(0.0, 5.5, 0.0), Pivot=(0.0, 0.0, 0.0)}
+  [  5.2m] [Part] Workspace.CTE3Bays.Bay4.Floor Pos=(1200.0, 499.0, 4000.0) Size=(24.0, 2.0, 20.0) Trans=1.00 CanCollide=true
+  [  5.5m] [MeshPart] Workspace.CTE3Ride.Cabin.HatchFloorL Pos=(1198.8, 499.9, 4000.0) Size=(2.5, 0.2, 5.0) Trans=0.00 CanCollide=false | Attrs={Off=CF(-1.2, -0.1, 0.0), Pivot=(-2.5, 0.0, 0.0), live=true}
+  [  6.5m] [MeshPart] Workspace.CTE3Ride.H43 Pos=(1208.7, 502.9, 4001.4) Size=(2.7, 5.8, 1.9) Trans=0.00 CanCollide=false | Attrs={H=5.4, Off=CF(0.0, 2.9, -0.1)}
+  [  6.7m] [Model] Workspace.CTE3Bays.Bay4 Pos=(1200.0, 508.0, 4000.7)
+  [  6.7m] [MeshPart] Workspace.CTE3Ride.Cabin.ShaftSegment Pos=(1200.0, 497.0, 4000.0) Size=(26.9, 12.0, 22.0) Trans=0.00 CanCollide=false | Attrs={Off=CF(0.0, 6.0, 0.0), Pivot=(0.0, 0.0, 0.0)}
+  [  6.7m] [MeshPart] Workspace.CTE3Ride.Cabin.ShellFloor Pos=(1200.0, 497.0, 4000.0) Size=(20.0, 6.0, 20.0) Trans=0.00 CanCollide=false | Attrs={Off=CF(0.0, -3.0, 0.0), Pivot=(0.0, 0.0, 0.0)}
+  [  7.3m] [MeshPart] Workspace.CTE3Ride.Cabin.ShaftSegment Pos=(1200.0, 509.0, 4000.0) Size=(26.9, 12.0, 22.0) Trans=0.00 CanCollide=false | Attrs={Off=CF(0.0, 6.0, 0.0), Pivot=(0.0, 0.0, 0.0)}
+  [  7.5m] [MeshPart] Workspace.CTE3Ride.Cabin.BenchR Pos=(1208.9, 501.5, 4002.9) Size=(2.1, 3.0, 12.1) Trans=0.00 CanCollide=false | Attrs={Off=CF(8.9, 1.5, 2.8), Pivot=(8.9, 0.0, 2.8)}
+  [  7.8m] [MeshPart] Workspace.CTE3Ride.H97 Pos=(1208.1, 502.7, 4004.2) Size=(2.2, 5.5, 2.3) Trans=0.00 CanCollide=false | Attrs={H=5.4, Off=CF(-0.2, 2.7, 0.5)}
+  [  8.1m] [MeshPart] Workspace.CTE3Ride.Cabin.LatticeR Pos=(1210.1, 506.3, 4000.0) Size=(0.2, 6.0, 18.3) Trans=0.00 CanCollide=false | Attrs={Off=CF(10.1, 6.3, 0.0), Pivot=(10.2, 3.4, 0.0), live=true}
+  [  8.5m] [MeshPart] Workspace.CTE3Ride.Cabin.DoorR Pos=(1202.2, 504.3, 3989.9) Size=(4.5, 8.6, 0.4) Trans=0.00 CanCollide=false | Attrs={Off=CF(2.2, 4.3, -10.1), Pivot=(0.0, 0.0, -10.1), live=true}
+  [  8.5m] [MeshPart] Workspace.CTE3Ride.Cabin.LampGlass Pos=(1200.0, 510.4, 3996.6) Size=(7.1, 0.8, 7.1) Trans=0.00 CanCollide=false | Attrs={Drawn="rbxassetid://139589070236907", Mask=0.6, Off=CF(0.0, 10.4, -3.4), Pivot=(0.0, 11.0, -3.4), emissive=true, live=true}
+  [  8.5m] [MeshPart] Workspace.CTE3Ride.Cabin.Duck Pos=(1206.6, 503.9, 3990.5) Size=(0.7, 0.8, 0.8) Trans=0.00 CanCollide=false | Attrs={Off=CF(0.0, 0.5, -0.0), Pivot=(0.0, 0.0, 0.0), live=true}
+  [  8.8m] [MeshPart] Workspace.CTE3Ride.Cabin.DoorR_glass Pos=(1202.2, 505.0, 3989.8) Size=(3.9, 6.3, 0.0) Trans=0.00 CanCollide=false | Attrs={Off=CF(2.2, 5.1, -10.2), Pivot=(0.0, 0.0, -10.1), glass=true, live=true, transparent=true}
+  [  8.9m] [Part] Workspace.CTE3Bays.Bay4.Gate Pos=(1200.0, 504.3, 3990.0) Size=(9.0, 8.6, 1.2) Trans=1.00 CanCollide=true
+  [  9.0m] [MeshPart] Workspace.CTE3Ride.Cabin.Cake Pos=(1207.6, 503.9, 3990.5) Size=(0.7, 0.8, 0.7) Trans=0.00 CanCollide=false | Attrs={Off=CF(0.0, 0.4, 0.0), Pivot=(0.0, 0.0, 0.0), live=true}
+  [  9.0m] [MeshPart] Workspace.CTE3Ride.Cabin.ShellFront Pos=(1200.0, 505.5, 3990.2) Size=(20.2, 11.0, 1.7) Trans=0.00 CanCollide=false | Attrs={Off=CF(0.0, 5.5, -9.8), Pivot=(0.0, 0.0, 0.0)}
+  [  9.0m] [MeshPart] Workspace.CTE3Ride.Cabin.Shelf Pos=(1207.6, 504.0, 3990.5) Size=(3.2, 1.2, 0.9) Trans=0.00 CanCollide=false | Attrs={Off=CF(7.6, 4.0, -9.5), Pivot=(7.6, 3.5, -10.0)}
+  [  9.4m] [MeshPart] Workspace.CTE3Ride.Cabin.LanternR_glass Pos=(1204.9, 508.3, 3990.9) Size=(0.6, 0.7, 0.5) Trans=0.00 CanCollide=false | Attrs={Drawn="rbxassetid://139589070236907", Mask=0.6, Off=CF(5.0, 8.3, -9.0), Pivot=(5.0, 9.2, -9.0), emissive=true, live=true}
+  [  9.5m] [MeshPart] Workspace.CTE3Ride.Cabin.LanternR Pos=(1204.9, 508.4, 3990.9) Size=(0.8, 1.5, 0.7) Trans=0.00 CanCollide=false | Attrs={Off=CF(5.0, 8.4, -9.0), Pivot=(5.0, 9.2, -9.0), live=true}
+  [  9.6m] [MeshPart] Workspace.CTE3Ride.Cabin.Camera Pos=(1208.7, 503.9, 3990.5) Size=(0.7, 0.8, 0.6) Trans=0.00 CanCollide=false | Attrs={Off=CF(0.1, 0.5, -0.0), Pivot=(0.0, 0.0, 0.0), live=true}
+  [ 10.0m] [MeshPart] Workspace.CTE3Ride.Cabin.DoorL Pos=(1197.8, 504.3, 3989.9) Size=(4.5, 8.6, 0.4) Trans=0.00 CanCollide=false | Attrs={Off=CF(-2.2, 4.3, -10.1), Pivot=(0.0, 0.0, -10.1), live=true}
+  [ 10.0m] [MeshPart] Workspace.CTE3Ride.H96 Pos=(1203.2, 502.7, 4008.2) Size=(2.9, 5.5, 2.0) Trans=0.00 CanCollide=false | Attrs={H=5.35, Off=CF(-0.1, 2.7, 0.3)}
+  [ 10.2m] [Part] Workspace.CTE3Ride.Cabin.Doorlight Pos=(1200.0, 504.3, 3988.6) Size=(9.0, 8.6, 0.1) Trans=1.00 CanCollide=false
+  [ 10.2m] [MeshPart] Workspace.CTE3Ride.Cabin.DoorL_glass Pos=(1197.8, 505.0, 3989.8) Size=(3.9, 6.3, 0.0) Trans=0.00 CanCollide=false | Attrs={Off=CF(-2.2, 5.1, -10.2), Pivot=(0.0, 0.0, -10.1), glass=true, live=true, transparent=true}
+  [ 10.4m] [MeshPart] Workspace.CTE3Ride.Cabin.HatchTop Pos=(1200.0, 511.0, 4003.5) Size=(4.5, 0.3, 4.5) Trans=0.00 CanCollide=false | Attrs={Off=CF(0.0, 11.0, 3.5), Pivot=(0.0, 11.0, 5.8), live=true}
+  [ 10.5m] [MeshPart] Workspace.CTE3Ride.Cabin.Bell Pos=(1203.2, 509.6, 3990.3) Size=(0.8, 0.7, 0.8) Trans=0.00 CanCollide=false | Attrs={Off=CF(3.2, 9.6, -9.7), Pivot=(3.2, 9.9, -9.7), live=true}
+  [ 10.5m] [MeshPart] Workspace.CTE3Ride.Cabin.DialNumber Pos=(1200.0, 509.3, 3990.6) Size=(0.7, 0.4, 0.0) Trans=1.00 CanCollide=false | Attrs={Off=CF(0.0, 9.3, -9.4), Pivot=(0.0, 9.3, -9.4), live=true, own=true}
+  [ 10.5m] [MeshPart] Workspace.CTE3Ride.Cabin.ShellCeiling Pos=(1200.0, 512.5, 4000.0) Size=(19.8, 4.9, 19.8) Trans=0.00 CanCollide=false | Attrs={Off=CF(0.0, 12.6, 0.0), Pivot=(0.0, 0.0, 0.0)}
+  [ 10.8m] [MeshPart] Workspace.CTE3Ride.Cabin.Needle Pos=(1200.3, 509.7, 3990.6) Size=(1.1, 1.5, 0.1) Trans=0.00 CanCollide=false | Attrs={Off=CF(0.0, 9.8, -9.4), Pivot=(0.0, 9.0, -9.4), live=true}
+  [ 11.1m] [MeshPart] Workspace.CTE3Ride.Cabin.Dial Pos=(1200.0, 509.8, 3990.3) Size=(3.9, 2.0, 0.6) Trans=0.00 CanCollide=false | Attrs={Off=CF(0.0, 9.8, -9.7), Pivot=(0.0, 9.0, -10.0)}
+  [ 11.4m] [MeshPart] Workspace.CTE3Ride.Cabin.ShaftLampR Pos=(1212.8, 508.6, 4000.0) Size=(0.6, 1.0, 0.8) Trans=0.00 CanCollide=false | Attrs={Drawn="rbxassetid://110108238792786", Mask=0.6, Off=CF(12.8, 5.6, 0.0), Pivot=(13.0, 5.6, 0.0), emissive=true, live=true}
+  [ 11.5m] [MeshPart] Workspace.CTE3Ride.Cabin.ShaftLampR Pos=(1212.8, 496.6, 4000.0) Size=(0.6, 1.0, 0.8) Trans=0.00 CanCollide=false | Attrs={Drawn="rbxassetid://110108238792786", Mask=0.6, Off=CF(12.8, 5.6, 0.0), Pivot=(13.0, 5.6, 0.0), emissive=true, live=true}
+  [ 11.9m] [MeshPart] Workspace.CTE3Ride.H91 Pos=(1196.9, 502.7, 4008.3) Size=(2.0, 5.4, 2.4) Trans=0.00 CanCollide=false | Attrs={H=5.3, Off=CF(-0.0, 2.7, 0.2)}
+  [ 12.0m] [MeshPart] Workspace.CTE3Ride.H87 Pos=(1191.6, 502.6, 4001.4) Size=(2.7, 5.3, 2.1) Trans=0.00 CanCollide=false | Attrs={H=5.2, Off=CF(-0.0, 2.6, 0.2)}
+  [ 12.1m] [MeshPart] Workspace.CTE3Ride.Cabin.LanternL_glass Pos=(1195.1, 508.3, 3991.1) Size=(0.6, 0.7, 0.5) Trans=0.00 CanCollide=false | Attrs={Drawn="rbxassetid://139589070236907", Mask=0.6, Off=CF(-5.0, 8.3, -9.0), Pivot=(-5.0, 9.2, -9.0), emissive=true, live=true}
+  [ 12.1m] [MeshPart] Workspace.CTE3Ride.Cabin.LanternL Pos=(1195.1, 508.4, 3991.1) Size=(0.8, 1.5, 0.7) Trans=0.00 CanCollide=false | Attrs={Off=CF(-5.0, 8.4, -9.0), Pivot=(-5.0, 9.2, -9.0), live=true}
+  [ 12.2m] [MeshPart] Workspace.CTE3Ride.Cabin.Portrait5 Pos=(1203.7, 506.4, 4009.8) Size=(1.9, 2.5, 0.2) Trans=0.00 CanCollide=false | Attrs={Off=CF(3.7, 6.4, 9.8), Pivot=(3.7, 6.4, 9.9), live=true}
+  [ 12.3m] [MeshPart] Workspace.CTE3Ride.Cabin.ShellBack Pos=(1200.0, 505.5, 4009.7) Size=(20.2, 11.0, 0.8) Trans=0.00 CanCollide=false | Attrs={Off=CF(0.0, 5.5, 9.7), Pivot=(0.0, 0.0, 0.0)}
+  [ 12.3m] [MeshPart] Workspace.CTE3Ride.Cabin.Portrait5_pic Pos=(1203.7, 506.3, 4009.9) Size=(1.4, 1.8, 0.0) Trans=1.00 CanCollide=false | Attrs={Off=CF(3.7, 6.3, 9.9), Pivot=(3.7, 6.4, 9.9), live=true, own=true}
+  [ 12.4m] [MeshPart] Workspace.CTE3Ride.Cabin.Portrait6 Pos=(1201.2, 506.4, 4009.8) Size=(1.9, 2.5, 0.2) Trans=0.00 CanCollide=false | Attrs={Off=CF(1.2, 6.4, 9.8), Pivot=(1.2, 6.4, 9.9), live=true}
+  [ 12.4m] [MeshPart] Workspace.CTE3Ride.Cabin.Portrait6_pic Pos=(1201.2, 506.3, 4009.9) Size=(1.4, 1.8, 0.0) Trans=1.00 CanCollide=false | Attrs={Off=CF(1.2, 6.3, 9.9), Pivot=(1.2, 6.4, 9.9), live=true, own=true}
+  [ 13.0m] [MeshPart] Workspace.CTE3Ride.Cabin.Portrait7 Pos=(1198.8, 506.4, 4009.8) Size=(1.9, 2.5, 0.2) Trans=0.00 CanCollide=false | Attrs={Off=CF(-1.2, 6.4, 9.8), Pivot=(-1.2, 6.4, 9.9), live=true}
+  [ 13.0m] [MeshPart] Workspace.CTE3Ride.Cabin.BenchL Pos=(1191.1, 501.5, 4002.9) Size=(2.1, 3.0, 12.1) Trans=0.00 CanCollide=false | Attrs={Off=CF(-8.9, 1.5, 2.8), Pivot=(-9.0, 0.0, 0.0)}
+  [ 13.0m] [MeshPart] Workspace.CTE3Ride.Cabin.Portrait7_pic Pos=(1198.8, 506.3, 4009.9) Size=(1.4, 1.8, 0.0) Trans=1.00 CanCollide=false | Attrs={Off=CF(-1.2, 6.3, 9.9), Pivot=(-1.2, 6.4, 9.9), live=true, own=true}
+  [ 13.1m] [MeshPart] Workspace.CTE3Ride.Cabin.MedalsL Pos=(1207.7, 506.4, 4009.8) Size=(2.7, 4.9, 0.3) Trans=0.00 CanCollide=false | Attrs={Off=CF(7.7, 6.4, 9.8), Pivot=(7.7, 6.4, 10.0)}
+  [ 13.2m] [MeshPart] Workspace.CTE3Ride.Cabin.Portrait1 Pos=(1203.7, 508.9, 4009.8) Size=(1.9, 2.5, 0.2) Trans=0.00 CanCollide=false | Attrs={Off=CF(3.7, 8.9, 9.8), Pivot=(3.7, 8.9, 9.9), live=true}
+  [ 13.2m] [MeshPart] Workspace.CTE3Ride.Cabin.Portrait1_pic Pos=(1203.7, 508.9, 4009.9) Size=(1.4, 1.8, 0.0) Trans=1.00 CanCollide=false | Attrs={Off=CF(3.7, 8.9, 9.9), Pivot=(3.7, 8.9, 9.9), live=true, own=true}
+  [ 13.3m] [MeshPart] Workspace.CTE3Ride.Cabin.Portrait2 Pos=(1201.2, 508.9, 4009.8) Size=(1.9, 2.5, 0.2) Trans=0.00 CanCollide=false | Attrs={Off=CF(1.2, 8.9, 9.8), Pivot=(1.2, 8.9, 9.9), live=true}
+  [ 13.4m] [MeshPart] Workspace.CTE3Ride.Cabin.Portrait2_pic Pos=(1201.2, 508.9, 4009.9) Size=(1.4, 1.8, 0.0) Trans=1.00 CanCollide=false | Attrs={Off=CF(1.2, 8.9, 9.9), Pivot=(1.2, 8.9, 9.9), live=true, own=true}
+  [ 13.4m] [MeshPart] Workspace.CTE3Ride.H19 Pos=(1191.3, 502.6, 4004.4) Size=(2.3, 5.3, 1.6) Trans=0.00 CanCollide=false | Attrs={H=5.2, Off=CF(-0.0, 2.6, -0.1)}
+  [ 13.6m] [MeshPart] Workspace.CTE3Ride.Cabin.Panel Pos=(1192.4, 505.0, 3990.1) Size=(1.4, 2.9, 0.2) Trans=0.00 CanCollide=false | Attrs={Off=CF(-7.6, 4.9, -9.9), Pivot=(-7.6, 4.9, -10.0)}
+  [ 13.7m] [MeshPart] Workspace.CTE3Ride.Cabin.Lever Pos=(1192.4, 505.9, 3990.3) Size=(0.3, 0.8, 0.4) Trans=0.00 CanCollide=false | Attrs={Off=CF(-7.6, 5.9, -9.7), Pivot=(-7.6, 5.6, -9.8), live=true}
+  [ 13.9m] [MeshPart] Workspace.CTE3Ride.Cabin.Portrait3 Pos=(1198.8, 508.9, 4009.8) Size=(1.9, 2.5, 0.2) Trans=0.00 CanCollide=false | Attrs={Off=CF(-1.2, 8.9, 9.8), Pivot=(-1.2, 8.9, 9.9), live=true}
+  [ 13.9m] [MeshPart] Workspace.CTE3Ride.Cabin.LatticeL Pos=(1189.9, 506.3, 4000.0) Size=(0.2, 6.0, 18.3) Trans=0.00 CanCollide=false | Attrs={Off=CF(-10.1, 6.3, 0.0), Pivot=(-10.2, 3.4, 0.0), live=true}
+  [ 13.9m] [MeshPart] Workspace.CTE3Ride.Cabin.Portrait3_pic Pos=(1198.8, 508.9, 4009.9) Size=(1.4, 1.8, 0.0) Trans=1.00 CanCollide=false | Attrs={Off=CF(-1.2, 8.9, 9.9), Pivot=(-1.2, 8.9, 9.9), live=true, own=true}
+  [ 14.0m] [MeshPart] Workspace.CTE3Ride.Cabin.Portrait8 Pos=(1196.3, 506.4, 4009.8) Size=(1.9, 2.5, 0.2) Trans=0.00 CanCollide=false | Attrs={Off=CF(-3.7, 6.4, 9.8), Pivot=(-3.7, 6.4, 9.9), live=true}
+  [ 14.0m] [MeshPart] Workspace.CTE3Ride.Cabin.Portrait8_pic Pos=(1196.3, 506.3, 4009.8) Size=(1.4, 1.8, 0.0) Trans=1.00 CanCollide=false | Attrs={Off=CF(-3.7, 6.3, 9.9), Pivot=(-3.7, 6.4, 9.9), live=true, own=true}
+  [ 14.5m] [MeshPart] Workspace.CTE3Ride.Hall45.dummy Pos=(1194.9, 503.4, 3986.3) Size=(1.4, 1.6, 1.4) Trans=0.00 CanCollide=false | Attrs={Off=CF(-0.0, 0.6, 0.0), live=true}
+  [ 14.9m] [MeshPart] Workspace.CTE3Ride.Cabin.Portrait4 Pos=(1196.3, 508.9, 4009.8) Size=(1.9, 2.5, 0.2) Trans=0.00 CanCollide=false | Attrs={Off=CF(-3.7, 8.9, 9.8), Pivot=(-3.7, 8.9, 9.9), live=true}
+  [ 14.9m] [MeshPart] Workspace.CTE3Ride.Cabin.Portrait4_pic Pos=(1196.3, 508.9, 4009.9) Size=(1.4, 1.8, 0.0) Trans=1.00 CanCollide=false | Attrs={Off=CF(-3.7, 8.9, 9.9), Pivot=(-3.7, 8.9, 9.9), live=true, own=true}
+  [ 16.1m] [MeshPart] Workspace.CTE3Ride.Hall45.boot Pos=(1207.0, 507.9, 3983.5) Size=(5.7, 1.9, 4.8) Trans=0.00 CanCollide=false | Attrs={Off=CF(-0.4, 0.6, 1.8), live=true}
+  [ 16.4m] [MeshPart] Workspace.CTE3Ride.Cabin.MedalsR Pos=(1192.3, 506.4, 4009.8) Size=(2.7, 4.9, 0.3) Trans=0.00 CanCollide=false | Attrs={Off=CF(-7.7, 6.4, 9.8), Pivot=(-7.7, 6.4, 10.0)}
+  [ 16.4m] [MeshPart] Workspace.CTE3Ride.Hall45.shade Pos=(1200.6, 500.0, 3982.2) Size=(20.2, 0.0, 13.7) Trans=0.69 CanCollide=false | Attrs={Off=CF(0.6, 0.0, -17.8), live=true, transparent=true}
+  [ 16.8m] [MeshPart] Workspace.CTE3Ride.Hall45.taillight Pos=(1204.8, 503.6, 3981.5) Size=(0.6, 1.4, 0.4) Trans=0.00 CanCollide=false | Attrs={Off=CF(0.0, -0.1, -0.0), emissive=true, live=true}
+  [ 17.1m] [MeshPart] Workspace.CTE3Ride.Cabin.ShaftLampL Pos=(1187.2, 508.6, 4000.0) Size=(0.6, 1.0, 0.8) Trans=0.00 CanCollide=false | Attrs={Drawn="rbxassetid://110108238792786", Mask=0.6, Off=CF(-12.8, 5.6, 0.0), Pivot=(-13.0, 5.6, 0.0), emissive=true, live=true}
+  [ 17.2m] [MeshPart] Workspace.CTE3Ride.Cabin.ShaftLampL Pos=(1187.2, 496.6, 4000.0) Size=(0.6, 1.0, 0.8) Trans=0.00 CanCollide=false | Attrs={Drawn="rbxassetid://110108238792786", Mask=0.6, Off=CF(-12.8, 5.6, 0.0), Pivot=(-13.0, 5.6, 0.0), emissive=true, live=true}
+  [ 17.8m] [MeshPart] Workspace.CTE3Ride.Hall45.steam0 Pos=(1207.8, 512.9, 3984.4) Size=(1.2, 0.9, 1.2) Trans=0.88 CanCollide=false | Attrs={Off=CF(-0.1, 0.0, 0.0), live=true, transparent=true}
+  [ 18.2m] [MeshPart] Workspace.CTE3Ride.Hall45.steam2 Pos=(1192.1, 504.9, 3983.9) Size=(1.9, 1.6, 1.6) Trans=0.88 CanCollide=false | Attrs={Off=CF(-0.0, -0.0, -0.1), live=true, transparent=true}
+  [ 18.7m] [MeshPart] Workspace.CTE3Ride.Cabin.ShaftSegment Pos=(1200.0, 521.0, 4000.0) Size=(26.9, 12.0, 22.0) Trans=0.00 CanCollide=false | Attrs={Off=CF(0.0, 6.0, 0.0), Pivot=(0.0, 0.0, 0.0)}
+  [ 18.8m] [MeshPart] Workspace.CTE3Ride.Hall45.bulb Pos=(1193.8, 508.6, 3982.9) Size=(0.3, 0.3, 0.3) Trans=0.00 CanCollide=false | Attrs={Off=CF(-0.0, -0.2, 0.0), emissive=true, live=true}
+  [ 20.4m] [MeshPart] Workspace.CTE3Ride.Cabin.ShaftLampR Pos=(1212.8, 520.6, 4000.0) Size=(0.6, 1.0, 0.8) Trans=0.00 CanCollide=false | Attrs={Drawn="rbxassetid://110108238792786", Mask=0.6, Off=CF(12.8, 5.6, 0.0), Pivot=(13.0, 5.6, 0.0), emissive=true, live=true}
+  [ 23.0m] [MeshPart] Workspace.CTE3Ride.Hall45.steam1 Pos=(1206.6, 506.0, 3975.7) Size=(1.5, 1.3, 1.5) Trans=0.88 CanCollide=false | Attrs={Off=CF(-0.0, 0.1, -0.0), live=true, transparent=true}
+  [ 24.1m] [MeshPart] Workspace.CTE3Ride.Cabin.ShaftLampL Pos=(1187.2, 520.6, 4000.0) Size=(0.6, 1.0, 0.8) Trans=0.00 CanCollide=false | Attrs={Drawn="rbxassetid://110108238792786", Mask=0.6, Off=CF(-12.8, 5.6, 0.0), Pivot=(-13.0, 5.6, 0.0), emissive=true, live=true}
+  [ 45.3m] [MeshPart] Workspace.CTE3Ride.Hall45.static_1 Pos=(1199.9, 520.0, 3956.5) Size=(45.9, 42.9, 65.8) Trans=0.00 CanCollide=false | Attrs={Off=CF(-0.1, 20.0, -43.5)}
+  [ 47.5m] [MeshPart] Workspace.CTE3Ride.Hall45.static Pos=(1203.3, 522.8, 3955.2) Size=(78.6, 46.3, 68.2) Trans=0.00 CanCollide=false | Attrs={Off=CF(3.3, 22.8, -44.8)}
+  [ 48.6m] [MeshPart] Workspace.CTE3Ride.Hall45.static_2 Pos=(1191.9, 522.3, 3955.2) Size=(69.0, 47.4, 68.4) Trans=0.00 CanCollide=false | Attrs={Off=CF(-8.1, 22.3, -44.8)}
+  [ 53.6m] [MeshPart] Workspace.CTE3Ride.Hall45.sky Pos=(1200.0, 534.7, 3955.3) Size=(144.0, 75.4, 90.6) Trans=0.00 CanCollide=false | Attrs={Drawn="rbxassetid://82024598409470", Mask=0.6, Off=CF(0.0, 34.7, -44.7), emissive=true, live=true}
+  [ 53.6m] [Model] Workspace.CTE3Ride.Hall45 Pos=(1200.0, 534.7, 3955.3)
+  [ 58.1m] [Model] Workspace.CTE3Ride.Hall12 Pos=(1200.0, 461.0, 3957.7)
+  [ 59.3m] [MeshPart] Workspace.CTE3Ride.Hall12.sky Pos=(1200.0, 461.0, 3956.0) Size=(120.0, 84.1, 60.0) Trans=0.00 CanCollide=false | Attrs={Drawn="rbxassetid://125867605898425", Mask=0.6, Off=CF(0.0, 37.0, -44.0), emissive=true, live=true}
+  [ 70.7m] [MeshPart] Workspace.CTE3Ride.Hall12.head Pos=(1197.9, 433.7, 3983.5) Size=(2.2, 1.6, 2.3) Trans=0.00 CanCollide=false | Attrs={Off=CF(0.2, -0.7, -0.0), live=true}
+  [ 70.9m] [MeshPart] Workspace.CTE3Ride.Hall12.head_g Pos=(1197.9, 433.5, 3983.5) Size=(0.8, 0.9, 0.8) Trans=0.00 CanCollide=false | Attrs={Off=CF(0.2, -1.0, 0.0), emissive=true, live=true}
+  [ 71.1m] [MeshPart] Workspace.CTE3Ride.Hall12.bit1 Pos=(1198.6, 435.2, 3976.0) Size=(0.9, 0.8, 0.8) Trans=0.00 CanCollide=false | Attrs={Off=CF(-0.0, 0.0, -0.0), live=true}
+  [ 71.6m] [MeshPart] Workspace.CTE3Ride.Hall12.bit0 Pos=(1203.6, 433.9, 3978.5) Size=(1.4, 1.1, 1.2) Trans=0.00 CanCollide=false | Attrs={Off=CF(0.0, 0.1, -0.0), live=true}
+  [ 71.6m] [MeshPart] Workspace.CTE3Ride.Hall12.bit2 Pos=(1202.0, 436.4, 3971.1) Size=(1.4, 1.3, 1.7) Trans=0.00 CanCollide=false | Attrs={Off=CF(-0.0, 0.0, 0.1), live=true}
+
+[D] VALUE & ATTRIBUTE AKTIF (Workspace & ReplicatedStorage):
+  [Folder] ReplicatedStorage.CTE3Models | Attrs={ch_101=88681103018807, ch_201=88962577426939, ch_202=136494446985320, ch_203=77396624041839, ch_204=118243726791104, ch_501=131373160202865, ch_502=90531644750922, ch_503=136019548023000, ch_504=106853417484106, ch_505=102548771571712, ch_506=80157500375082, ch_507=140116376381061, ch_508=109257763447919, ch_509=108691850350191, ch_510=121173870296676, ch_511=96410347593746, ch_512=116030752180992, ch_513=96246773007188, ch_514=93724601841329, ch_515=118425640442138, ch_516=77518117340250, ch_517=98784646678159, ch_518=70472458624994, ch_519=108730676523599, ch_520=83993547560250, ch_521=103705576747277, ch_522=94217492044827, ch_523=88891942166155, ch_524=131671120785699, ch_525=117292574792165, ch_526=122502810927675, ch_527=134219117747813, ch_528=119538620652789, ch_529=126033757452390, ch_530=86353444788218, ch_531=103702664519349, ch_532=110801957884503, ch_533=117303315036350, ch_534=91518981912073, ch_535=99689184866354, ch_536=95393966800667, ch_537=125233857792874, ch_538=73541168161291, ch_539=100036996785084, ch_540=133452795662566, ch_543=81631511923624, ch_544=75699796440974, ch_545=101194495626028, ch_546=80271657720782, ch_547=132016038149694, ch_548=113965641704002, ch_549=120610593026306, ch_550=85058926717840, ch_551=137119839164719, ch_552=80361899872670, ch_553=85886296453613, ch_554=72457036019262, ch_555=109098054207783, ch_556=133223586986447, ch_557=99155943186450, ch_558=91990005867551, ch_559=75871353486933, ch_560=122514355480141, ch_561=133513541059719, ch_562=138040661082627, ch_563=112205207328062, ch_564=104186036197351, ch_565=111737573264143, ch_566=138707463754455, ch_567=105881944658107, ch_568=78219471438899, ch_569=125861154123246, ch_570=97924624145969, ch_571=123714593597147, ch_572=89101303026268, ch_573=75000700875844, ch_574=107978822618644, ch_575=72297712689910, ch_576=117171686625487, ch_577=104466869854948, ch_578=139493909462438, ch_579=81091488598713, ch_580=93350776057053, ch_581=135872513550588, ch_582=121205127725524, ch_583=94308526788860, ch_584=99391303908423, ch_585=104178098098381, ch_586=88219685506903, ch_587=98489475904267, ch_588=123222872144234, ch_589=101281009777224, ch_590=125066638531418, ch_591=88579712532656, ch_592=120340567991981, ch_593=110465431891899, ch_594=93347518476971, ch_595=124075543541818, ch_596=71471515538578, ch_597=97936984448864, ch_598=74017618789806, ch_599=133297256531569, ch_600=83179562374281, ch_601=72110272571376, ch_602=86041088195260, ch_603=118084117018448, ch_604=93343653099335, ch_605=120439881423369, ch_606=81100193135890, ch_607=101596556060274, ch_608=137721633677624, ch_609=128224353842920, ch_610=90695204660932, ch_611=124392345715752, ch_612=133674272389050, ch_613=132097354379626, ch_614=81824296922321, ch_615=90678126674353, ch_616=127385607289503, ch_617=134460706048996, ch_618=125915283972124, ch_619=106332052766261, ch_620=81900318900761, ch_621=91153726405570, ch_622=140139532533098, ch_623=101811774119205, ch_624=123184257064617, ch_625=134263192014994, ch_626=121610361310424, ch_627=111441352251497, ch_628=100984425591196, ch_629=98207970254898, ch_630=117874844856201, ch_631=117415629355783, ch_632=83562419984219, ch_633=82790840350778, ch_634=134460362513241, ch_635=93980899116418, ch_636=137836182600132, ch_637=96712717290616, ch_638=77213938352049, ch_639=124763598676796, ch_640=126754417102448, ch_641=110247156823178, ch_642=78889535074722, ch_643=84162377742000, ch_644=131476080039296, ch_645=123144176103455, ch_646=103345066083360, ch_647=108147759832393, ch_648=82170341127977, ch_649=91057095207550, ch_650=84727536567285, ch_651=101391312811156, ch_652=113502621805075, ch_653=121462469389423, ch_654=96118757987100, ch_655=100507845739282, ch_656=99489085054521, ch_657=114058375023364, ch_658=111220872660005, ch_659=92030112258570, ch_660=132494449134293, ch_661=80503662421698, ch_662=129985302496166, ch_663=82122748077842, ch_664=121945594006360, ch_665=100622693420436, ch_666=81701210242669, ch_667=137021468719442, ch_668=71367992819607, ch_669=123871016166950, ch_670=82342280091801, ch_671=136709469070454, ch_672=132982708563772, ch_673=112821479520919, ch_674=74201046738063, ch_675=85770804815984, ch_676=94678854138934, ch_677=109438041429710, ch_678=80283005212722, ch_679=117960268548445, ch_680=109802833687894, ch_681=121259747128961, ch_682=95071617424501, ch_683=116643881414410, ch_684=87089906509454, ch_685=105259741469202, ch_686=129627338358660, ch_687=77127492101490, ch_688=96014052338100, ch_689=85742428182739, ch_690=138464224896663, ch_691=90037537482700, ch_692=139168094248092, ch_693=87328322955962, ch_694=121513197508749, ch_695=119648994247493, ch_696=74351721270868, ch_697=96518588292021, ch_698=88081120698330, ch_699=135262185355039, ch_700=134662365290190, ch_701=80960385975535, ch_702=93254575608744, ch_703=139278919322357, ch_704=122148537049062, ch_705=131736925493895, ch_706=84727238367438, ch_707=93881693890686, ch_708=122629884306653, ch_709=82847885816981, ch_710=139221912610888, ch_711=75464783569426, ch_712=94417812265522, ch_713=70953425289781, ch_714=74032408927123, ch_715=86299082630115, ch_716=134493015649679, ch_717=79145048442237, hl_102=88403925912091, hl_201=112289997544434, hl_203=117068688165108, hl_204=140202262519083, hl_205=105809353980541, hl_207=116658137472304, hl_247=80527854750207, hl_401=121749898052802, hl_402=120811627104731, hl_501=128458657000483, hl_502=110400788932629, hl_503=111643189145983, hl_504=126249012177264, hl_505=91560723265725, hl_506=72467803630558, hl_507=109068458629999, hl_508=124702923558895, hl_509=86397187696986, hl_510=103639017736501, hl_511=140416785964370, hl_512=93512544618556, hl_513=136981565844268, hl_514=115136144312168, hl_515=73528533279107, hl_516=76040828790037, hl_517=82491645714950, hl_518=132636647160381, hl_519=71054988630122, hl_520=88263969110073, hl_521=123102981004184, hl_522=77162159446684, hl_523=110304456823841, hl_524=107469790192459, hl_525=131540191725153, hl_526=114071410559477, hl_527=131192470247684, hl_528=79963261892458, hl_529=91543519964272, hl_530=135161815180192, hl_531=140044090833557, hl_532=118596336260138, hl_533=87444245560504, hl_534=124584992635303, hl_535=118737140812777, hl_536=97974060768547, hl_537=122773342026442, hl_538=129028597138261, hl_539=71884314507016, hl_540=81001980530080, hl_541=139579804514420, hl_542=128904064004386, hl_543=95492350058447, hl_544=134174701322380, hl_545=117955009990088, hl_546=95634165304289, hl_547=76333063773953, hl_548=83084695255212, hl_549=116728768058708, hl_550=119552033738954, hl_551=79825516645879, hl_552=103412541331326, hl_553=114890918935977, hl_554=129321903594355, hl_555=119713048865241, hl_556=72411941780766, hl_557=92615914559302, hl_558=79218809439247, hl_559=122666505780472, hl_560=108475747365284, hl_561=131922327087625, hl_562=85003832790043, hl_563=76786321125820, hl_564=126135473200828, hl_565=126472566294879, hl_566=92544591791192, hl_567=89869954196269, hl_568=136142756091205, hl_569=107062501544598, hl_570=138696817294743, hl_571=72842580493595, hl_572=83530192201500, hl_573=112859121190016, hl_574=86225345097856, hl_575=94242289490376, hl_576=79679797472135, hl_577=126695603731797, hl_578=95047557195246, hl_579=138666720113697, hl_580=117293901748353, hl_581=98118795801884, hl_582=76278608360931, hl_583=106897383706006}
+  [Folder] ReplicatedStorage.CTE3Models.Cabin | Attrs={crack1="rbxassetid://123673051808218", crack2="rbxassetid://82288288357839", crack3="rbxassetid://124759045751138", glass_off="rbxassetid://104124730690844", glass_red="rbxassetid://80905721737086", lobby_light="rbxassetid://99069587499503", lobby_shine="rbxassetid://79614297481130", marks="rbxassetid://134101254971550"}
+  [Folder] ReplicatedStorage.CTE3 | Attrs={Stock=true}
+  [Folder] ReplicatedStorage.CTE3.halls | Attrs={All="23 11 27 26 25 1 12 21 20 17 18 2 19 24 16 13 14 10 15 22 82 6 66 79 57 31 46 81 71 83 4 61 36 7 35 50 53 75 7..."}
+  [Folder] ReplicatedStorage.CTE3.scenes | Attrs={All="door n07 k01 s06 dad d11 k07 n04 waddle d07 d01 finale s07 d04 flop legs k10 n06 ink e03 s05 k05 k12 static fl..."}
+  [Folder] ReplicatedStorage.CTE3.chars | Attrs={All="H51 H29 H08 H10 H14 H19 H01 H32 H17 H12 H37 H58 H06 H60 H55 H02 H39 H53 H45 H43 H54 H34 H25 H16 H11 H15 H13 H5..."}
+  [ModuleScript] ReplicatedStorage.CTE3.chars.M96 | Attrs={Needs="H79"}
+  [ModuleScript] ReplicatedStorage.CTE3.chars.M188 | Attrs={Needs="H79"}
+  [StringValue] ReplicatedStorage.CTE3State.Photos = "[]"
+  [StringValue] ReplicatedStorage.CTE3State.Likes = "{"goal":100,"n":9}"
+  [StringValue] ReplicatedStorage.CTE3State.Prize = "{"total":400,"rows":[{"id":11988815006,"name":"SAM","floors":207},{"id":3219324732,"name":"ahkdanb4ban","floor..."
+  [StringValue] ReplicatedStorage.CTE3State.Leaders = "{"deep":[{"id":3138736631,"name":"al0","value":2}],"stopped":[{"id":8078877119,"name":"Mirusefa11","value":152..."
+
+[E] PLAYERGUI AKTIF:
+  --- ScreenGui: CTE3Hud (Enabled=true) ---
+    [TextLabel] Players.kimtan380.PlayerGui.CTE3Hud.Top.Panel.Floor | Vis=true Text="LANTAI 13"
+    [TextLabel] Players.kimtan380.PlayerGui.CTE3Hud.Top.Panel.Count | Vis=true Text="6 / 15"
+    [TextLabel] Players.kimtan380.PlayerGui.CTE3Hud.Names.Row1.Disc.Letter | Vis=true Text="O"
+    [TextLabel] Players.kimtan380.PlayerGui.CTE3Hud.Names.Row1.Name | Vis=true Text="OoSmileAzoO"
+    [TextLabel] Players.kimtan380.PlayerGui.CTE3Hud.Names.Row2.Disc.Letter | Vis=true Text="C"
+    [TextLabel] Players.kimtan380.PlayerGui.CTE3Hud.Names.Row2.Name | Vis=true Text="CKs_Kimtan"
+    [TextButton] Players.kimtan380.PlayerGui.CTE3Hud.Names.React | Vis=true Act=true Text=""
+    [TextLabel] Players.kimtan380.PlayerGui.CTE3Hud.Close.Mouth.Word | Vis=true Text="TUTUP"
+    [TextButton] Players.kimtan380.PlayerGui.CTE3Hud.Close.Key | Vis=true Act=true Text=""
+    [TextLabel] Players.kimtan380.PlayerGui.CTE3Hud.Close.Lamp1.Letter | Vis=true Text="O"
+    [TextLabel] Players.kimtan380.PlayerGui.CTE3Hud.Close.Lamp2.Letter | Vis=true Text="C"
+    [TextButton] Players.kimtan380.PlayerGui.CTE3Hud.Hold.Key | Vis=true Act=true Text=""
+    [TextLabel] Players.kimtan380.PlayerGui.CTE3Hud.Hold.Key.Body.Word | Vis=true Text="TAHAN"
+    [TextButton] Players.kimtan380.PlayerGui.CTE3Hud.Zoom.Key | Vis=true Act=true Text=""
+    [TextButton] Players.kimtan380.PlayerGui.CTE3Hud.Use.Key | Vis=true Act=true Text=""
+    [TextLabel] Players.kimtan380.PlayerGui.CTE3Hud.Use.Key.Body.Word | Vis=true Text="LEMPAR"
+    [TextButton] Players.kimtan380.PlayerGui.CTE3Hud.Inventory.Slot1 | Vis=true Act=true Text=""
+    [TextLabel] Players.kimtan380.PlayerGui.CTE3Hud.Inventory.Slot1.Body.Count | Vis=true Text="1"
+    [TextButton] Players.kimtan380.PlayerGui.CTE3Hud.Inventory.Slot2 | Vis=true Act=true Text=""
+    [TextLabel] Players.kimtan380.PlayerGui.CTE3Hud.Inventory.Slot2.Body.Count | Vis=true Text="1"
+    [TextButton] Players.kimtan380.PlayerGui.CTE3Hud.Inventory.Slot3 | Vis=true Act=true Text=""
+    [TextLabel] Players.kimtan380.PlayerGui.CTE3Hud.Inventory.Slot3.Body.Count | Vis=true Text="1"
+    [TextButton] Players.kimtan380.PlayerGui.CTE3Hud.Inventory.Slot4 | Vis=true Act=true Text=""
+    [TextLabel] Players.kimtan380.PlayerGui.CTE3Hud.Result.Plate.Text | Vis=true Text="Monster berhasil masuk"
+    [TextLabel] Players.kimtan380.PlayerGui.CTE3Hud.Say.Text | Vis=true Text="Tutup!"
+    [TextLabel] Players.kimtan380.PlayerGui.CTE3Hud.Count.Time | Vis=true Text="0:00"
+    [TextLabel] Players.kimtan380.PlayerGui.CTE3Hud.Count.Text | Vis=true Text="MENUNGGU PENUMPANG  1/4"
+    [TextLabel] Players.kimtan380.PlayerGui.CTE3Hud.Wash.Time | Vis=true Text="7:46:40"
+    [TextButton] Players.kimtan380.PlayerGui.CTE3Hud.Bag.Key | Vis=true Act=true Text=""
+    [TextLabel] Players.kimtan380.PlayerGui.CTE3Hud.Bag.Key.Body.Word | Vis=true Text="TAS"
+    [TextButton] Players.kimtan380.PlayerGui.CTE3Hud.Quick.Key | Vis=true Act=true Text=""
+    [TextLabel] Players.kimtan380.PlayerGui.CTE3Hud.Quick.Key.Cap.Text | Vis=true Text="MAIN CEPAT"
+    [TextLabel] Players.kimtan380.PlayerGui.CTE3Hud.Heart.Title | Vis=true Text="−1 HATI"
+    [TextLabel] Players.kimtan380.PlayerGui.CTE3Hud.Heart.Left | Vis=true Text="HATI TERAKHIR!"
+    [TextLabel] Players.kimtan380.PlayerGui.CTE3Hud.Heart.Who | Vis=true Text="Monster membawa Atlet angkat besi!"
+    [TextButton] Players.kimtan380.PlayerGui.CTE3Hud.Skip.Key | Vis=true Act=true Text=""
+    [TextLabel] Players.kimtan380.PlayerGui.CTE3Hud.Skip.Key.Body.Word | Vis=true Text="Lewati"
+    [TextLabel] Players.kimtan380.PlayerGui.CTE3Hud.Toast1.Text | Vis=true Text="Menuju OoSmileAzoO"
+    [TextLabel] Players.kimtan380.PlayerGui.CTE3Hud.HiTip.Plate.Text | Vis=true Text="Sapa OoSmileAzoO!"
+  --- ScreenGui: CTE3Bar (Enabled=true) ---
+    [TextButton] Players.kimtan380.PlayerGui.CTE3Bar.Menu | Vis=true Act=true Text=""
+  --- ScreenGui: CTE3Breath (Enabled=true) ---
+  --- ScreenGui: CTE3Dusk (Enabled=true) ---
+  --- ScreenGui: CTE3Veil (Enabled=true) ---
+  --- ScreenGui: CTE3Stock (Enabled=false) ---
+  --- ScreenGui: CTE3Windows (Enabled=true) ---
+  --- ScreenGui: CTE3Prize (Enabled=true) ---
+    [TextButton] Players.kimtan380.PlayerGui.CTE3Prize.Prize | Vis=true Act=true Text=""
+    [TextLabel] Players.kimtan380.PlayerGui.CTE3Prize.Prize.Plate.Word | Vis=true Text="#82"
+  --- ScreenGui: CTE3Papers (Enabled=true) ---
+
+====================================================================
+=== SNAPSHOT #3 | PLACE: 107709631459673 | GAME: 10797140027 | VER: 117 ===
+Waktu Client : 303.29
+Posisi Player: (1203.2, 502.7, 3998.2) | Attrs={CTE3_PLACED=true, CTE3_STARTED=true, CTE3_T_BODY=5.65, CTE3_T_GAME=2.21, CTE3_T_OPEN=6.1, CTE3_T_START=3.11, CTE3_WALLS=3.1, CTE3_WALLS_MISSING=7, Rank3=2}
+Char Meta    : Workspace.kimtan380
+
+[A] TOMBOL INTERAKSI 3D (ProximityPrompt & ClickDetector):
+  [Prompt] Workspace.CTE3HallLive.PhoneSpot.ProximityPrompt | Enabled=false Action="BICARA" Obj="" Hold=0.00 Dist=4209.8m Pos=(-58.6, 4.0, 13.0)
+
+[B] MODEL NPC / ANOMALI / ENTITY AKTIF (NON-PLAYER):
+  (Belum ada Model Humanoid/AnimController non-player di Workspace)
+
+[C] OBJEK & PART PENTING DEKAT PEMAIN (<= 75 STUD):
+  [  1.3m] [MeshPart] Workspace.CTE3Hands.charm1 Pos=(1202.1, 503.3, 3997.9) Size=(0.2, 0.2, 0.1) Trans=0.00 CanCollide=false | Attrs={Off=CF(0.0, -0.4, 0.0), live=true}
+  [  1.3m] [MeshPart] Workspace.CTE3Hands.ArmL Pos=(1202.0, 503.1, 3997.9) Size=(0.8, 1.3, 1.0) Trans=0.00 CanCollide=false | Attrs={Off=CF(-0.7, -1.5, -0.0), Pivot=(0.0, 0.0, 0.0), live=true}
+  [  1.3m] [MeshPart] Workspace.CTE3Hands.Remote Pos=(1202.3, 503.6, 3997.8) Size=(0.4, 0.9, 0.1) Trans=0.00 CanCollide=false | Attrs={Off=CF(0.0, -0.2, 0.0), Pivot=(0.0, 0.0, 0.0), live=true}
+  [  1.4m] [MeshPart] Workspace.CTE3Hands.Button Pos=(1202.3, 503.6, 3997.8) Size=(0.1, 0.1, 0.1) Trans=0.00 CanCollide=false | Attrs={Off=CF(0.0, -0.1, 0.2), Pivot=(0.0, -0.1, 0.1), live=true}
+  [  1.4m] [MeshPart] Workspace.CTE3Hands.Thumb Pos=(1202.1, 503.6, 3997.9) Size=(0.2, 0.1, 0.2) Trans=0.00 CanCollide=false | Attrs={Off=CF(-0.5, -0.4, 0.3), Pivot=(-0.8, -0.4, 0.2), live=true}
+  [  1.5m] [MeshPart] Workspace.CTE3Hands.Screen Pos=(1202.3, 503.8, 3997.8) Size=(0.2, 0.1, 0.0) Trans=0.00 CanCollide=false | Attrs={Off=CF(0.0, 0.3, 0.2), Pivot=(0.0, 0.3, 0.1), emissive=true, live=true, own=true}
+  [  1.5m] [MeshPart] Workspace.CTE3Hands.Lamp4 Pos=(1202.4, 503.9, 3997.7) Size=(0.1, 0.0, 0.0) Trans=1.00 CanCollide=false | Attrs={Off=CF(0.3, 0.6, 0.2), Pivot=(0.3, 0.6, 0.1), emissive=true, live=true}
+  [  1.5m] [MeshPart] Workspace.CTE3Hands.Lamp3 Pos=(1202.3, 503.9, 3997.7) Size=(0.1, 0.0, 0.0) Trans=1.00 CanCollide=false | Attrs={Off=CF(0.1, 0.6, 0.2), Pivot=(0.1, 0.6, 0.1), emissive=true, live=true}
+  [  1.6m] [MeshPart] Workspace.CTE3Hands.ThumbUp Pos=(1204.5, 502.8, 3997.4) Size=(0.1, 0.3, 0.2) Trans=1.00 CanCollide=false | Attrs={Off=CF(-0.2, 0.7, 0.3), Pivot=(-0.2, 0.4, 0.4), live=true}
+  [  1.6m] [MeshPart] Workspace.CTE3Hands.Lamp2 Pos=(1202.3, 503.9, 3997.8) Size=(0.1, 0.0, 0.0) Trans=0.00 CanCollide=false | Attrs={Off=CF(-0.1, 0.6, 0.2), Pivot=(-0.1, 0.6, 0.1), emissive=true, live=true}
+  [  1.6m] [MeshPart] Workspace.CTE3Hands.Lamp1 Pos=(1202.2, 503.9, 3997.8) Size=(0.1, 0.0, 0.0) Trans=0.00 CanCollide=false | Attrs={Off=CF(-0.3, 0.6, 0.2), Pivot=(-0.3, 0.6, 0.1), emissive=true, live=true}
+  [  1.7m] [MeshPart] Workspace.CTE3Hands.ArmR Pos=(1204.7, 502.2, 3997.6) Size=(0.5, 0.5, 1.4) Trans=1.00 CanCollide=false | Attrs={Off=CF(0.0, 0.0, 1.8), Pivot=(0.0, 0.0, 0.0), live=true}
+  [  3.8m] [MeshPart] Workspace.CTE3Ride.Cabin.HatchFloorR Pos=(1201.2, 499.9, 4000.0) Size=(2.5, 0.2, 5.0) Trans=0.00 CanCollide=false | Attrs={Off=CF(1.2, -0.1, 0.0), Pivot=(2.5, 0.0, 0.0), live=true}
+  [  4.6m] [MeshPart] Workspace.CTE3Ride.Cabin.ShellSides Pos=(1200.0, 505.5, 4000.0) Size=(20.9, 11.0, 20.0) Trans=0.00 CanCollide=false | Attrs={Off=CF(0.0, 5.5, 0.0), Pivot=(0.0, 0.0, 0.0)}
+  [  5.2m] [Part] Workspace.CTE3Bays.Bay4.Floor Pos=(1200.0, 499.0, 4000.0) Size=(24.0, 2.0, 20.0) Trans=1.00 CanCollide=true
+  [  5.5m] [MeshPart] Workspace.CTE3Ride.Cabin.HatchFloorL Pos=(1198.8, 499.9, 4000.0) Size=(2.5, 0.2, 5.0) Trans=0.00 CanCollide=false | Attrs={Off=CF(-1.2, -0.1, 0.0), Pivot=(-2.5, 0.0, 0.0), live=true}
+  [  5.6m] [MeshPart] Workspace.CTE3Ride.H01 Pos=(1205.4, 502.6, 3993.1) Size=(2.2, 5.2, 1.7) Trans=0.00 CanCollide=false | Attrs={H=5.13, Off=CF(-0.0, 2.6, -0.2)}
+  [  6.5m] [MeshPart] Workspace.CTE3Ride.H43 Pos=(1208.7, 502.9, 4001.4) Size=(2.7, 5.8, 1.9) Trans=0.00 CanCollide=false | Attrs={H=5.4, Off=CF(0.0, 2.9, -0.1)}
+  [  6.7m] [Model] Workspace.CTE3Bays.Bay4 Pos=(1200.0, 508.0, 4000.7)
+  [  6.7m] [MeshPart] Workspace.CTE3Ride.Cabin.ShaftSegment Pos=(1200.0, 497.0, 4000.0) Size=(26.9, 12.0, 22.0) Trans=0.00 CanCollide=false | Attrs={Off=CF(0.0, 6.0, 0.0), Pivot=(0.0, 0.0, 0.0)}
+  [  6.7m] [MeshPart] Workspace.CTE3Ride.Cabin.ShellFloor Pos=(1200.0, 497.0, 4000.0) Size=(20.0, 6.0, 20.0) Trans=0.00 CanCollide=false | Attrs={Off=CF(0.0, -3.0, 0.0), Pivot=(0.0, 0.0, 0.0)}
+  [  7.3m] [MeshPart] Workspace.CTE3Ride.Cabin.ShaftSegment Pos=(1200.0, 509.0, 4000.0) Size=(26.9, 12.0, 22.0) Trans=0.00 CanCollide=false | Attrs={Off=CF(0.0, 6.0, 0.0), Pivot=(0.0, 0.0, 0.0)}
+  [  7.5m] [MeshPart] Workspace.CTE3Ride.Cabin.BenchR Pos=(1208.9, 501.5, 4002.9) Size=(2.1, 3.0, 12.1) Trans=0.00 CanCollide=false | Attrs={Off=CF(8.9, 1.5, 2.8), Pivot=(8.9, 0.0, 2.8)}
+  [  7.8m] [MeshPart] Workspace.CTE3Ride.H97 Pos=(1208.1, 502.7, 4004.2) Size=(2.2, 5.5, 2.3) Trans=0.00 CanCollide=false | Attrs={H=5.4, Off=CF(-0.2, 2.7, 0.5)}
+  [  8.1m] [MeshPart] Workspace.CTE3Ride.Cabin.LatticeR Pos=(1210.1, 506.3, 4000.0) Size=(0.2, 6.0, 18.3) Trans=0.00 CanCollide=false | Attrs={Off=CF(10.1, 6.3, 0.0), Pivot=(10.2, 3.4, 0.0), live=true}
+  [  8.5m] [MeshPart] Workspace.CTE3Ride.Cabin.DoorR Pos=(1202.2, 504.3, 3989.9) Size=(4.5, 8.6, 0.4) Trans=0.00 CanCollide=false | Attrs={Off=CF(2.2, 4.3, -10.1), Pivot=(0.0, 0.0, -10.1), live=true}
+  [  8.5m] [MeshPart] Workspace.CTE3Ride.Cabin.LampGlass Pos=(1200.0, 510.4, 3996.6) Size=(7.1, 0.8, 7.1) Trans=0.00 CanCollide=false | Attrs={Drawn="rbxassetid://139589070236907", Mask=0.6, Off=CF(0.0, 10.4, -3.4), Pivot=(0.0, 11.0, -3.4), emissive=true, live=true}
+  [  8.5m] [MeshPart] Workspace.CTE3Ride.Cabin.Duck Pos=(1206.6, 503.9, 3990.5) Size=(0.7, 0.8, 0.8) Trans=0.00 CanCollide=false | Attrs={Off=CF(0.0, 0.5, -0.0), Pivot=(0.0, 0.0, 0.0), live=true}
+  [  8.8m] [MeshPart] Workspace.CTE3Ride.Cabin.DoorR_glass Pos=(1202.2, 505.0, 3989.8) Size=(3.9, 6.3, 0.0) Trans=0.00 CanCollide=false | Attrs={Off=CF(2.2, 5.1, -10.2), Pivot=(0.0, 0.0, -10.1), glass=true, live=true, transparent=true}
+  [  8.9m] [Part] Workspace.CTE3Bays.Bay4.Gate Pos=(1200.0, 504.3, 3990.0) Size=(9.0, 8.6, 1.2) Trans=1.00 CanCollide=true
+  [  9.0m] [MeshPart] Workspace.CTE3Ride.Cabin.Cake Pos=(1207.6, 503.9, 3990.5) Size=(0.7, 0.8, 0.7) Trans=0.00 CanCollide=false | Attrs={Off=CF(0.0, 0.4, 0.0), Pivot=(0.0, 0.0, 0.0), live=true}
+  [  9.0m] [MeshPart] Workspace.CTE3Ride.Cabin.ShellFront Pos=(1200.0, 505.5, 3990.2) Size=(20.2, 11.0, 1.7) Trans=0.00 CanCollide=false | Attrs={Off=CF(0.0, 5.5, -9.8), Pivot=(0.0, 0.0, 0.0)}
+  [  9.0m] [MeshPart] Workspace.CTE3Ride.Cabin.Shelf Pos=(1207.6, 504.0, 3990.5) Size=(3.2, 1.2, 0.9) Trans=0.00 CanCollide=false | Attrs={Off=CF(7.6, 4.0, -9.5), Pivot=(7.6, 3.5, -10.0)}
+  [  9.3m] [MeshPart] Workspace.CTE3Ride.Cabin.LanternR_glass Pos=(1205.0, 508.3, 3991.1) Size=(0.6, 0.7, 0.5) Trans=0.00 CanCollide=false | Attrs={Drawn="rbxassetid://139589070236907", Mask=0.6, Off=CF(5.0, 8.3, -9.0), Pivot=(5.0, 9.2, -9.0), emissive=true, live=true}
+  [  9.3m] [MeshPart] Workspace.CTE3Ride.Cabin.LanternR Pos=(1205.0, 508.4, 3991.1) Size=(0.8, 1.5, 0.7) Trans=0.00 CanCollide=false | Attrs={Off=CF(5.0, 8.4, -9.0), Pivot=(5.0, 9.2, -9.0), live=true}
+  [  9.6m] [MeshPart] Workspace.CTE3Ride.Cabin.Camera Pos=(1208.7, 503.9, 3990.5) Size=(0.7, 0.8, 0.6) Trans=0.00 CanCollide=false | Attrs={Off=CF(0.1, 0.5, -0.0), Pivot=(0.0, 0.0, 0.0), live=true}
+  [ 10.0m] [MeshPart] Workspace.CTE3Ride.Cabin.DoorL Pos=(1197.8, 504.3, 3989.9) Size=(4.5, 8.6, 0.4) Trans=0.00 CanCollide=false | Attrs={Off=CF(-2.2, 4.3, -10.1), Pivot=(0.0, 0.0, -10.1), live=true}
+  [ 10.0m] [MeshPart] Workspace.CTE3Ride.H96 Pos=(1203.2, 502.7, 4008.2) Size=(2.9, 5.5, 2.0) Trans=0.00 CanCollide=false | Attrs={H=5.35, Off=CF(-0.1, 2.7, 0.3)}
+  [ 10.2m] [Part] Workspace.CTE3Ride.Cabin.Doorlight Pos=(1200.0, 504.3, 3988.6) Size=(9.0, 8.6, 0.1) Trans=1.00 CanCollide=false
+  [ 10.2m] [MeshPart] Workspace.CTE3Ride.Cabin.DoorL_glass Pos=(1197.8, 505.0, 3989.8) Size=(3.9, 6.3, 0.0) Trans=0.00 CanCollide=false | Attrs={Off=CF(-2.2, 5.1, -10.2), Pivot=(0.0, 0.0, -10.1), glass=true, live=true, transparent=true}
+  [ 10.4m] [MeshPart] Workspace.CTE3Ride.Cabin.HatchTop Pos=(1200.0, 511.0, 4003.5) Size=(4.5, 0.3, 4.5) Trans=0.00 CanCollide=false | Attrs={Off=CF(0.0, 11.0, 3.5), Pivot=(0.0, 11.0, 5.8), live=true}
+  [ 10.5m] [MeshPart] Workspace.CTE3Ride.Cabin.Bell Pos=(1203.2, 509.6, 3990.3) Size=(0.8, 0.7, 0.8) Trans=0.00 CanCollide=false | Attrs={Off=CF(3.2, 9.6, -9.7), Pivot=(3.2, 9.9, -9.7), live=true}
+  [ 10.5m] [MeshPart] Workspace.CTE3Ride.Cabin.DialNumber Pos=(1200.0, 509.3, 3990.6) Size=(0.7, 0.4, 0.0) Trans=1.00 CanCollide=false | Attrs={Off=CF(0.0, 9.3, -9.4), Pivot=(0.0, 9.3, -9.4), live=true, own=true}
+  [ 10.5m] [MeshPart] Workspace.CTE3Ride.Cabin.ShellCeiling Pos=(1200.0, 512.5, 4000.0) Size=(19.8, 4.9, 19.8) Trans=0.00 CanCollide=false | Attrs={Off=CF(0.0, 12.6, 0.0), Pivot=(0.0, 0.0, 0.0)}
+  [ 10.8m] [MeshPart] Workspace.CTE3Ride.Cabin.Needle Pos=(1200.3, 509.7, 3990.6) Size=(1.1, 1.5, 0.1) Trans=0.00 CanCollide=false | Attrs={Off=CF(0.0, 9.8, -9.4), Pivot=(0.0, 9.0, -9.4), live=true}
+  [ 11.0m] [MeshPart] Workspace.CTE3Ride.M79 Pos=(1199.0, 502.6, 3988.0) Size=(3.9, 7.3, 2.3) Trans=0.00 CanCollide=false | Attrs={H=6.05, Off=CF(-0.0, 3.0, 0.0)}
+  [ 11.1m] [MeshPart] Workspace.CTE3Ride.Cabin.Dial Pos=(1200.0, 509.8, 3990.3) Size=(3.9, 2.0, 0.6) Trans=0.00 CanCollide=false | Attrs={Off=CF(0.0, 9.8, -9.7), Pivot=(0.0, 9.0, -10.0)}
+  [ 11.4m] [MeshPart] Workspace.CTE3Ride.Cabin.ShaftLampR Pos=(1212.8, 508.6, 4000.0) Size=(0.6, 1.0, 0.8) Trans=0.00 CanCollide=false | Attrs={Drawn="rbxassetid://110108238792786", Mask=0.6, Off=CF(12.8, 5.6, 0.0), Pivot=(13.0, 5.6, 0.0), emissive=true, live=true}
+  [ 11.5m] [MeshPart] Workspace.CTE3Ride.Cabin.ShaftLampR Pos=(1212.8, 496.6, 4000.0) Size=(0.6, 1.0, 0.8) Trans=0.00 CanCollide=false | Attrs={Drawn="rbxassetid://110108238792786", Mask=0.6, Off=CF(12.8, 5.6, 0.0), Pivot=(13.0, 5.6, 0.0), emissive=true, live=true}
+  [ 11.9m] [MeshPart] Workspace.CTE3Ride.H91 Pos=(1196.9, 502.7, 4008.3) Size=(2.0, 5.4, 2.4) Trans=0.00 CanCollide=false | Attrs={H=5.3, Off=CF(-0.0, 2.7, 0.2)}
+  [ 12.0m] [MeshPart] Workspace.CTE3Ride.H87 Pos=(1191.6, 502.6, 4001.4) Size=(2.7, 5.3, 2.1) Trans=0.00 CanCollide=false | Attrs={H=5.2, Off=CF(-0.0, 2.6, 0.2)}
+  [ 12.2m] [MeshPart] Workspace.CTE3Ride.Cabin.LanternL_glass Pos=(1195.0, 508.3, 3991.0) Size=(0.6, 0.7, 0.5) Trans=0.00 CanCollide=false | Attrs={Drawn="rbxassetid://139589070236907", Mask=0.6, Off=CF(-5.0, 8.3, -9.0), Pivot=(-5.0, 9.2, -9.0), emissive=true, live=true}
+  [ 12.2m] [MeshPart] Workspace.CTE3Ride.Cabin.Portrait5 Pos=(1203.7, 506.4, 4009.8) Size=(1.9, 2.5, 0.2) Trans=0.00 CanCollide=false | Attrs={Off=CF(3.7, 6.4, 9.8), Pivot=(3.7, 6.4, 9.9), live=true}
+  [ 12.3m] [MeshPart] Workspace.CTE3Ride.Cabin.LanternL Pos=(1195.0, 508.4, 3991.0) Size=(0.8, 1.5, 0.7) Trans=0.00 CanCollide=false | Attrs={Off=CF(-5.0, 8.4, -9.0), Pivot=(-5.0, 9.2, -9.0), live=true}
+  [ 12.3m] [MeshPart] Workspace.CTE3Ride.Cabin.ShellBack Pos=(1200.0, 505.5, 4009.7) Size=(20.2, 11.0, 0.8) Trans=0.00 CanCollide=false | Attrs={Off=CF(0.0, 5.5, 9.7), Pivot=(0.0, 0.0, 0.0)}
+  [ 12.3m] [MeshPart] Workspace.CTE3Ride.Cabin.Portrait5_pic Pos=(1203.8, 506.3, 4009.9) Size=(1.4, 1.8, 0.0) Trans=1.00 CanCollide=false | Attrs={Off=CF(3.7, 6.3, 9.9), Pivot=(3.7, 6.4, 9.9), live=true, own=true}
+  [ 12.4m] [MeshPart] Workspace.CTE3Ride.Cabin.Portrait6 Pos=(1201.3, 506.4, 4009.8) Size=(1.9, 2.5, 0.2) Trans=0.00 CanCollide=false | Attrs={Off=CF(1.2, 6.4, 9.8), Pivot=(1.2, 6.4, 9.9), live=true}
+  [ 12.4m] [MeshPart] Workspace.CTE3Ride.Cabin.Portrait6_pic Pos=(1201.3, 506.3, 4009.9) Size=(1.4, 1.8, 0.0) Trans=1.00 CanCollide=false | Attrs={Off=CF(1.2, 6.3, 9.9), Pivot=(1.2, 6.4, 9.9), live=true, own=true}
+  [ 13.0m] [MeshPart] Workspace.CTE3Ride.Cabin.BenchL Pos=(1191.1, 501.5, 4002.9) Size=(2.1, 3.0, 12.1) Trans=0.00 CanCollide=false | Attrs={Off=CF(-8.9, 1.5, 2.8), Pivot=(-9.0, 0.0, 0.0)}
+  [ 13.0m] [MeshPart] Workspace.CTE3Ride.Cabin.Portrait7 Pos=(1198.8, 506.4, 4009.8) Size=(1.9, 2.5, 0.2) Trans=0.00 CanCollide=false | Attrs={Off=CF(-1.2, 6.4, 9.8), Pivot=(-1.2, 6.4, 9.9), live=true}
+  [ 13.0m] [MeshPart] Workspace.CTE3Ride.Cabin.Portrait7_pic Pos=(1198.8, 506.3, 4009.9) Size=(1.4, 1.8, 0.0) Trans=1.00 CanCollide=false | Attrs={Off=CF(-1.2, 6.3, 9.9), Pivot=(-1.2, 6.4, 9.9), live=true, own=true}
+  [ 13.1m] [MeshPart] Workspace.CTE3Ride.Cabin.MedalsL Pos=(1207.7, 506.4, 4009.8) Size=(2.7, 4.9, 0.3) Trans=0.00 CanCollide=false | Attrs={Off=CF(7.7, 6.4, 9.8), Pivot=(7.7, 6.4, 10.0)}
+  [ 13.2m] [MeshPart] Workspace.CTE3Ride.Cabin.Portrait1 Pos=(1203.7, 508.9, 4009.8) Size=(1.9, 2.5, 0.2) Trans=0.00 CanCollide=false | Attrs={Off=CF(3.7, 8.9, 9.8), Pivot=(3.7, 8.9, 9.9), live=true}
+  [ 13.3m] [MeshPart] Workspace.CTE3Ride.Cabin.Portrait1_pic Pos=(1203.7, 508.9, 4009.9) Size=(1.4, 1.8, 0.0) Trans=1.00 CanCollide=false | Attrs={Off=CF(3.7, 8.9, 9.9), Pivot=(3.7, 8.9, 9.9), live=true, own=true}
+  [ 13.4m] [MeshPart] Workspace.CTE3Ride.Cabin.Portrait2 Pos=(1201.2, 508.9, 4009.8) Size=(1.9, 2.5, 0.2) Trans=0.00 CanCollide=false | Attrs={Off=CF(1.2, 8.9, 9.8), Pivot=(1.2, 8.9, 9.9), live=true}
+  [ 13.4m] [MeshPart] Workspace.CTE3Ride.H19 Pos=(1191.3, 502.6, 4004.4) Size=(2.3, 5.3, 1.6) Trans=0.00 CanCollide=false | Attrs={H=5.2, Off=CF(-0.0, 2.6, -0.1)}
+  [ 13.4m] [MeshPart] Workspace.CTE3Ride.Cabin.Portrait2_pic Pos=(1201.2, 508.9, 4009.9) Size=(1.4, 1.8, 0.0) Trans=1.00 CanCollide=false | Attrs={Off=CF(1.2, 8.9, 9.9), Pivot=(1.2, 8.9, 9.9), live=true, own=true}
+  [ 13.6m] [MeshPart] Workspace.CTE3Ride.Cabin.Panel Pos=(1192.4, 505.0, 3990.1) Size=(1.4, 2.9, 0.2) Trans=0.00 CanCollide=false | Attrs={Off=CF(-7.6, 4.9, -9.9), Pivot=(-7.6, 4.9, -10.0)}
+  [ 13.7m] [MeshPart] Workspace.CTE3Ride.Cabin.Lever Pos=(1192.4, 505.9, 3990.3) Size=(0.3, 0.8, 0.4) Trans=0.00 CanCollide=false | Attrs={Off=CF(-7.6, 5.9, -9.7), Pivot=(-7.6, 5.6, -9.8), live=true}
+  [ 13.9m] [MeshPart] Workspace.CTE3Ride.Cabin.LatticeL Pos=(1189.9, 506.3, 4000.0) Size=(0.2, 6.0, 18.3) Trans=0.00 CanCollide=false | Attrs={Off=CF(-10.1, 6.3, 0.0), Pivot=(-10.2, 3.4, 0.0), live=true}
+  [ 13.9m] [MeshPart] Workspace.CTE3Ride.Cabin.Portrait3 Pos=(1198.8, 508.9, 4009.8) Size=(1.9, 2.5, 0.2) Trans=0.00 CanCollide=false | Attrs={Off=CF(-1.2, 8.9, 9.8), Pivot=(-1.2, 8.9, 9.9), live=true}
+  [ 14.0m] [MeshPart] Workspace.CTE3Ride.Cabin.Portrait3_pic Pos=(1198.8, 508.9, 4009.9) Size=(1.4, 1.8, 0.0) Trans=1.00 CanCollide=false | Attrs={Off=CF(-1.2, 8.9, 9.9), Pivot=(-1.2, 8.9, 9.9), live=true, own=true}
+  [ 14.0m] [MeshPart] Workspace.CTE3Ride.Cabin.Portrait8 Pos=(1196.3, 506.4, 4009.8) Size=(1.9, 2.5, 0.2) Trans=0.00 CanCollide=false | Attrs={Off=CF(-3.7, 6.4, 9.8), Pivot=(-3.7, 6.4, 9.9), live=true}
+  [ 14.1m] [MeshPart] Workspace.CTE3Ride.Cabin.Portrait8_pic Pos=(1196.3, 506.3, 4009.9) Size=(1.4, 1.8, 0.0) Trans=1.00 CanCollide=false | Attrs={Off=CF(-3.7, 6.3, 9.9), Pivot=(-3.7, 6.4, 9.9), live=true, own=true}
+  [ 14.5m] [MeshPart] Workspace.CTE3Ride.Hall45.dummy Pos=(1194.9, 503.4, 3986.3) Size=(1.4, 1.6, 1.4) Trans=0.00 CanCollide=false | Attrs={Off=CF(-0.0, 0.6, 0.0), live=true}
+  [ 14.9m] [MeshPart] Workspace.CTE3Ride.Cabin.Portrait4 Pos=(1196.3, 508.9, 4009.8) Size=(1.9, 2.5, 0.2) Trans=0.00 CanCollide=false | Attrs={Off=CF(-3.7, 8.9, 9.8), Pivot=(-3.7, 8.9, 9.9), live=true}
+  [ 14.9m] [MeshPart] Workspace.CTE3Ride.Cabin.Portrait4_pic Pos=(1196.3, 508.9, 4009.9) Size=(1.4, 1.8, 0.0) Trans=1.00 CanCollide=false | Attrs={Off=CF(-3.7, 8.9, 9.9), Pivot=(-3.7, 8.9, 9.9), live=true, own=true}
+  [ 16.0m] [MeshPart] Workspace.CTE3Ride.Hall45.steam2 Pos=(1193.7, 505.9, 3985.7) Size=(1.9, 1.6, 1.6) Trans=0.88 CanCollide=false | Attrs={Off=CF(-0.0, -0.0, -0.1), live=true, transparent=true}
+  [ 16.1m] [MeshPart] Workspace.CTE3Ride.Hall45.boot Pos=(1207.0, 508.0, 3983.5) Size=(5.7, 1.9, 4.8) Trans=0.00 CanCollide=false | Attrs={Off=CF(-0.4, 0.6, 1.8), live=true}
+  [ 16.4m] [MeshPart] Workspace.CTE3Ride.Cabin.MedalsR Pos=(1192.3, 506.4, 4009.8) Size=(2.7, 4.9, 0.3) Trans=0.00 CanCollide=false | Attrs={Off=CF(-7.7, 6.4, 9.8), Pivot=(-7.7, 6.4, 10.0)}
+  [ 16.4m] [MeshPart] Workspace.CTE3Ride.Hall45.shade Pos=(1200.6, 500.0, 3982.2) Size=(20.2, 0.0, 13.7) Trans=0.69 CanCollide=false | Attrs={Off=CF(0.6, 0.0, -17.8), live=true, transparent=true}
+  [ 16.8m] [MeshPart] Workspace.CTE3Ride.Hall45.taillight Pos=(1204.8, 503.6, 3981.5) Size=(0.6, 1.4, 0.4) Trans=0.00 CanCollide=false | Attrs={Off=CF(0.0, -0.1, -0.0), emissive=true, live=true}
+  [ 17.1m] [MeshPart] Workspace.CTE3Ride.Cabin.ShaftLampL Pos=(1187.2, 508.6, 4000.0) Size=(0.6, 1.0, 0.8) Trans=0.00 CanCollide=false | Attrs={Drawn="rbxassetid://110108238792786", Mask=0.6, Off=CF(-12.8, 5.6, 0.0), Pivot=(-13.0, 5.6, 0.0), emissive=true, live=true}
+  [ 17.2m] [MeshPart] Workspace.CTE3Ride.Cabin.ShaftLampL Pos=(1187.2, 496.6, 4000.0) Size=(0.6, 1.0, 0.8) Trans=0.00 CanCollide=false | Attrs={Drawn="rbxassetid://110108238792786", Mask=0.6, Off=CF(-12.8, 5.6, 0.0), Pivot=(-13.0, 5.6, 0.0), emissive=true, live=true}
+  [ 17.5m] [MeshPart] Workspace.CTE3Ride.Hall45.steam0 Pos=(1207.1, 512.2, 3984.0) Size=(1.2, 0.9, 1.2) Trans=0.88 CanCollide=false | Attrs={Off=CF(-0.1, 0.0, 0.0), live=true, transparent=true}
+  [ 18.7m] [MeshPart] Workspace.CTE3Ride.Cabin.ShaftSegment Pos=(1200.0, 521.0, 4000.0) Size=(26.9, 12.0, 22.0) Trans=0.00 CanCollide=false | Attrs={Off=CF(0.0, 6.0, 0.0), Pivot=(0.0, 0.0, 0.0)}
+  [ 18.8m] [MeshPart] Workspace.CTE3Ride.Hall45.bulb Pos=(1193.8, 508.6, 3982.9) Size=(0.3, 0.3, 0.3) Trans=0.00 CanCollide=false | Attrs={Off=CF(-0.0, -0.2, 0.0), emissive=true, live=true}
+  [ 20.4m] [MeshPart] Workspace.CTE3Ride.Cabin.ShaftLampR Pos=(1212.8, 520.6, 4000.0) Size=(0.6, 1.0, 0.8) Trans=0.00 CanCollide=false | Attrs={Drawn="rbxassetid://110108238792786", Mask=0.6, Off=CF(12.8, 5.6, 0.0), Pivot=(13.0, 5.6, 0.0), emissive=true, live=true}
+  [ 21.7m] [MeshPart] Workspace.CTE3Ride.Hall45.steam1 Pos=(1206.0, 503.8, 3976.7) Size=(1.5, 1.3, 1.5) Trans=0.88 CanCollide=false | Attrs={Off=CF(-0.0, 0.1, -0.0), live=true, transparent=true}
+  [ 24.1m] [MeshPart] Workspace.CTE3Ride.Cabin.ShaftLampL Pos=(1187.2, 520.6, 4000.0) Size=(0.6, 1.0, 0.8) Trans=0.00 CanCollide=false | Attrs={Drawn="rbxassetid://110108238792786", Mask=0.6, Off=CF(-12.8, 5.6, 0.0), Pivot=(-13.0, 5.6, 0.0), emissive=true, live=true}
+  [ 45.3m] [MeshPart] Workspace.CTE3Ride.Hall45.static_1 Pos=(1199.9, 520.0, 3956.5) Size=(45.9, 42.9, 65.8) Trans=0.00 CanCollide=false | Attrs={Off=CF(-0.1, 20.0, -43.5)}
+  [ 47.5m] [MeshPart] Workspace.CTE3Ride.Hall45.static Pos=(1203.3, 522.8, 3955.2) Size=(78.6, 46.3, 68.2) Trans=0.00 CanCollide=false | Attrs={Off=CF(3.3, 22.8, -44.8)}
+  [ 48.6m] [MeshPart] Workspace.CTE3Ride.Hall45.static_2 Pos=(1191.9, 522.3, 3955.2) Size=(69.0, 47.4, 68.4) Trans=0.00 CanCollide=false | Attrs={Off=CF(-8.1, 22.3, -44.8)}
+  [ 53.6m] [MeshPart] Workspace.CTE3Ride.Hall45.sky Pos=(1200.0, 534.7, 3955.3) Size=(144.0, 75.4, 90.6) Trans=0.00 CanCollide=false | Attrs={Drawn="rbxassetid://82024598409470", Mask=0.6, Off=CF(0.0, 34.7, -44.7), emissive=true, live=true}
+  [ 53.6m] [Model] Workspace.CTE3Ride.Hall45 Pos=(1200.0, 534.7, 3955.3)
+  [ 58.1m] [Model] Workspace.CTE3Ride.Hall12 Pos=(1200.0, 461.0, 3957.7)
+  [ 59.3m] [MeshPart] Workspace.CTE3Ride.Hall12.sky Pos=(1200.0, 461.0, 3956.0) Size=(120.0, 84.1, 60.0) Trans=0.00 CanCollide=false | Attrs={Drawn="rbxassetid://125867605898425", Mask=0.6, Off=CF(0.0, 37.0, -44.0), emissive=true, live=true}
+  [ 70.6m] [MeshPart] Workspace.CTE3Ride.Hall26.stay Pos=(1208.0, 435.0, 3978.5) Size=(4.2, 2.5, 4.1) Trans=0.00 CanCollide=false | Attrs={Drawn="rbxassetid://138417293380414", Mask=0.6, Off=CF(0.0, 0.0, 0.0), emissive=true, live=true}
+  [ 70.7m] [MeshPart] Workspace.CTE3Ride.Hall12.head Pos=(1197.9, 433.7, 3983.5) Size=(2.2, 1.6, 2.3) Trans=0.00 CanCollide=false | Attrs={Off=CF(0.2, -0.7, -0.0), live=true}
+  [ 70.9m] [MeshPart] Workspace.CTE3Ride.Hall12.head_g Pos=(1197.9, 433.5, 3983.5) Size=(0.8, 0.9, 0.8) Trans=0.00 CanCollide=false | Attrs={Off=CF(0.2, -1.0, 0.0), emissive=true, live=true}
+  [ 71.1m] [MeshPart] Workspace.CTE3Ride.Hall12.bit1 Pos=(1198.6, 435.2, 3976.0) Size=(0.9, 0.8, 0.8) Trans=0.00 CanCollide=false | Attrs={Off=CF(-0.0, 0.0, -0.0), live=true}
+  [ 71.3m] [MeshPart] Workspace.CTE3Ride.Hall26.fanR0 Pos=(1211.2, 433.4, 3983.4) Size=(0.2, 2.6, 2.5) Trans=0.00 CanCollide=false | Attrs={Drawn="rbxassetid://112867049138760", Mask=0.6, Off=CF(0.1, 0.3, 0.0), emissive=true, live=true}
+  [ 71.6m] [MeshPart] Workspace.CTE3Ride.Hall12.bit0 Pos=(1203.6, 433.9, 3978.5) Size=(1.4, 1.1, 1.2) Trans=0.00 CanCollide=false | Attrs={Off=CF(0.0, 0.1, -0.0), live=true}
+  [ 71.6m] [MeshPart] Workspace.CTE3Ride.Hall12.bit2 Pos=(1202.0, 436.4, 3971.1) Size=(1.4, 1.3, 1.7) Trans=0.00 CanCollide=false | Attrs={Off=CF(-0.0, 0.0, 0.1), live=true}
+  [ 72.9m] [MeshPart] Workspace.CTE3Ride.Hall26.fanL0 Pos=(1185.2, 433.2, 3985.0) Size=(0.2, 2.6, 2.5) Trans=0.00 CanCollide=false | Attrs={Drawn="rbxassetid://112867049138760", Mask=0.6, Off=CF(-0.1, 0.3, 0.0), emissive=true, live=true}
+  [ 73.3m] [MeshPart] Workspace.CTE3Ride.Hall26.fanR1 Pos=(1211.2, 433.9, 3974.2) Size=(0.2, 2.6, 2.5) Trans=0.00 CanCollide=false | Attrs={Drawn="rbxassetid://112867049138760", Mask=0.6, Off=CF(0.1, 0.3, 0.0), emissive=true, live=true}
+  [ 74.4m] [MeshPart] Workspace.CTE3Ride.Hall26.reel0 Pos=(1206.4, 432.4, 3974.2) Size=(1.3, 2.6, 2.3) Trans=0.00 CanCollide=false | Attrs={Off=CF(-0.0, 0.0, 0.0), live=true}
+  [ 74.7m] [MeshPart] Workspace.CTE3Ride.Hall26.reel1 Pos=(1207.3, 431.5, 3976.0) Size=(1.0, 1.8, 1.6) Trans=0.00 CanCollide=false | Attrs={Off=CF(0.0, 0.0, 0.0), live=true}
+
+[D] VALUE & ATTRIBUTE AKTIF (Workspace & ReplicatedStorage):
+  [Folder] ReplicatedStorage.CTE3Models | Attrs={ch_101=88681103018807, ch_201=88962577426939, ch_202=136494446985320, ch_203=77396624041839, ch_204=118243726791104, ch_501=131373160202865, ch_502=90531644750922, ch_503=136019548023000, ch_504=106853417484106, ch_505=102548771571712, ch_506=80157500375082, ch_507=140116376381061, ch_508=109257763447919, ch_509=108691850350191, ch_510=121173870296676, ch_511=96410347593746, ch_512=116030752180992, ch_513=96246773007188, ch_514=93724601841329, ch_515=118425640442138, ch_516=77518117340250, ch_517=98784646678159, ch_518=70472458624994, ch_519=108730676523599, ch_520=83993547560250, ch_521=103705576747277, ch_522=94217492044827, ch_523=88891942166155, ch_524=131671120785699, ch_525=117292574792165, ch_526=122502810927675, ch_527=134219117747813, ch_528=119538620652789, ch_529=126033757452390, ch_530=86353444788218, ch_531=103702664519349, ch_532=110801957884503, ch_533=117303315036350, ch_534=91518981912073, ch_535=99689184866354, ch_536=95393966800667, ch_537=125233857792874, ch_538=73541168161291, ch_539=100036996785084, ch_540=133452795662566, ch_543=81631511923624, ch_544=75699796440974, ch_545=101194495626028, ch_546=80271657720782, ch_547=132016038149694, ch_548=113965641704002, ch_549=120610593026306, ch_550=85058926717840, ch_551=137119839164719, ch_552=80361899872670, ch_553=85886296453613, ch_554=72457036019262, ch_555=109098054207783, ch_556=133223586986447, ch_557=99155943186450, ch_558=91990005867551, ch_559=75871353486933, ch_560=122514355480141, ch_561=133513541059719, ch_562=138040661082627, ch_563=112205207328062, ch_564=104186036197351, ch_565=111737573264143, ch_566=138707463754455, ch_567=105881944658107, ch_568=78219471438899, ch_569=125861154123246, ch_570=97924624145969, ch_571=123714593597147, ch_572=89101303026268, ch_573=75000700875844, ch_574=107978822618644, ch_575=72297712689910, ch_576=117171686625487, ch_577=104466869854948, ch_578=139493909462438, ch_579=81091488598713, ch_580=93350776057053, ch_581=135872513550588, ch_582=121205127725524, ch_583=94308526788860, ch_584=99391303908423, ch_585=104178098098381, ch_586=88219685506903, ch_587=98489475904267, ch_588=123222872144234, ch_589=101281009777224, ch_590=125066638531418, ch_591=88579712532656, ch_592=120340567991981, ch_593=110465431891899, ch_594=93347518476971, ch_595=124075543541818, ch_596=71471515538578, ch_597=97936984448864, ch_598=74017618789806, ch_599=133297256531569, ch_600=83179562374281, ch_601=72110272571376, ch_602=86041088195260, ch_603=118084117018448, ch_604=93343653099335, ch_605=120439881423369, ch_606=81100193135890, ch_607=101596556060274, ch_608=137721633677624, ch_609=128224353842920, ch_610=90695204660932, ch_611=124392345715752, ch_612=133674272389050, ch_613=132097354379626, ch_614=81824296922321, ch_615=90678126674353, ch_616=127385607289503, ch_617=134460706048996, ch_618=125915283972124, ch_619=106332052766261, ch_620=81900318900761, ch_621=91153726405570, ch_622=140139532533098, ch_623=101811774119205, ch_624=123184257064617, ch_625=134263192014994, ch_626=121610361310424, ch_627=111441352251497, ch_628=100984425591196, ch_629=98207970254898, ch_630=117874844856201, ch_631=117415629355783, ch_632=83562419984219, ch_633=82790840350778, ch_634=134460362513241, ch_635=93980899116418, ch_636=137836182600132, ch_637=96712717290616, ch_638=77213938352049, ch_639=124763598676796, ch_640=126754417102448, ch_641=110247156823178, ch_642=78889535074722, ch_643=84162377742000, ch_644=131476080039296, ch_645=123144176103455, ch_646=103345066083360, ch_647=108147759832393, ch_648=82170341127977, ch_649=91057095207550, ch_650=84727536567285, ch_651=101391312811156, ch_652=113502621805075, ch_653=121462469389423, ch_654=96118757987100, ch_655=100507845739282, ch_656=99489085054521, ch_657=114058375023364, ch_658=111220872660005, ch_659=92030112258570, ch_660=132494449134293, ch_661=80503662421698, ch_662=129985302496166, ch_663=82122748077842, ch_664=121945594006360, ch_665=100622693420436, ch_666=81701210242669, ch_667=137021468719442, ch_668=71367992819607, ch_669=123871016166950, ch_670=82342280091801, ch_671=136709469070454, ch_672=132982708563772, ch_673=112821479520919, ch_674=74201046738063, ch_675=85770804815984, ch_676=94678854138934, ch_677=109438041429710, ch_678=80283005212722, ch_679=117960268548445, ch_680=109802833687894, ch_681=121259747128961, ch_682=95071617424501, ch_683=116643881414410, ch_684=87089906509454, ch_685=105259741469202, ch_686=129627338358660, ch_687=77127492101490, ch_688=96014052338100, ch_689=85742428182739, ch_690=138464224896663, ch_691=90037537482700, ch_692=139168094248092, ch_693=87328322955962, ch_694=121513197508749, ch_695=119648994247493, ch_696=74351721270868, ch_697=96518588292021, ch_698=88081120698330, ch_699=135262185355039, ch_700=134662365290190, ch_701=80960385975535, ch_702=93254575608744, ch_703=139278919322357, ch_704=122148537049062, ch_705=131736925493895, ch_706=84727238367438, ch_707=93881693890686, ch_708=122629884306653, ch_709=82847885816981, ch_710=139221912610888, ch_711=75464783569426, ch_712=94417812265522, ch_713=70953425289781, ch_714=74032408927123, ch_715=86299082630115, ch_716=134493015649679, ch_717=79145048442237, hl_102=88403925912091, hl_201=112289997544434, hl_203=117068688165108, hl_204=140202262519083, hl_205=105809353980541, hl_207=116658137472304, hl_247=80527854750207, hl_401=121749898052802, hl_402=120811627104731, hl_501=128458657000483, hl_502=110400788932629, hl_503=111643189145983, hl_504=126249012177264, hl_505=91560723265725, hl_506=72467803630558, hl_507=109068458629999, hl_508=124702923558895, hl_509=86397187696986, hl_510=103639017736501, hl_511=140416785964370, hl_512=93512544618556, hl_513=136981565844268, hl_514=115136144312168, hl_515=73528533279107, hl_516=76040828790037, hl_517=82491645714950, hl_518=132636647160381, hl_519=71054988630122, hl_520=88263969110073, hl_521=123102981004184, hl_522=77162159446684, hl_523=110304456823841, hl_524=107469790192459, hl_525=131540191725153, hl_526=114071410559477, hl_527=131192470247684, hl_528=79963261892458, hl_529=91543519964272, hl_530=135161815180192, hl_531=140044090833557, hl_532=118596336260138, hl_533=87444245560504, hl_534=124584992635303, hl_535=118737140812777, hl_536=97974060768547, hl_537=122773342026442, hl_538=129028597138261, hl_539=71884314507016, hl_540=81001980530080, hl_541=139579804514420, hl_542=128904064004386, hl_543=95492350058447, hl_544=134174701322380, hl_545=117955009990088, hl_546=95634165304289, hl_547=76333063773953, hl_548=83084695255212, hl_549=116728768058708, hl_550=119552033738954, hl_551=79825516645879, hl_552=103412541331326, hl_553=114890918935977, hl_554=129321903594355, hl_555=119713048865241, hl_556=72411941780766, hl_557=92615914559302, hl_558=79218809439247, hl_559=122666505780472, hl_560=108475747365284, hl_561=131922327087625, hl_562=85003832790043, hl_563=76786321125820, hl_564=126135473200828, hl_565=126472566294879, hl_566=92544591791192, hl_567=89869954196269, hl_568=136142756091205, hl_569=107062501544598, hl_570=138696817294743, hl_571=72842580493595, hl_572=83530192201500, hl_573=112859121190016, hl_574=86225345097856, hl_575=94242289490376, hl_576=79679797472135, hl_577=126695603731797, hl_578=95047557195246, hl_579=138666720113697, hl_580=117293901748353, hl_581=98118795801884, hl_582=76278608360931, hl_583=106897383706006}
+  [Folder] ReplicatedStorage.CTE3Models.Cabin | Attrs={crack1="rbxassetid://123673051808218", crack2="rbxassetid://82288288357839", crack3="rbxassetid://124759045751138", glass_off="rbxassetid://104124730690844", glass_red="rbxassetid://80905721737086", lobby_light="rbxassetid://99069587499503", lobby_shine="rbxassetid://79614297481130", marks="rbxassetid://134101254971550"}
+  [Folder] ReplicatedStorage.CTE3 | Attrs={Stock=true}
+  [Folder] ReplicatedStorage.CTE3.halls | Attrs={All="23 11 27 26 25 1 12 21 20 17 18 2 19 24 16 13 14 10 15 22 82 6 66 79 57 31 46 81 71 83 4 61 36 7 35 50 53 75 7..."}
+  [Folder] ReplicatedStorage.CTE3.scenes | Attrs={All="door n07 k01 s06 dad d11 k07 n04 waddle d07 d01 finale s07 d04 flop legs k10 n06 ink e03 s05 k05 k12 static fl..."}
+  [Folder] ReplicatedStorage.CTE3.chars | Attrs={All="H51 H29 H08 H10 H14 H19 H01 H32 H17 H12 H37 H58 H06 H60 H55 H02 H39 H53 H45 H43 H54 H34 H25 H16 H11 H15 H13 H5..."}
+  [ModuleScript] ReplicatedStorage.CTE3.chars.M96 | Attrs={Needs="H79"}
+  [ModuleScript] ReplicatedStorage.CTE3.chars.M188 | Attrs={Needs="H79"}
+  [StringValue] ReplicatedStorage.CTE3State.Photos = "[]"
+  [StringValue] ReplicatedStorage.CTE3State.Likes = "{"goal":100,"n":9}"
+  [StringValue] ReplicatedStorage.CTE3State.Prize = "{"total":400,"rows":[{"id":11988815006,"name":"SAM","floors":207},{"id":3219324732,"name":"ahkdanb4ban","floor..."
+  [StringValue] ReplicatedStorage.CTE3State.Leaders = "{"deep":[{"id":3138736631,"name":"al0","value":2}],"stopped":[{"id":8078877119,"name":"Mirusefa11","value":152..."
+
+[E] PLAYERGUI AKTIF:
+  --- ScreenGui: CTE3Hud (Enabled=true) ---
+    [TextLabel] Players.kimtan380.PlayerGui.CTE3Hud.Top.Panel.Floor | Vis=true Text="LANTAI 13"
+    [TextLabel] Players.kimtan380.PlayerGui.CTE3Hud.Top.Panel.Count | Vis=true Text="7 / 15"
+    [TextLabel] Players.kimtan380.PlayerGui.CTE3Hud.Top.Plus | Vis=true Text="+1"
+    [TextLabel] Players.kimtan380.PlayerGui.CTE3Hud.Names.Row1.Disc.Letter | Vis=true Text="O"
+    [TextLabel] Players.kimtan380.PlayerGui.CTE3Hud.Names.Row1.Name | Vis=true Text="OoSmileAzoO"
+    [TextLabel] Players.kimtan380.PlayerGui.CTE3Hud.Names.Row2.Disc.Letter | Vis=true Text="C"
+    [TextLabel] Players.kimtan380.PlayerGui.CTE3Hud.Names.Row2.Name | Vis=true Text="CKs_Kimtan"
+    [TextButton] Players.kimtan380.PlayerGui.CTE3Hud.Names.React | Vis=true Act=true Text=""
+    [TextLabel] Players.kimtan380.PlayerGui.CTE3Hud.Close.Mouth.Word | Vis=true Text="TUTUP"
+    [TextButton] Players.kimtan380.PlayerGui.CTE3Hud.Close.Key | Vis=true Act=true Text=""
+    [TextLabel] Players.kimtan380.PlayerGui.CTE3Hud.Close.Lamp1.Letter | Vis=true Text="O"
+    [TextLabel] Players.kimtan380.PlayerGui.CTE3Hud.Close.Lamp2.Letter | Vis=true Text="C"
+    [TextButton] Players.kimtan380.PlayerGui.CTE3Hud.Hold.Key | Vis=true Act=true Text=""
+    [TextLabel] Players.kimtan380.PlayerGui.CTE3Hud.Hold.Key.Body.Word | Vis=true Text="TAHAN"
+    [TextButton] Players.kimtan380.PlayerGui.CTE3Hud.Zoom.Key | Vis=true Act=true Text=""
+    [TextButton] Players.kimtan380.PlayerGui.CTE3Hud.Use.Key | Vis=true Act=true Text=""
+    [TextLabel] Players.kimtan380.PlayerGui.CTE3Hud.Use.Key.Body.Word | Vis=true Text="LEMPAR"
+    [TextButton] Players.kimtan380.PlayerGui.CTE3Hud.Inventory.Slot1 | Vis=true Act=true Text=""
+    [TextLabel] Players.kimtan380.PlayerGui.CTE3Hud.Inventory.Slot1.Body.Count | Vis=true Text="1"
+    [TextButton] Players.kimtan380.PlayerGui.CTE3Hud.Inventory.Slot2 | Vis=true Act=true Text=""
+    [TextLabel] Players.kimtan380.PlayerGui.CTE3Hud.Inventory.Slot2.Body.Count | Vis=true Text="1"
+    [TextButton] Players.kimtan380.PlayerGui.CTE3Hud.Inventory.Slot3 | Vis=true Act=true Text=""
+    [TextLabel] Players.kimtan380.PlayerGui.CTE3Hud.Inventory.Slot3.Body.Count | Vis=true Text="1"
+    [TextButton] Players.kimtan380.PlayerGui.CTE3Hud.Inventory.Slot4 | Vis=true Act=true Text=""
+    [TextLabel] Players.kimtan380.PlayerGui.CTE3Hud.Result.Plate.Text | Vis=true Text="CKs_Kimtan: Lera kembali! +1 hati"
+    [TextLabel] Players.kimtan380.PlayerGui.CTE3Hud.Result.Plate.Side | Vis=true Text="+1"
+    [TextLabel] Players.kimtan380.PlayerGui.CTE3Hud.Say.Text | Vis=true Text="Tujuh! Tahan pintunya!"
+    [TextLabel] Players.kimtan380.PlayerGui.CTE3Hud.Count.Time | Vis=true Text="0:00"
+    [TextLabel] Players.kimtan380.PlayerGui.CTE3Hud.Count.Text | Vis=true Text="MENUNGGU PENUMPANG  1/4"
+    [TextLabel] Players.kimtan380.PlayerGui.CTE3Hud.Wash.Time | Vis=true Text="7:46:32"
+    [TextButton] Players.kimtan380.PlayerGui.CTE3Hud.Bag.Key | Vis=true Act=true Text=""
+    [TextLabel] Players.kimtan380.PlayerGui.CTE3Hud.Bag.Key.Body.Word | Vis=true Text="TAS"
+    [TextButton] Players.kimtan380.PlayerGui.CTE3Hud.Quick.Key | Vis=true Act=true Text=""
+    [TextLabel] Players.kimtan380.PlayerGui.CTE3Hud.Quick.Key.Cap.Text | Vis=true Text="MAIN CEPAT"
+    [TextLabel] Players.kimtan380.PlayerGui.CTE3Hud.Heart.Title | Vis=true Text="−1 HATI"
+    [TextLabel] Players.kimtan380.PlayerGui.CTE3Hud.Heart.Left | Vis=true Text="HATI TERAKHIR!"
+    [TextLabel] Players.kimtan380.PlayerGui.CTE3Hud.Heart.Who | Vis=true Text="Monster membawa Atlet angkat besi!"
+    [TextButton] Players.kimtan380.PlayerGui.CTE3Hud.Skip.Key | Vis=true Act=true Text=""
+    [TextLabel] Players.kimtan380.PlayerGui.CTE3Hud.Skip.Key.Body.Word | Vis=true Text="Lewati"
+    [TextLabel] Players.kimtan380.PlayerGui.CTE3Hud.Toast1.Text | Vis=true Text="Menuju OoSmileAzoO"
+    [TextLabel] Players.kimtan380.PlayerGui.CTE3Hud.HiTip.Plate.Text | Vis=true Text="Sapa OoSmileAzoO!"
+    [TextLabel] Players.kimtan380.PlayerGui.CTE3Hud.Why.Hold.Text | Vis=true Text="Semua tekan TUTUP! 1 dari 2"
+  --- ScreenGui: CTE3Bar (Enabled=true) ---
+    [TextButton] Players.kimtan380.PlayerGui.CTE3Bar.Menu | Vis=true Act=true Text=""
+  --- ScreenGui: CTE3Breath (Enabled=true) ---
+  --- ScreenGui: CTE3Dusk (Enabled=true) ---
+  --- ScreenGui: CTE3Veil (Enabled=true) ---
+  --- ScreenGui: CTE3Stock (Enabled=false) ---
+  --- ScreenGui: CTE3Windows (Enabled=true) ---
+  --- ScreenGui: CTE3Prize (Enabled=true) ---
+    [TextButton] Players.kimtan380.PlayerGui.CTE3Prize.Prize | Vis=true Act=true Text=""
+    [TextLabel] Players.kimtan380.PlayerGui.CTE3Prize.Prize.Plate.Word | Vis=true Text="#79"
+  --- ScreenGui: CTE3Papers (Enabled=true) ---
