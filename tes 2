@@ -1,25 +1,29 @@
--- ====================================================================
--- CLOSE IT (3D / CTE3) - ALL-IN-ONE SUITE v4.0
--- PlaceId: 107709631459673
--- Gabungan Penuh:
---   [1] Auto Lift Guard v4 (Human-Safe Physics + Anti-Grip/Stuck)
---   [2] Proactive Hostage Rescue (Auto Toy) + Auto Trapdoor (Double)
---   [3] Auto Skip Pindah Lantai (Meet 9.6s + Stock Preload + Roof/Skip)
---   [4] Smart Auto-Pick Kartu CTE3Papers (Prioritas: Pintu Cepat)
--- ====================================================================
+-- =====================================================================
+-- CLOSE IT 3D - ALL-IN-ONE v5.0 (FINAL STABLE EDITION)
+-- PlaceId: 107709631459673 (CTE3)
+-- 100% Pure ASCII | PlayerGui Native (100% Muncul di HP & PC)
+-- Fitur Terpadu:
+--   1. Auto Lift Guard (100% Manusia Aman, Blokir Monster/Double/Fake,
+--      Play.pressed + stop.shut Presisi, Anti-Crawl, Spam Brute Grip)
+--   2. Deteksi & Auto-Pilih Anomali Dalam Lift (3D Neon ESP di Kepala
+--      via Rumus Eyes.lua Stage.cf + Info Oddity + Auto Trap/Act/Mark)
+--   3. Auto Rescue Sandera (Auto Use Item saat Monster Penyandera)
+--   4. Safe Auto Skip (Preload Stock Anti-Delay 20s + Skip Roof/Tutorial
+--      TANPA merusak event jembatan Meet atau lampu kabin Dark)
+--   5. Auto Kartu Upgrade (Prioritas #1: Pintu Cepat / Quick Door)
+-- =====================================================================
 
--- Bersihkan semua versi lama (standalone maupun gabungan) agar tidak bentrok
-for _, gKey in ipairs({
-    "KimCloseItAllInOne3D",
-    "KimAutoLiftGuard3D",
-    "KimAutoSkipTransition3D",
-    "KimAutoSkip3D",
-}) do
-    local old = _G[gKey]
-    if type(old) == "table" and type(old.Cleanup) == "function" then
-        pcall(old.Cleanup)
-    end
-    _G[gKey] = nil
+if _G.KimCloseItAllInOne3D and type(_G.KimCloseItAllInOne3D.Destroy) == "function" then
+    pcall(_G.KimCloseItAllInOne3D.Destroy)
+end
+if _G.KimAutoGuard3D and type(_G.KimAutoGuard3D.Destroy) == "function" then
+    pcall(_G.KimAutoGuard3D.Destroy)
+end
+if _G.KimAutoSkip3D and type(_G.KimAutoSkip3D.Destroy) == "function" then
+    pcall(_G.KimAutoSkip3D.Destroy)
+end
+if _G.KimLacakLift3D and type(_G.KimLacakLift3D.Destroy) == "function" then
+    pcall(_G.KimLacakLift3D.Destroy)
 end
 
 local Players = game:GetService("Players")
@@ -27,747 +31,1033 @@ local ReplicatedStorage = game:GetService("ReplicatedStorage")
 local RunService = game:GetService("RunService")
 local UserInputService = game:GetService("UserInputService")
 local Workspace = game:GetService("Workspace")
-local CoreGui = game:GetService("CoreGui")
-
-local VirtualInputManager = nil
-pcall(function()
-    VirtualInputManager = game:GetService("VirtualInputManager")
-end)
 
 local LocalPlayer = Players.LocalPlayer
-if not LocalPlayer then
-    return
+while not LocalPlayer do
+    task.wait(0.1)
+    LocalPlayer = Players.LocalPlayer
 end
 
-local cfg = {
-    autoGuard = true,    -- Auto tutup pintu anti-anomali + tunggu manusia aman
-    autoRescue = true,   -- Auto lempar item penyelamat sandera + Trapdoor Doppelganger
-    skipTrans = true,    -- Auto skip Meet (9.6s), preload lantai cepat, & skip Roof/Reels
-    autoCard = true,     -- Auto pilih kartu CTE3Papers (prioritas Pintu Cepat / Quick)
-    skipOver = false,    -- Auto skip hitung mundur 10s saat Game Over (Revive)
-    soloLead = 0.46,     -- Presisi Rules.T.shut (0.33s) + margin ping (0.13s)
-    multiLead = 0.62,    -- Margin ekstra saat multiplayer (lebih dari 1 pemain aktif)
-}
+local PlayerGui = LocalPlayer:WaitForChild("PlayerGui")
 
-local state = {
-    running = true,
-    engine = "INIT",
-    inRide = false,
-    atFloor = false,
-    onRoof = false,
-    gameOver = false,
-    floor = 0,
-    nextFloor = 0,
-    nextAt = 0,
-    token = nil,
-    openAt = 0,
-    limit = 6.5,
-    rawStop = nil,
-    serverShut = false,
-    gripActive = false,
-    stuckActive = false,
-    darkMuted = false,
-    countedClose = false,
-    statusFloor = "Menunggu Lift...",
-    statusAction = "Siaga",
-    closedCount = 0,
-    savedWaitCount = 0,
-    trappedCount = 0,
-    skipCount = 0,
-    cardCount = 0,
-    lastPressClock = 0,
-    lastTrapClock = 0,
-    lastToyClock = 0,
-    lastSkipClock = 0,
-    lastCardClock = 0,
-    lastScanClock = 0,
+local function cleanOldGuis(root)
+    if not root then return end
+    for _, name in ipairs({
+        "KimCloseIt3DGui",
+        "KimAutoGuard3DGui",
+        "KimAutoSkip3DGui",
+        "KimLacakLift3D_v31",
+    }) do
+        local old = root:FindFirstChild(name)
+        if old then
+            pcall(function() old:Destroy() end)
+        end
+    end
+end
+cleanOldGuis(PlayerGui)
+if type(gethui) == "function" then
+    local okH, hui = pcall(gethui)
+    if okH and hui then
+        cleanOldGuis(hui)
+    end
+end
+
+if Workspace.CurrentCamera then
+    local oldAnchors = Workspace.CurrentCamera:FindFirstChild("KimCloseIt3DEspAnchors")
+    if oldAnchors then
+        pcall(function() oldAnchors:Destroy() end)
+    end
+end
+
+-- ===================== KONFIGURASI =====================
+local cfg = {
+    autoGuard = true,
+    autoCabinPick = true,
+    autoRescue = true,
+    autoSkip = true,
+    autoQuickCard = true,
     minimized = false,
 }
 
-local mods = {
-    Play = nil,
-    Director = nil,
-    Input = nil,
-    Hud = nil,
-    Stock = nil,
-    Wire = nil,
-    Stage = nil,
-    Scenes = nil,
-    directCloseFns = nil,
-    autoPressFn = nil,
+local DOOR_OPEN_TIME = 1.10
+local DOOR_SHUT_SOLO = 0.33
+local DOOR_CRAWL = { 1.00, 0.70, 0.50 }
+local DOOR_SLACK = 0.12
+local DOOR_GAP = 0.12
+
+local CABIN_SLOTS = {
+    [1]  = { -3.1, 8.5, 176 },
+    [2]  = {  3.1, 8.5, -176 },
+    [3]  = { -6.2, 8.3, 170 },
+    [4]  = {  6.2, 8.3, -170 },
+    [5]  = { -8.6, 5.2, 90, "sit" },
+    [6]  = {  8.6, 5.2, -90, "sit" },
+    [7]  = { -8.6, 1.4, 90, "sit" },
+    [8]  = {  8.6, 1.4, -90, "sit" },
+    [9]  = { -8.6, -2.4, 90, "sit" },
+    [10] = {  8.6, -2.4, -90, "sit" },
+    [11] = { -4.6, 5.4, 175 },
+    [12] = {  4.6, 5.4, -175 },
+    [13] = {  0.0, 8.6, 180 },
+    [14] = { -1.9, 5.8, 178 },
+    [15] = {  1.9, 5.8, -178 },
+    [16] = { -5.4, 2.2, 166 },
+    [17] = {  5.4, 2.2, -166 },
+    [18] = {  0.0, 3.2, 180 },
+    [19] = { -2.8, 2.8, 175 },
+    [20] = {  2.8, 2.8, -175 },
 }
 
-local conns = {}
-local netRemote = nil
-local trappedSlots = {}
-local boardedKeys = {}
-local insidePacketCount = 0
+local ODDITY_LABELS = {
+    spin = "KEPALA MUTER",
+    top = "MUTER GASING",
+    back = "HADAP BELAKANG",
+    stuck = "PATAH-PATAH",
+    neck = "LEHER PANJANG",
+    mouth = "MULUT LEBAR",
+    arms = "TANGAN ANEH",
+    grow = "BADAN MEMBESAR",
+    bat = "MENGGANTUNG",
+    plank = "KAKU PAPAN",
+    sink = "TENGGELAM LANTAI",
+    rubber = "MELAR KARET",
+    swim = "BERENANG UDARA",
+    crab = "JALAN KEPITING",
+}
 
-local function addConn(c)
+local CARD_PRIORITY = {
+    { id = "quick",  keys = { "quick", "pintu cepat", "cepat", "fast door", "door speed", "slam", "engsel", "oli" } },
+    { id = "life",   keys = { "life", "heart", "nyawa", "hati", "ghost" } },
+    { id = "chill",  keys = { "chill", "lambat", "slow", "dingin" } },
+    { id = "pin",    keys = { "pin", "jarum", "peniti", "needle" } },
+    { id = "candle", keys = { "candle", "lilin", "light", "cahaya" } },
+}
+
+-- ===================== STATE & MODULES =====================
+local running = true
+local connections = {}
+local espPool = {}
+local anchorFolder = nil
+
+local mods = {
+    mode = "INIT",
+    Play = nil,
+    Director = nil,
+    Stage = nil,
+    Hud = nil,
+    Input = nil,
+    Stock = nil,
+    Cards = nil,
+    Faces = nil,
+    WireSend = nil,
+    Remote = nil,
+}
+
+local state = {
+    phase = "BOOT",
+    token = 0,
+    floor = 0,
+    chapter = 1,
+    stopSpec = nil,
+    stopOpenServer = 0,
+    stopOpenClock = 0,
+    rideClock = 0,
+    nextAt = 0,
+    serverDelta = 0,
+    doorT0 = 0,
+    doorBaseOpen = 1,
+    doorVel = 0,
+    liveOpen = 1,
+    netPressed = false,
+    gripActive = false,
+    jamActive = false,
+    quickAvail = false,
+    quickUsed = false,
+    litCount = 0,
+    needCount = 1,
+    aboard = {},
+    goneMap = {},
+    freeMap = {},
+    cabinFakes = {},
+    askActive = false,
+    lastCloseClock = 0,
+    lastQuickClock = 0,
+    lastGripClock = 0,
+    lastRescueClock = 0,
+    lastTrapClock = 0,
+    lastAimClock = 0,
+    lastSkipClock = 0,
+    lastPaperClock = 0,
+    lastPreloadFloor = -1,
+    lastRescanClock = 0,
+    closesCount = 0,
+    trapsCount = 0,
+    skipsCount = 0,
+}
+
+local function trackConn(c)
     if c then
-        table.insert(conns, c)
+        table.insert(connections, c)
     end
     return c
 end
 
--- ====================================================================
--- [1] SINKRONISASI WAKTU SERVER (ANTI DESYNC os.clock vs ServerTimeNow)
--- ====================================================================
-local function getNow(refTs)
-    if type(refTs) == "number" and refTs > 0 and refTs < 10000000 then
-        if mods.Stage and type(mods.Stage.now) == "function" then
-            local ok, v = pcall(mods.Stage.now)
-            if ok and type(v) == "number" and v < 10000000 then
-                return v
-            end
-        end
-        return os.clock()
-    end
-    local ok, srv = pcall(function()
+local function safeServerNow()
+    local ok, now = pcall(function()
         return Workspace:GetServerTimeNow()
     end)
-    if ok and type(srv) == "number" then
-        return srv
+    if ok and type(now) == "number" then
+        return now
     end
-    if mods.Stage and type(mods.Stage.now) == "function" then
-        local ok2, v2 = pcall(mods.Stage.now)
-        if ok2 and type(v2) == "number" then
-            return v2
-        end
-    end
-    return os.clock()
+    return os.clock() + state.serverDelta
 end
 
--- ====================================================================
--- [2] ENGINE DISCOVERY ([GC+] UPVALUE BYPASS -> [GC] -> [VM] -> [NET])
--- ====================================================================
-local getUpvaluesFn = (type(debug) == "table" and type(debug.getupvalues) == "function" and debug.getupvalues)
-    or (type(getupvalues) == "function" and getupvalues)
-    or nil
-
-local function extractDirectCloseFromInput(inpTbl)
-    if not inpTbl or not getUpvaluesFn then
-        return nil
-    end
-    for _, fnKey in ipairs({ "on", "press" }) do
-        local fn = rawget(inpTbl, fnKey)
-        if type(fn) == "function" then
-            local ok, uvs = pcall(getUpvaluesFn, fn)
-            if ok and type(uvs) == "table" then
-                for _, uv in pairs(uvs) do
-                    if type(uv) == "table" then
-                        local closeList = rawget(uv, "Close")
-                        local holdList = rawget(uv, "Hold")
-                        if type(closeList) == "table" and #closeList > 0 and type(holdList) == "table" then
-                            return closeList
-                        end
-                    end
-                end
-            end
-        end
-    end
-    return nil
-end
-
+-- ===================== SCAN LIVE MODULES VIA GETGC =====================
 local function scanLiveModules()
-    if type(getgc) == "function" then
-        local ok, list = pcall(getgc, true)
-        if ok and type(list) == "table" then
-            for i = 1, #list do
-                local t = list[i]
-                if type(t) == "table" then
-                    if not mods.Play then
-                        local onTbl = rawget(t, "on")
-                        if type(onTbl) == "table"
-                            and type(rawget(onTbl, "ride")) == "function"
-                            and type(rawget(onTbl, "stop")) == "function"
-                            and type(rawget(t, "things")) == "table"
-                        then
-                            mods.Play = t
-                        end
-                    end
-                    if not mods.Director then
-                        if type(rawget(t, "Meet")) == "table"
-                            and type(rawget(t, "Shaft")) == "table"
-                            and type(rawget(t, "Stuck")) == "table"
-                            and type(rawget(t, "go")) == "function"
-                        then
-                            mods.Director = t
-                        end
-                    end
-                    if not mods.Input or not mods.directCloseFns then
-                        if type(rawget(t, "names")) == "table"
-                            and type(rawget(t, "press")) == "function"
-                            and type(rawget(t, "on")) == "function"
-                        then
-                            local cList = extractDirectCloseFromInput(t)
-                            if cList then
-                                mods.Input = t
-                                mods.directCloseFns = cList
-                            elseif not mods.Input then
-                                mods.Input = t
-                            end
-                        end
-                    end
-                    if not mods.Hud then
-                        local parts = rawget(t, "parts")
-                        if type(parts) == "table"
-                            and rawget(parts, "close") ~= nil
-                            and type(rawget(t, "hits")) == "function"
-                        then
-                            mods.Hud = t
-                        end
-                    end
-                    if not mods.Stock then
-                        if type(rawget(t, "find")) == "function"
-                            and type(rawget(t, "busy")) == "function"
-                            and type(rawget(t, "pending")) == "function"
-                        then
-                            mods.Stock = t
-                        end
-                    end
-                    if not mods.Wire then
-                        if type(rawget(t, "send")) == "function"
-                            and type(rawget(t, "emit")) == "function"
-                            and rawget(t, "Net") ~= nil
-                        then
-                            mods.Wire = t
-                        end
-                    end
-                    if not mods.Stage then
-                        if type(rawget(t, "now")) == "function"
-                            and type(rawget(t, "inv")) == "function"
-                        then
-                            mods.Stage = t
-                        end
-                    end
-                    if not mods.Scenes then
-                        if type(rawget(t, "def")) == "function"
-                            and type(rawget(t, "monster")) == "function"
-                            and type(rawget(t, "play")) == "function"
-                        then
-                            mods.Scenes = t
-                        end
-                    end
-                    if not mods.autoPressFn then
-                        local pFn = rawget(t, "press")
-                        if type(pFn) == "function"
-                            and type(rawget(t, "Play")) == "table"
-                            and type(rawget(t, "Director")) == "table"
-                        then
-                            mods.autoPressFn = pFn
-                        end
-                    end
-                end
-            end
-        end
-    end
-
     local cte3 = ReplicatedStorage:FindFirstChild("CTE3")
-    local clientFolder = cte3 and cte3:FindFirstChild("client")
-    if clientFolder then
-        local function tryReq(name)
-            local m = clientFolder:FindFirstChild(name)
-            if m and m:IsA("ModuleScript") then
-                local ok, res = pcall(require, m)
-                if ok and type(res) == "table" then
-                    return res
+    if cte3 then
+        if not mods.Remote then
+            for _, d in ipairs(cte3:GetDescendants()) do
+                if d:IsA("RemoteEvent") then
+                    mods.Remote = d
+                    break
                 end
             end
-            return nil
         end
-        if not mods.Stock then
-            local st = tryReq("Stock")
-            if st and type(st.find) == "function" then
-                mods.Stock = st
-            end
-        end
-        if not mods.Wire then
-            local wr = tryReq("Wire")
-            if wr and type(wr.send) == "function" then
-                mods.Wire = wr
-            end
-        end
-        if not mods.Scenes then
-            local sc = tryReq("Scenes")
-            if sc and type(sc.def) == "function" then
-                mods.Scenes = sc
+        local client = cte3:FindFirstChild("client")
+        if client and not mods.Faces then
+            local fm = client:FindFirstChild("Faces")
+            if fm and fm:IsA("ModuleScript") then
+                local okF, resF = pcall(require, fm)
+                if okF and type(resF) == "table" then
+                    mods.Faces = resF
+                end
             end
         end
     end
 
-    if mods.directCloseFns or mods.autoPressFn then
-        state.engine = "GC+"
-    elseif mods.Director or mods.Play then
-        state.engine = "GC"
-    elseif netRemote then
-        state.engine = "NET"
+    if type(getgc) ~= "function" then
+        mods.mode = mods.Remote and "NET" or "UI"
+        return
+    end
+
+    local okGc, gcList = pcall(getgc, true)
+    if not okGc or type(gcList) ~= "table" then
+        mods.mode = mods.Remote and "NET" or "UI"
+        return
+    end
+
+    local bPlay, sPlay = nil, -1
+    local bDir, sDir = nil, -1
+    local bStage, sStage = nil, -1
+    local bHud, sHud = nil, -1
+    local bInput, sInput = nil, -1
+
+    for i = 1, #gcList do
+        local v = gcList[i]
+        if type(v) == "table" then
+            if type(rawget(v, "on")) == "table" and type(rawget(v, "use")) == "function" and rawget(v, "things") ~= nil then
+                local s = 1
+                if type(rawget(v, "token")) == "number" and rawget(v, "token") > 0 then s = s + 12 end
+                if type(rawget(v, "ride")) == "table" then s = s + 10 end
+                if rawget(v, "rideId") ~= nil then s = s + 6 end
+                if s > sPlay then sPlay = s; bPlay = v end
+            elseif type(rawget(v, "crew")) == "table" and type(rawget(v, "step")) == "function" and type(rawget(v, "stopAt")) == "function" then
+                local s = 1
+                if rawget(v, "stop") ~= nil then s = s + 10 end
+                if next(rawget(v, "crew")) ~= nil then s = s + 12 end
+                if type(rawget(v, "rideAt")) == "number" and rawget(v, "rideAt") > 0 then s = s + 8 end
+                if s > sDir then sDir = s; bDir = v end
+            elseif rawget(v, "cf") ~= nil and (rawget(v, "cabin") ~= nil or type(rawget(v, "slot")) == "function") then
+                local s = 1
+                if typeof(rawget(v, "cf")) == "CFrame" then s = s + 10 end
+                if rawget(v, "on") == true then s = s + 10 end
+                if type(rawget(v, "cabin")) == "table" then s = s + 8 end
+                if s > sStage then sStage = s; bStage = v end
+            elseif type(rawget(v, "parts")) == "table" and type(rawget(v, "ask")) == "function" then
+                local s = 1
+                if rawget(v, "gui") ~= nil then s = s + 10 end
+                if rawget(v.parts, "close") ~= nil then s = s + 6 end
+                if s > sHud then sHud = s; bHud = v end
+            elseif type(rawget(v, "press")) == "function" and type(rawget(v, "unblock")) == "function" and type(rawget(v, "enabled")) == "function" then
+                local s = 1
+                if rawget(v, "riding") == true then s = s + 10 end
+                if type(rawget(v, "last")) == "number" and rawget(v, "last") > 0 then s = s + 6 end
+                if s > sInput then sInput = s; bInput = v end
+            elseif not mods.Stock and type(rawget(v, "find")) == "function" and type(rawget(v, "chapter")) == "function" then
+                mods.Stock = v
+            elseif not mods.Cards and type(rawget(v, "show")) == "function" and type(rawget(v, "riders")) == "function" then
+                mods.Cards = v
+            elseif not mods.WireSend and type(rawget(v, "send")) == "function" and type(rawget(v, "on")) == "function" then
+                mods.WireSend = rawget(v, "send")
+            end
+        end
+    end
+
+    if bPlay then mods.Play = bPlay end
+    if bDir then mods.Director = bDir end
+    if bStage then mods.Stage = bStage end
+    if bHud then mods.Hud = bHud end
+    if bInput then mods.Input = bInput end
+
+    if mods.Play and mods.Director and mods.Input then
+        mods.mode = "GC+"
+    elseif mods.Play or mods.Director then
+        mods.mode = "GC"
+    elseif mods.Remote then
+        mods.mode = "NET"
     else
-        state.engine = "WAIT"
+        mods.mode = "UI"
     end
 end
 
-local function sendServer(eventName, payload)
+-- ===================== NATIVE INPUT + WIRE SENDER =====================
+local function sendWire(kind, payload)
     payload = payload or {}
-    if mods.Wire and type(mods.Wire.send) == "function" then
-        local ok = pcall(mods.Wire.send, eventName, payload)
-        if ok then
-            return true
-        end
+    if type(mods.WireSend) == "function" then
+        local ok = pcall(mods.WireSend, kind, payload)
+        if ok then return true end
     end
-    if netRemote and netRemote.Parent then
+    if mods.Remote then
         local ok = pcall(function()
-            netRemote:FireServer(eventName, payload)
+            mods.Remote:FireServer(kind, payload)
         end)
-        return ok
+        if ok then return true end
     end
     return false
 end
 
--- ====================================================================
--- [3] UI ALL-IN-ONE POJOK KIRI ATAS (RINGKAS, DRAGGABLE, MINIMIZABLE)
--- ====================================================================
-local function getGuiParent()
-    local ok, g = pcall(function()
-        if type(gethui) == "function" then
-            return gethui()
+local function fireGuiButton(btn)
+    if not btn or not btn.Parent then return false end
+    local okAny = false
+    if type(firesignal) == "function" then
+        for _, sName in ipairs({ "Activated", "MouseButton1Down", "MouseButton1Click" }) do
+            local okS, sig = pcall(function() return btn[sName] end)
+            if okS and sig and pcall(firesignal, sig) then
+                okAny = true
+            end
         end
-        return CoreGui
-    end)
-    if ok and g then
-        return g
     end
-    return LocalPlayer:WaitForChild("PlayerGui")
+    if not okAny and type(getconnections) == "function" then
+        for _, sName in ipairs({ "Activated", "MouseButton1Down", "MouseButton1Click" }) do
+            local okS, sig = pcall(function() return btn[sName] end)
+            if okS and sig then
+                local okC, list = pcall(getconnections, sig)
+                if okC and type(list) == "table" then
+                    for _, conn in ipairs(list) do
+                        if conn and type(conn.Fire) == "function" then
+                            pcall(function() conn:Fire() end)
+                            okAny = true
+                        end
+                    end
+                end
+            end
+        end
+    end
+    return okAny
 end
 
-local guiParent = getGuiParent()
-for _, guiName in ipairs({ "KimCloseIt3DGui", "KimLiftGuard3DGui", "KimAutoSkip3DGui" }) do
-    local oldG = guiParent:FindFirstChild(guiName)
-    if oldG then
-        pcall(function()
-            oldG:Destroy()
+local function tapGameAction(actionName)
+    if mods.Input and type(mods.Input.press) == "function" then
+        if type(mods.Input.unblock) == "function" and mods.Input.blocked and mods.Input.blocked() then
+            pcall(mods.Input.unblock, "cards")
+        end
+        local okP = pcall(mods.Input.press, actionName, true, "code")
+        task.delay(0.04, function()
+            if mods.Input and type(mods.Input.press) == "function" then
+                pcall(mods.Input.press, actionName, false, "code")
+            end
         end)
+        if okP then return true end
+    end
+
+    local hudGui = PlayerGui:FindFirstChild("CTE3Hud")
+    if hudGui then
+        local grp = hudGui:FindFirstChild(actionName, true)
+        if grp then
+            local keyBtn = grp:FindFirstChild("Key") or grp
+            if keyBtn:IsA("GuiButton") and fireGuiButton(keyBtn) then
+                return true
+            end
+        end
+    end
+    return false
+end
+
+local function triggerCloseDoor()
+    state.netPressed = true
+    local usedInput = tapGameAction("Close")
+    if not usedInput then
+        local tok = (mods.Play and tonumber(mods.Play.token)) or state.token
+        sendWire("press", { token = tok })
+        sendWire("close", { token = tok })
     end
 end
 
+-- ===================== PRELOAD LANTAI (ANTI DELAY 20 DETIK) =====================
+local function preloadUpcomingFloor(spec)
+    if not cfg.autoSkip or type(spec) ~= "table" then return end
+    local fl = tonumber(spec.floor) or 0
+    if fl <= 0 or state.lastPreloadFloor == fl then return end
+    state.lastPreloadFloor = fl
+
+    local stock = mods.Stock
+    if not stock or type(stock.find) ~= "function" then return end
+
+    task.spawn(function()
+        if type(spec.hall) == "string" and #spec.hall > 0 then
+            pcall(stock.find, "halls", spec.hall)
+        end
+        if type(spec.scene) == "string" and #spec.scene > 0 then
+            pcall(stock.find, "scenes", spec.scene)
+        end
+        if type(spec.cast) == "table" then
+            for _, c in ipairs(spec.cast) do
+                if type(c) == "table" and type(c.id) == "string" then
+                    pcall(stock.find, "chars", c.id)
+                end
+            end
+        end
+    end)
+end
+
+-- ===================== REMOTE LISTENER =====================
+local function attachRemoteListener()
+    if not mods.Remote then return end
+    trackConn(mods.Remote.OnClientEvent:Connect(function(kind, data)
+        if not running or type(kind) ~= "string" or type(data) ~= "table" then return end
+
+        local nowClock = os.clock()
+        if type(data.now) == "number" then
+            state.serverDelta = data.now - nowClock
+        end
+        if type(data.token) == "number" then
+            state.token = data.token
+        end
+
+        if kind == "hello" then
+            if type(data.ride) == "table" then
+                state.floor = tonumber(data.ride.floor) or state.floor
+                state.chapter = tonumber(data.ride.chapter) or state.chapter
+                if type(data.ride.aboard) == "table" then
+                    state.aboard = data.ride.aboard
+                end
+            end
+        elseif kind == "ride" then
+            state.phase = "RIDE"
+            state.rideClock = nowClock
+            state.floor = tonumber(data.floor) or state.floor
+            state.chapter = tonumber(data.chapter) or state.chapter
+            state.nextAt = tonumber(data.nextAt) or 0
+            state.quickAvail = data.quick == true
+            state.netPressed = false
+            state.gripActive = false
+            state.jamActive = false
+            if type(data.aboard) == "table" then
+                state.aboard = data.aboard
+            end
+            if type(data.coming) == "table" then
+                preloadUpcomingFloor(data.coming)
+            end
+        elseif kind == "stop" then
+            state.phase = "STOP"
+            state.stopSpec = data.spec or data
+            state.floor = tonumber(data.floor) or (type(data.spec) == "table" and tonumber(data.spec.floor)) or state.floor
+            local openSrv = tonumber(data.open) or safeServerNow()
+            state.stopOpenServer = openSrv
+            state.stopOpenClock = nowClock
+            state.doorT0 = openSrv
+            state.doorBaseOpen = 0
+            state.doorVel = 1 / DOOR_OPEN_TIME
+            state.liveOpen = 0
+            state.netPressed = false
+            state.gripActive = false
+            state.jamActive = false
+            state.quickAvail = data.quick == true
+            state.quickUsed = false
+            state.needCount = tonumber(data.need) or 1
+            state.litCount = 0
+            state.askActive = false
+            table.clear(state.goneMap)
+            table.clear(state.freeMap)
+        elseif kind == "door" then
+            state.doorT0 = tonumber(data.t0) or safeServerNow()
+            if type(data.open) == "number" then
+                state.doorBaseOpen = data.open
+            end
+            if type(data.v) == "number" then
+                state.doorVel = data.v
+            end
+            if type(data.need) == "number" then
+                state.needCount = data.need
+            end
+        elseif kind == "lamps" then
+            local cnt = 0
+            local myId = LocalPlayer.UserId
+            if type(data.lit) == "table" then
+                for uid, v in pairs(data.lit) do
+                    if v then
+                        cnt = cnt + 1
+                        if tonumber(uid) == myId or uid == tostring(myId) then
+                            state.netPressed = true
+                        end
+                    end
+                end
+            end
+            state.litCount = cnt
+            if type(data.need) == "number" then
+                state.needCount = data.need
+            end
+        elseif kind == "grip" then
+            state.gripActive = (data.power == nil)
+        elseif kind == "stuck" then
+            state.jamActive = data.jam == true
+        elseif kind == "watch" then
+            if data.gone then
+                state.goneMap[tostring(data.gone)] = true
+            end
+            if data.freed then
+                state.freeMap[tostring(data.freed)] = tonumber(data.at) or safeServerNow()
+            end
+        elseif kind == "inside" or kind == "drop" or kind == "trap" then
+            if kind == "inside" then
+                state.rideClock = nowClock
+            end
+            if type(data.aboard) == "table" then
+                state.aboard = data.aboard
+            end
+        elseif kind == "result" then
+            state.phase = "RESULT"
+            state.netPressed = false
+            state.gripActive = false
+            state.jamActive = false
+            state.askActive = false
+        end
+    end))
+end
+
+-- ===================== POSISI 3D KEPALA PENUMPANG (EYES.LUA L247) =====================
+local function getStageCFrame()
+    if mods.Stage and typeof(mods.Stage.cf) == "CFrame" then
+        return mods.Stage.cf
+    end
+    local rideFolder = Workspace:FindFirstChild("CTE3Ride")
+    if rideFolder then
+        local cabin = rideFolder:FindFirstChild("Cabin")
+        if cabin then
+            local fl = cabin:FindFirstChild("Floor")
+            if fl and fl:IsA("BasePart") then
+                return CFrame.new(fl.Position + Vector3.new(0, 0.25, 0))
+            end
+            local okP, piv = pcall(function() return cabin:GetPivot() end)
+            if okP and typeof(piv) == "CFrame" then
+                return piv
+            end
+        end
+    end
+    local cam = Workspace.CurrentCamera
+    if cam and cam.CFrame.Position.Magnitude > 500 then
+        local p = cam.CFrame.Position
+        local bayIdx = math.floor((p.X + 150) / 300)
+        return CFrame.new(bayIdx * 300, 500, 4000)
+    end
+    return nil
+end
+
+local function resolvePassengerHeadWorld(slotIdx, mem, isFake)
+    local stageCf = getStageCFrame()
+
+    if stageCf and type(mem) == "table" and type(mem.p) == "table" and typeof(mem.p.cf) == "CFrame" then
+        local body = mem.body
+        local rig = type(body) == "table" and body.rig or nil
+        local headIdx = (type(rig) == "table" and type(rig.index) == "table") and rig.index.head or nil
+        local upY = (type(body) == "table" and tonumber(body.up)) or 0
+        local grown = (type(body) == "table" and tonumber(body.grown)) or 1
+
+        if rig and headIdx and type(rig._world) == "function" then
+            local okH, headLocal = pcall(rig._world, rig, headIdx)
+            if okH and typeof(headLocal) == "CFrame" then
+                local worldCf = stageCf * CFrame.new(0, upY, 0) * mem.p.cf * (headLocal.Rotation + headLocal.Position * grown)
+                return worldCf.Position
+            end
+        end
+
+        local pPos = mem.p.cf.Position
+        if pPos.Magnitude < 120 then
+            return (stageCf * CFrame.new(0, upY, 0) * mem.p.cf).Position + Vector3.new(0, 4.5, 0)
+        else
+            return pPos + Vector3.new(0, 4.5, 0)
+        end
+    end
+
+    local slotDef = CABIN_SLOTS[slotIdx]
+    if stageCf and slotDef then
+        local sx, sz = slotDef[1], slotDef[2]
+        if slotDef[4] == "sit" and isFake then
+            sx = sx < 0 and -6.7 or 6.7
+        end
+        return stageCf:PointToWorldSpace(Vector3.new(sx, 4.5, sz))
+    end
+
+    return nil
+end
+
+-- ===================== DETEKSI ANOMALI DALAM LIFT =====================
+local function scanCabinAnomalies()
+    local results = {}
+    local fakeBySlot = {}
+    local idBySlot = {}
+
+    local aboardLists = {}
+    if mods.Play and type(mods.Play.ride) == "table" and type(mods.Play.ride.aboard) == "table" then
+        table.insert(aboardLists, mods.Play.ride.aboard)
+    end
+    if type(state.aboard) == "table" then
+        table.insert(aboardLists, state.aboard)
+    end
+
+    for _, list in ipairs(aboardLists) do
+        for idx, entry in pairs(list) do
+            if type(entry) == "table" then
+                local sl = tonumber(entry.slot) or tonumber(idx)
+                if sl then
+                    if type(entry.id) == "string" then
+                        idBySlot[sl] = entry.id
+                    end
+                    if entry.fake == true or entry.role == "double" or entry.role == "monster" then
+                        fakeBySlot[sl] = "SAMARAN"
+                    elseif type(entry.id) == "string" and string.sub(entry.id, 1, 1) == "M" then
+                        fakeBySlot[sl] = "MONSTER"
+                    end
+                end
+            end
+        end
+    end
+
+    local crew = mods.Director and mods.Director.crew
+    if type(crew) == "table" then
+        for k, mem in pairs(crew) do
+            if type(mem) == "table" and not mem.gone and not mem.out then
+                local sl = tonumber(mem.slot) or tonumber(k)
+                if sl then
+                    local cid = tostring(mem.id or idBySlot[sl] or "?")
+                    idBySlot[sl] = cid
+                    local w = type(mem.w) == "table" and mem.w or nil
+                    local oddKey = w and w.oddity and tostring(w.oddity) or nil
+
+                    local flagReason = fakeBySlot[sl]
+                    if mem.fake == true then
+                        flagReason = "FAKE"
+                    elseif mem.role == "double" or (w and w.double == true) then
+                        flagReason = "DOUBLE"
+                    elseif oddKey ~= nil then
+                        flagReason = "ODDITY"
+                    elseif string.sub(cid, 1, 1) == "M" or mem.monster == true then
+                        flagReason = "MONSTER"
+                    elseif mem.lights ~= nil then
+                        flagReason = "MATA MENYALA"
+                    end
+
+                    if flagReason then
+                        local oddLabel = oddKey and (ODDITY_LABELS[oddKey] or string.upper(oddKey)) or flagReason
+                        local headPos = resolvePassengerHeadWorld(sl, mem, true)
+                        table.insert(results, {
+                            slot = sl,
+                            id = cid,
+                            oddity = oddLabel,
+                            headPos = headPos,
+                        })
+                        fakeBySlot[sl] = nil
+                    end
+                end
+            end
+        end
+    end
+
+    for sl, reason in pairs(fakeBySlot) do
+        local cid = idBySlot[sl] or "?"
+        local headPos = resolvePassengerHeadWorld(sl, nil, true)
+        table.insert(results, {
+            slot = sl,
+            id = cid,
+            oddity = reason,
+            headPos = headPos,
+        })
+    end
+
+    table.sort(results, function(a, b)
+        return a.slot < b.slot
+    end)
+    return results
+end
+
+local function isCabinQuestionActive()
+    if mods.Director and mods.Director.asked ~= nil and mods.Director.asked ~= false then
+        return true
+    end
+    if mods.Input and type(mods.Input.enabled) == "function" then
+        local okA, actOn = pcall(mods.Input.enabled, "Act")
+        if okA and actOn == true and state.phase ~= "STOP" then
+            return true
+        end
+    end
+    local hudGui = PlayerGui:FindFirstChild("CTE3Hud")
+    if hudGui then
+        for _, nm in ipairs({ "Faces", "Ask", "Point" }) do
+            local f = hudGui:FindFirstChild(nm, true)
+            if f and f:IsA("GuiObject") and f.Visible then
+                return true
+            end
+        end
+    end
+    return false
+end
+
+-- ===================== UI COMPACT POJOK KIRI ATAS (PLAYERGUI) =====================
 local screenGui = Instance.new("ScreenGui")
 screenGui.Name = "KimCloseIt3DGui"
 screenGui.ResetOnSpawn = false
+screenGui.IgnoreGuiInset = false
+screenGui.DisplayOrder = 999999
 screenGui.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
-screenGui.Parent = guiParent
+screenGui.Parent = PlayerGui
 
-local FULL_W, FULL_H = 236, 226
 local mainFrame = Instance.new("Frame")
 mainFrame.Name = "Main"
-mainFrame.Position = UDim2.new(0, 12, 0, 12)
-mainFrame.Size = UDim2.new(0, FULL_W, 0, FULL_H)
-mainFrame.BackgroundColor3 = Color3.fromRGB(15, 18, 24)
+mainFrame.Position = UDim2.fromOffset(12, 12)
+mainFrame.Size = UDim2.fromOffset(254, 236)
+mainFrame.BackgroundColor3 = Color3.fromRGB(15, 18, 25)
+mainFrame.BackgroundTransparency = 0.06
 mainFrame.BorderSizePixel = 0
 mainFrame.Active = true
 mainFrame.Parent = screenGui
-Instance.new("UICorner", mainFrame).CornerRadius = UDim.new(0, 7)
+Instance.new("UICorner", mainFrame).CornerRadius = UDim.new(0, 8)
 
 local mainStroke = Instance.new("UIStroke")
-mainStroke.Color = Color3.fromRGB(52, 199, 118)
-mainStroke.Thickness = 1
-mainStroke.Transparency = 0.22
+mainStroke.Color = Color3.fromRGB(80, 200, 255)
+mainStroke.Thickness = 1.5
 mainStroke.Parent = mainFrame
 
 local header = Instance.new("Frame")
 header.Size = UDim2.new(1, 0, 0, 26)
-header.BackgroundColor3 = Color3.fromRGB(22, 28, 38)
+header.BackgroundColor3 = Color3.fromRGB(25, 30, 44)
 header.BorderSizePixel = 0
 header.Parent = mainFrame
-Instance.new("UICorner", header).CornerRadius = UDim.new(0, 7)
+Instance.new("UICorner", header).CornerRadius = UDim.new(0, 8)
 
 local titleLbl = Instance.new("TextLabel")
-titleLbl.Position = UDim2.new(0, 8, 0, 0)
-titleLbl.Size = UDim2.new(1, -58, 1, 0)
+titleLbl.Position = UDim2.fromOffset(8, 0)
+titleLbl.Size = UDim2.new(1, -56, 1, 0)
 titleLbl.BackgroundTransparency = 1
 titleLbl.Font = Enum.Font.GothamBold
 titleLbl.TextSize = 11
 titleLbl.TextXAlignment = Enum.TextXAlignment.Left
-titleLbl.TextColor3 = Color3.fromRGB(235, 250, 242)
-titleLbl.Text = "CLOSE IT 3D v4.0 [INIT]"
+titleLbl.TextColor3 = Color3.fromRGB(130, 225, 255)
+titleLbl.Text = "CLOSE IT 3D v5.0 [INIT]"
 titleLbl.Parent = header
 
 local minBtn = Instance.new("TextButton")
 minBtn.Position = UDim2.new(1, -48, 0, 3)
-minBtn.Size = UDim2.new(0, 20, 0, 20)
-minBtn.BackgroundColor3 = Color3.fromRGB(38, 44, 58)
+minBtn.Size = UDim2.fromOffset(20, 20)
+minBtn.BackgroundColor3 = Color3.fromRGB(48, 55, 74)
 minBtn.BorderSizePixel = 0
 minBtn.Font = Enum.Font.GothamBold
-minBtn.TextSize = 11
-minBtn.TextColor3 = Color3.fromRGB(210, 220, 240)
+minBtn.TextSize = 12
+minBtn.TextColor3 = Color3.fromRGB(240, 240, 245)
 minBtn.Text = "-"
 minBtn.Parent = header
-Instance.new("UICorner", minBtn).CornerRadius = UDim.new(0, 4)
+Instance.new("UICorner", minBtn).CornerRadius = UDim.new(0, 5)
 
-local closeBtn = Instance.new("TextButton")
-closeBtn.Position = UDim2.new(1, -24, 0, 3)
-closeBtn.Size = UDim2.new(0, 20, 0, 20)
-closeBtn.BackgroundColor3 = Color3.fromRGB(150, 42, 48)
-closeBtn.BorderSizePixel = 0
-closeBtn.Font = Enum.Font.GothamBold
-closeBtn.TextSize = 11
-closeBtn.TextColor3 = Color3.fromRGB(255, 240, 240)
-closeBtn.Text = "X"
-closeBtn.Parent = header
-Instance.new("UICorner", closeBtn).CornerRadius = UDim.new(0, 4)
+local closeGuiBtn = Instance.new("TextButton")
+closeGuiBtn.Position = UDim2.new(1, -24, 0, 3)
+closeGuiBtn.Size = UDim2.fromOffset(20, 20)
+closeGuiBtn.BackgroundColor3 = Color3.fromRGB(180, 48, 56)
+closeGuiBtn.BorderSizePixel = 0
+closeGuiBtn.Font = Enum.Font.GothamBold
+closeGuiBtn.TextSize = 11
+closeGuiBtn.TextColor3 = Color3.fromRGB(255, 255, 255)
+closeGuiBtn.Text = "X"
+closeGuiBtn.Parent = header
+Instance.new("UICorner", closeGuiBtn).CornerRadius = UDim.new(0, 5)
 
-local body = Instance.new("Frame")
-body.Position = UDim2.new(0, 0, 0, 26)
-body.Size = UDim2.new(1, 0, 1, -26)
-body.BackgroundTransparency = 1
-body.Parent = mainFrame
+local bodyFrame = Instance.new("Frame")
+bodyFrame.Position = UDim2.fromOffset(0, 26)
+bodyFrame.Size = UDim2.new(1, 0, 1, -26)
+bodyFrame.BackgroundTransparency = 1
+bodyFrame.Parent = mainFrame
 
-local statusLbl = Instance.new("TextLabel")
-statusLbl.Position = UDim2.new(0, 8, 0, 4)
-statusLbl.Size = UDim2.new(1, -16, 0, 44)
-statusLbl.BackgroundTransparency = 1
-statusLbl.Font = Enum.Font.Code
-statusLbl.TextSize = 11
-statusLbl.TextWrapped = true
-statusLbl.TextXAlignment = Enum.TextXAlignment.Left
-statusLbl.TextYAlignment = Enum.TextYAlignment.Top
-statusLbl.TextColor3 = Color3.fromRGB(165, 235, 185)
-statusLbl.Text = "Fase  : Menunggu Lift...\nInfo  : Siaga\nTutup : 0 | Skip: 0 | Trap: 0"
-statusLbl.Parent = body
+local statusBox = Instance.new("Frame")
+statusBox.Position = UDim2.fromOffset(7, 5)
+statusBox.Size = UDim2.new(1, -14, 0, 54)
+statusBox.BackgroundColor3 = Color3.fromRGB(22, 26, 36)
+statusBox.BorderSizePixel = 0
+statusBox.Parent = bodyFrame
+Instance.new("UICorner", statusBox).CornerRadius = UDim.new(0, 6)
 
-local function makeToggle(yOffset, labelText, keyName)
+local statusTopLbl = Instance.new("TextLabel")
+statusTopLbl.Position = UDim2.fromOffset(6, 3)
+statusTopLbl.Size = UDim2.new(1, -12, 0, 16)
+statusTopLbl.BackgroundTransparency = 1
+statusTopLbl.Font = Enum.Font.GothamBold
+statusTopLbl.TextSize = 11
+statusTopLbl.TextXAlignment = Enum.TextXAlignment.Left
+statusTopLbl.TextColor3 = Color3.fromRGB(255, 232, 135)
+statusTopLbl.Text = "Lantai: - | Memindai CTE3..."
+statusTopLbl.Parent = statusBox
+
+local statusMidLbl = Instance.new("TextLabel")
+statusMidLbl.Position = UDim2.fromOffset(6, 19)
+statusMidLbl.Size = UDim2.new(1, -12, 0, 16)
+statusMidLbl.BackgroundTransparency = 1
+statusMidLbl.Font = Enum.Font.GothamSemibold
+statusMidLbl.TextSize = 10
+statusMidLbl.TextXAlignment = Enum.TextXAlignment.Left
+statusMidLbl.TextColor3 = Color3.fromRGB(160, 245, 180)
+statusMidLbl.Text = "Menunggu pintu terbuka..."
+statusMidLbl.Parent = statusBox
+
+local statusBotLbl = Instance.new("TextLabel")
+statusBotLbl.Position = UDim2.fromOffset(6, 35)
+statusBotLbl.Size = UDim2.new(1, -12, 0, 15)
+statusBotLbl.BackgroundTransparency = 1
+statusBotLbl.Font = Enum.Font.Gotham
+statusBotLbl.TextSize = 10
+statusBotLbl.TextXAlignment = Enum.TextXAlignment.Left
+statusBotLbl.TextColor3 = Color3.fromRGB(175, 185, 205)
+statusBotLbl.Text = "Tutup: 0 | Kabin: 0 | Skip: 0"
+statusBotLbl.Parent = statusBox
+
+local function makeToggle(idx, labelText, cfgKey)
     local btn = Instance.new("TextButton")
-    btn.Position = UDim2.new(0, 8, 0, yOffset)
-    btn.Size = UDim2.new(1, -16, 0, 25)
+    btn.Position = UDim2.fromOffset(7, 64 + (idx - 1) * 28)
+    btn.Size = UDim2.new(1, -14, 0, 24)
     btn.BorderSizePixel = 0
     btn.Font = Enum.Font.GothamSemibold
-    btn.TextSize = 11
+    btn.TextSize = 10
     btn.TextXAlignment = Enum.TextXAlignment.Left
-    btn.Parent = body
+    btn.Parent = bodyFrame
     Instance.new("UICorner", btn).CornerRadius = UDim.new(0, 5)
 
     local function refresh()
-        local on = cfg[keyName]
-        btn.BackgroundColor3 = on and Color3.fromRGB(26, 86, 54) or Color3.fromRGB(36, 40, 52)
-        btn.TextColor3 = on and Color3.fromRGB(225, 255, 235) or Color3.fromRGB(162, 170, 188)
+        local on = cfg[cfgKey]
+        btn.BackgroundColor3 = on and Color3.fromRGB(28, 78, 52) or Color3.fromRGB(48, 34, 40)
+        btn.TextColor3 = on and Color3.fromRGB(175, 255, 195) or Color3.fromRGB(220, 155, 160)
         btn.Text = string.format("  [%s] %s", on and "ON" or "OFF", labelText)
     end
 
-    addConn(btn.MouseButton1Click:Connect(function()
-        cfg[keyName] = not cfg[keyName]
-        if keyName == "skipTrans" and not cfg.skipTrans and state.darkMuted then
-            if mods.Director and mods.Director.Dark and type(mods.Director.Dark.mute) == "function" then
-                pcall(mods.Director.Dark.mute, false)
-            end
-            state.darkMuted = false
-        end
+    trackConn(btn.Activated:Connect(function()
+        cfg[cfgKey] = not cfg[cfgKey]
         refresh()
     end))
 
     refresh()
-    return btn
 end
 
-makeToggle(52, "Auto Guard (Tunggu Manusia)", "autoGuard")
-makeToggle(80, "Auto Rescue Item & Trapdoor", "autoRescue")
-makeToggle(108, "Auto Skip Pindah Lantai", "skipTrans")
-makeToggle(136, "Auto Kartu: Pintu Cepat", "autoCard")
-makeToggle(164, "Auto Skip Game Over", "skipOver")
+makeToggle(1, "Auto Guard (Manusia Aman + Blok Monster)", "autoGuard")
+makeToggle(2, "ESP + Auto Pilih/Buang Anomali Kabin", "autoCabinPick")
+makeToggle(3, "Auto Rescue Sandera (Lempar Item)", "autoRescue")
+makeToggle(4, "Auto Skip Aman (Preload + Roof/Kartu)", "autoSkip")
+makeToggle(5, "Auto Upgrade: Pintu Cepat (Quick Door)", "autoQuickCard")
 
 do
-    local dragging = false
-    local dragStart, startPos
-    addConn(header.InputBegan:Connect(function(inp)
+    local dragging, dragStart, startPos = false, nil, nil
+    trackConn(header.InputBegan:Connect(function(inp)
         if inp.UserInputType == Enum.UserInputType.MouseButton1 or inp.UserInputType == Enum.UserInputType.Touch then
             dragging = true
             dragStart = inp.Position
             startPos = mainFrame.Position
         end
     end))
-    addConn(UserInputService.InputChanged:Connect(function(inp)
+    trackConn(UserInputService.InputChanged:Connect(function(inp)
         if dragging and (inp.UserInputType == Enum.UserInputType.MouseMovement or inp.UserInputType == Enum.UserInputType.Touch) then
-            local delta = inp.Position - dragStart
-            mainFrame.Position = UDim2.new(
-                startPos.X.Scale,
-                startPos.X.Offset + delta.X,
-                startPos.Y.Scale,
-                startPos.Y.Offset + delta.Y
-            )
+            local d = inp.Position - dragStart
+            mainFrame.Position = UDim2.fromOffset(startPos.X.Offset + d.X, startPos.Y.Offset + d.Y)
         end
     end))
-    addConn(UserInputService.InputEnded:Connect(function(inp)
+    trackConn(UserInputService.InputEnded:Connect(function(inp)
         if inp.UserInputType == Enum.UserInputType.MouseButton1 or inp.UserInputType == Enum.UserInputType.Touch then
             dragging = false
         end
     end))
 end
 
-addConn(minBtn.MouseButton1Click:Connect(function()
-    state.minimized = not state.minimized
-    body.Visible = not state.minimized
-    mainFrame.Size = state.minimized and UDim2.new(0, FULL_W, 0, 26) or UDim2.new(0, FULL_W, 0, FULL_H)
-    minBtn.Text = state.minimized and "+" or "-"
+trackConn(minBtn.Activated:Connect(function()
+    cfg.minimized = not cfg.minimized
+    bodyFrame.Visible = not cfg.minimized
+    mainFrame.Size = cfg.minimized and UDim2.fromOffset(254, 26) or UDim2.fromOffset(254, 236)
+    minBtn.Text = cfg.minimized and "+" or "-"
 end))
 
--- ====================================================================
--- [4] HELPER CLICK UI & EKSEKUSI TOMBOL TUTUP PINTU
--- ====================================================================
-local function isActuallyVisible(guiObj)
-    local cur = guiObj
-    while cur and cur ~= screenGui do
-        if cur:IsA("ScreenGui") then
-            return cur.Enabled ~= false
-        elseif cur:IsA("GuiObject") then
-            if not cur.Visible then
-                return false
-            end
-        end
-        cur = cur.Parent
+-- ===================== 3D ESP ANOMALI KABIN (PLAYERGUI NATIVE) =====================
+local function ensureAnchorFolder()
+    local cam = Workspace.CurrentCamera
+    if not cam then return nil end
+    if anchorFolder and anchorFolder.Parent == cam then
+        return anchorFolder
     end
-    return true
+    if anchorFolder then
+        pcall(function() anchorFolder:Destroy() end)
+    end
+    local f = Instance.new("Folder")
+    f.Name = "KimCloseIt3DEspAnchors"
+    f.Parent = cam
+    anchorFolder = f
+    return f
 end
 
-local function fireGuiButton(btn)
-    if not btn or not btn:IsA("GuiButton") then
-        return false
-    end
-    local fired = false
-    if type(firesignal) == "function" then
-        for _, sigName in ipairs({ "Activated", "MouseButton1Down", "MouseButton1Click", "MouseButton1Up" }) do
-            local okSig, sig = pcall(function()
-                return btn[sigName]
-            end)
-            if okSig and sig then
-                pcall(firesignal, sig)
-                fired = true
-            end
-        end
-    end
-    if not fired and type(getconnections) == "function" then
-        for _, sigName in ipairs({ "Activated", "MouseButton1Down", "MouseButton1Click", "MouseButton1Up" }) do
-            local okC, list = pcall(function()
-                return getconnections(btn[sigName])
-            end)
-            if okC and type(list) == "table" then
-                for _, c in ipairs(list) do
-                    if c.Function then
-                        pcall(c.Function)
-                        fired = true
-                    elseif c.Fire then
-                        pcall(function()
-                            c:Fire()
-                        end)
-                        fired = true
-                    end
-                end
-            end
-        end
-    end
-    return fired
+local function getEspItem(idx)
+    if espPool[idx] then return espPool[idx] end
+
+    local part = Instance.new("Part")
+    part.Name = "AnomalyAnchor_" .. tostring(idx)
+    part.Size = Vector3.new(1.8, 5.2, 1.8)
+    part.Anchored = true
+    part.CanCollide = false
+    part.CanQuery = false
+    part.CanTouch = false
+    part.CastShadow = false
+    part.Transparency = 1
+
+    local bb = Instance.new("BillboardGui")
+    bb.Name = "CabinAnomalyESP_" .. tostring(idx)
+    bb.AlwaysOnTop = true
+    bb.Size = UDim2.fromOffset(224, 48)
+    bb.StudsOffset = Vector3.new(0, 3.3, 0)
+    bb.MaxDistance = 250
+    bb.Adornee = part
+    bb.Enabled = false
+    bb.Parent = screenGui
+
+    local card = Instance.new("Frame")
+    card.Size = UDim2.fromScale(1, 1)
+    card.BackgroundColor3 = Color3.fromRGB(170, 16, 26)
+    card.BackgroundTransparency = 0.08
+    card.BorderSizePixel = 0
+    card.Parent = bb
+    Instance.new("UICorner", card).CornerRadius = UDim.new(0, 7)
+
+    local st = Instance.new("UIStroke")
+    st.Color = Color3.fromRGB(255, 240, 90)
+    st.Thickness = 2
+    st.Parent = card
+
+    local topTxt = Instance.new("TextLabel")
+    topTxt.Position = UDim2.fromOffset(4, 2)
+    topTxt.Size = UDim2.new(1, -8, 0, 22)
+    topTxt.BackgroundTransparency = 1
+    topTxt.Font = Enum.Font.GothamBlack
+    topTxt.TextSize = 12
+    topTxt.TextColor3 = Color3.fromRGB(255, 250, 140)
+    topTxt.TextStrokeTransparency = 0.2
+    topTxt.Text = "!! ANOMALI DALAM LIFT !!"
+    topTxt.Parent = card
+
+    local subTxt = Instance.new("TextLabel")
+    subTxt.Position = UDim2.fromOffset(4, 23)
+    subTxt.Size = UDim2.new(1, -8, 0, 21)
+    subTxt.BackgroundTransparency = 1
+    subTxt.Font = Enum.Font.GothamBold
+    subTxt.TextSize = 11
+    subTxt.TextColor3 = Color3.fromRGB(255, 255, 255)
+    subTxt.TextStrokeTransparency = 0.3
+    subTxt.Text = "Slot #1"
+    subTxt.Parent = card
+
+    local box = Instance.new("BoxHandleAdornment")
+    box.Name = "CabinAnomalyBox_" .. tostring(idx)
+    box.Adornee = part
+    box.AlwaysOnTop = true
+    box.ZIndex = 5
+    box.Size = Vector3.new(2.1, 5.4, 2.1)
+    box.Color3 = Color3.fromRGB(255, 45, 55)
+    box.Transparency = 0.55
+    box.Visible = false
+    box.Parent = screenGui
+
+    local item = { part = part, bb = bb, topTxt = topTxt, subTxt = subTxt, box = box }
+    espPool[idx] = item
+    return item
 end
 
-local function getActiveRiderCount()
-    if mods.Play and type(rawget(mods.Play, "ride")) == "table" then
-        local riders = rawget(mods.Play.ride, "riders")
-        if type(riders) == "table" then
-            local awake = 0
-            for _, r in ipairs(riders) do
-                if type(r) == "table" and not r.rest and not r.away then
-                    awake = awake + 1
-                end
-            end
-            return math.max(1, awake)
-        end
-    end
-    return 1
-end
+local function stepCabinEspAndPick(nowClock)
+    local fakes = scanCabinAnomalies()
+    state.cabinFakes = fakes
+    state.askActive = isCabinQuestionActive()
 
-local function getCloseLead()
-    return (getActiveRiderCount() > 1) and cfg.multiLead or cfg.soloLead
-end
+    local folder = ensureAnchorFolder()
+    local showEsp = cfg.autoCabinPick and folder ~= nil
 
-local function isConfirmedShut()
-    if state.gripActive or state.stuckActive then
-        return false
-    end
-    local dir = mods.Director
-    if dir then
-        local st = rawget(dir, "stop")
-        if type(st) == "table" then
-            if st.grip and not st.gripOver then
-                return false
-            end
-            if dir.Stuck and type(dir.Stuck.on) == "function" then
-                local okS, sOn = pcall(dir.Stuck.on)
-                if okS and sOn then
-                    return false
-                end
-            end
-            if st.shut or st.over or st.gone then
-                return true
-            end
-        end
-    end
-    return state.serverShut == true
-end
-
-local function fireCloseDoor()
-    if not cfg.autoGuard then
-        return false
-    end
-
-    if mods.Input and type(mods.Input.isDown) == "function" and type(mods.Input.press) == "function" then
-        local okH, holding = pcall(mods.Input.isDown, "Hold")
-        if okH and holding then
-            pcall(mods.Input.press, "Hold", false, "auto")
+    for i = 1, #fakes do
+        local f = fakes[i]
+        local item = getEspItem(i)
+        if showEsp and f.headPos then
+            item.part.Parent = folder
+            item.part.CFrame = CFrame.new(f.headPos - Vector3.new(0, 1.8, 0))
+            item.topTxt.Text = state.askActive and ">> PILIH/LIHAT ANOMALI INI! <<" or "!! ANOMALI DALAM LIFT !!"
+            item.subTxt.Text = string.format("Slot #%d [%s] - %s", f.slot, f.id, f.oddity)
+            item.bb.Enabled = true
+            item.box.Visible = true
+        else
+            item.bb.Enabled = false
+            item.box.Visible = false
         end
     end
 
-    local triggered = false
-
-    if mods.autoPressFn then
-        if pcall(mods.autoPressFn, "auto") then
-            triggered = true
-        end
+    for i = #fakes + 1, #espPool do
+        espPool[i].bb.Enabled = false
+        espPool[i].box.Visible = false
     end
 
-    if mods.directCloseFns then
-        for _, fn in ipairs(mods.directCloseFns) do
-            if type(fn) == "function" then
-                if pcall(fn, true, "auto") then
-                    triggered = true
-                    task.delay(0.04, function()
-                        pcall(fn, false, "auto")
-                    end)
-                end
-            end
-        end
-    end
-
-    if not triggered and mods.Input and type(mods.Input.press) == "function" then
-        if pcall(mods.Input.press, "Close", true, "auto") then
-            triggered = true
-            task.delay(0.05, function()
-                pcall(mods.Input.press, "Close", false, "auto")
-            end)
-        end
-    end
-
-    if not triggered and VirtualInputManager then
-        local okV = pcall(function()
-            VirtualInputManager:SendKeyEvent(true, Enum.KeyCode.ButtonR2, false, game)
-            task.delay(0.05, function()
-                VirtualInputManager:SendKeyEvent(false, Enum.KeyCode.ButtonR2, false, game)
-            end)
-        end)
-        if okV then
-            triggered = true
-        end
-    end
-
-    if triggered and not state.countedClose then
-        state.countedClose = true
-        state.closedCount = state.closedCount + 1
-    end
-
-    return triggered
-end
-
--- ====================================================================
--- [5] AUTO RESCUE TOY (SANDERA / DARURAT) & AUTO TRAPDOOR DOPPELGANGER
--- ====================================================================
-local function tryUseToyNow()
-    if not cfg.autoRescue then
-        return false
-    end
-    local nowClock = os.clock()
-    if nowClock - state.lastToyClock < 1.35 then
-        return false
-    end
-
-    local playMod = mods.Play
-    local hudMod = mods.Hud
-    if not playMod or type(rawget(playMod, "things")) ~= "table" then
-        return false
-    end
-    if not hudMod or type(hudMod.hits) ~= "function" then
-        return false
-    end
-
-    local things = rawget(playMod, "things")
-    for _, item in ipairs({ "duck", "cake", "camera", "peel" }) do
-        if (tonumber(things[item]) or 0) > 0 then
-            local okH, hitTarget = pcall(hudMod.hits, item)
-            if okH and hitTarget ~= nil and hitTarget ~= false then
-                if type(playMod.take) == "function" and type(playMod.throw) == "function" then
-                    state.lastToyClock = nowClock
-                    pcall(playMod.take, item)
-                    task.delay(0.05, function()
-                        pcall(playMod.throw, item)
-                    end)
-                    return true
-                end
-            end
-        end
-    end
-    return false
-end
-
-local function tryEjectFakePassengers()
-    if not cfg.autoRescue then
-        return
-    end
-    local nowClock = os.clock()
-    if nowClock - state.lastTrapClock < 0.85 then
+    if not cfg.autoCabinPick or #fakes == 0 then
         return
     end
 
-    local tok = state.token
-    if mods.Play and rawget(mods.Play, "token") ~= nil then
-        tok = rawget(mods.Play, "token")
-    end
+    local target = fakes[1]
+    local tok = (mods.Play and tonumber(mods.Play.token)) or state.token
 
-    if mods.Play then
-        local ride = rawget(mods.Play, "ride")
-        local aboard = type(ride) == "table" and rawget(ride, "aboard") or nil
-        if type(aboard) == "table" then
-            for _, p in ipairs(aboard) do
-                if type(p) == "table" and p.slot and (p.fake == true or p.role == "double") then
-                    local key = tostring(state.floor) .. ":" .. tostring(p.slot)
-                    local tries = trappedSlots[key] or 0
-                    if tries < 4 then
-                        state.lastTrapClock = nowClock
-                        trappedSlots[key] = tries + 1
-                        if sendServer("trap", { token = tok, slot = p.slot }) and tries == 0 then
-                            state.trappedCount = state.trappedCount + 1
-                        end
-                        return
-                    end
-                end
-            end
+    local canTrapNow = state.askActive or (state.phase ~= "STOP" and (nowClock - state.rideClock) >= 3.2)
+    if canTrapNow and (nowClock - state.lastTrapClock) >= 1.25 then
+        state.lastTrapClock = nowClock
+        if sendWire("trap", { token = tok, slot = target.slot }) then
+            state.trapsCount = state.trapsCount + 1
         end
     end
 
-    if mods.Director then
-        local crew = rawget(mods.Director, "crew")
-        if type(crew) == "table" then
-            for slotIdx, member in pairs(crew) do
-                if type(member) == "table" and not member.gone then
-                    local idStr = tostring(member.id or "")
-                    local isFake = (member.fake == true)
-                        or (member.role == "double")
-                        or (type(member.w) == "table" and member.w.double == true)
-                        or (string.sub(idStr, 1, 1) == "M")
-                    if isFake then
-                        local key = tostring(state.floor) .. ":" .. tostring(slotIdx)
-                        local tries = trappedSlots[key] or 0
-                        if tries < 4 then
-                            state.lastTrapClock = nowClock
-                            trappedSlots[key] = tries + 1
-                            if sendServer("trap", { token = tok, slot = slotIdx }) and tries == 0 then
-                                state.trappedCount = state.trappedCount + 1
-                            end
-                            return
+    if state.askActive and (nowClock - state.lastAimClock) >= 0.35 then
+        state.lastAimClock = nowClock
+        local cam = Workspace.CurrentCamera
+        if cam and target.headPos then
+            local camPos = cam.CFrame.Position
+            if (target.headPos - camPos).Magnitude > 0.5 then
+                cam.CFrame = CFrame.lookAt(camPos, target.headPos)
+            end
+        end
+
+        tapGameAction("Act")
+        tapGameAction("Mark")
+
+        local hudGui = PlayerGui:FindFirstChild("CTE3Hud")
+        local facesRoot = hudGui and hudGui:FindFirstChild("Faces", true)
+        if facesRoot and facesRoot:IsA("GuiObject") and facesRoot.Visible then
+            local targetImg = nil
+            if mods.Faces and type(mods.Faces.get) == "function" then
+                local okF, fInfo = pcall(mods.Faces.get, target.id)
+                if okF and type(fInfo) == "table" then
+                    targetImg = fInfo.image or fInfo[1]
+                end
+            end
+            for _, d in ipairs(facesRoot:GetDescendants()) do
+                if d:IsA("GuiButton") and d.Visible then
+                    local matched = (d.Name == tostring(target.slot) or d.Name == target.id)
+                    if not matched and targetImg then
+                        local img = d:IsA("ImageButton") and d or d:FindFirstChildWhichIsA("ImageLabel", true)
+                        if img and img.Image == targetImg then
+                            matched = true
                         end
+                    end
+                    if matched then
+                        fireGuiButton(d)
+                        break
                     end
                 end
             end
@@ -775,866 +1065,417 @@ local function tryEjectFakePassengers()
     end
 end
 
--- ====================================================================
--- [6] OTAK UTAMA EVALUASI LANTAI (HUMAN-FIRST + EXACT RULES.LUA MATH)
--- ====================================================================
-local function resetFloorState(payload)
-    state.inRide = true
-    state.atFloor = true
-    state.rawStop = payload
-    state.token = payload.token
-    state.floor = tonumber(payload.floor) or state.floor
-    state.openAt = tonumber(payload.open) or getNow()
-    state.limit = tonumber(payload.limit) or 6.5
-    state.serverShut = false
-    state.gripActive = false
-    state.stuckActive = false
-    state.countedClose = false
-    table.clear(boardedKeys)
-    insidePacketCount = 0
+-- ===================== LOGIKA INTI AUTO LIFT GUARD =====================
+local function getLiveDoorState(srvNow)
+    local pDoor = mods.Play and mods.Play.door
+    if type(pDoor) == "table" and type(pDoor.open) == "number" and type(pDoor.v) == "number" and type(pDoor.t0) == "number" then
+        local cur = math.clamp(pDoor.open + pDoor.v * math.max(0, srvNow - pDoor.t0), 0, 1)
+        return cur, pDoor.v, tonumber(pDoor.need) or state.needCount
+    end
+    local cur = math.clamp(state.doorBaseOpen + state.doorVel * math.max(0, srvNow - state.doorT0), 0, 1)
+    return cur, state.doorVel, state.needCount
 end
 
-local function evaluateFloorDecision(elapsed)
-    local msg = state.rawStop
-    local dir = mods.Director
-    local liveStop = dir and rawget(dir, "stop") or nil
+local function computeCloseDuration(need)
+    if need <= 1 then
+        return DOOR_SHUT_SOLO
+    end
+    local myVote = 1
+    if state.litCount + myVote >= need then
+        return DOOR_SHUT_SOLO
+    end
+    local idx = math.clamp(state.litCount + myVote, 1, #DOOR_CRAWL)
+    return DOOR_CRAWL[idx] or 1.00
+end
 
-    if type(liveStop) == "table" and not liveStop.gone then
-        if type(liveStop.msg) == "table" and msg == nil then
-            resetFloorState(liveStop.msg)
-            msg = liveStop.msg
-        end
-        state.gripActive = (liveStop.grip == true and not liveStop.gripOver)
-        if dir.Stuck and type(dir.Stuck.on) == "function" then
-            local okS, sOn = pcall(dir.Stuck.on)
-            state.stuckActive = (okS and sOn == true) or false
-        end
+local function stepFloorGuard(nowClock)
+    local srvNow = safeServerNow()
+    local liveOpen, liveVel, needCnt = getLiveDoorState(srvNow)
+    state.liveOpen = liveOpen
+    state.needCount = needCnt
+
+    local liveStop = mods.Director and mods.Director.stop
+    local playStop = mods.Play and mods.Play.stop
+    local spec = (type(liveStop) == "table" and (liveStop.msg or liveStop.spec or (liveStop.cast and liveStop)))
+        or (type(playStop) == "table" and (playStop.spec or playStop))
+        or state.stopSpec
+
+    local inStop = (type(liveStop) == "table" and not liveStop.gone and not liveStop.over and not liveStop.result)
+        or (state.phase == "STOP" and spec ~= nil)
+
+    if not inStop or type(spec) ~= "table" then
+        return false, nil, nil
     end
 
-    -- 1. Prioritas Tertinggi: Pintu sedang ditahan monster (Grip) atau diganjal barang (Stuck)
-    if state.gripActive then
-        state.statusAction = "MASH! MONSTER GRIP!"
-        return true, 0.1
-    end
-    if state.stuckActive then
-        state.statusAction = "MASH! GANJALAN PINTU!"
-        return true, 0.1
-    end
+    local fl = tonumber(spec.floor) or (mods.Play and tonumber(mods.Play.floor)) or state.floor
+    state.floor = fl
 
-    local lead = getCloseLead()
-    local liveBy = (type(liveStop) == "table" and type(liveStop.by) == "table") and liveStop.by or nil
-
-    local earliestLethalAt = nil
-    local earliestDoubleAt = nil
-    local earliestBaitAt = nil
-    local hasLethalThreat = false
-    local needProactiveRescue = false
-
-    local function pushLethal(tVal)
-        if type(tVal) == "number" then
-            hasLethalThreat = true
-            earliestLethalAt = earliestLethalAt and math.min(earliestLethalAt, tVal) or tVal
-        end
+    local openT0 = (type(liveStop) == "table" and tonumber(liveStop.open))
+        or tonumber(spec.open)
+        or state.stopOpenServer
+    local elapsed = srvNow - openT0
+    if elapsed < 0 or elapsed > 60 then
+        elapsed = nowClock - state.stopOpenClock
     end
 
-    -- 2. Hitung ancaman mematikan dari Scene hitAt & Watcher
-    if type(msg) == "table" and type(msg.hitAt) == "number" then
-        local sc = type(liveStop) == "table" and liveStop.scene or nil
-        if not (type(sc) == "table" and sc.over == true) then
-            pushLethal(msg.hitAt)
-        end
+    -- 1. Spam dobrak tangan monster (grip) atau pintu macet (jam) persis Auto.lua (0.11s)
+    local gripNow = state.gripActive
+        or (type(liveStop) == "table" and liveStop.grip and not liveStop.gripOver)
+        or (mods.Director and mods.Director.Stuck and type(mods.Director.Stuck.on) == "function" and mods.Director.Stuck.on())
+        or state.jamActive
+
+    if cfg.autoGuard and gripNow and (nowClock - state.lastGripClock) >= 0.11 then
+        state.lastGripClock = nowClock
+        triggerCloseDoor()
     end
 
-    if type(liveStop) == "table" and type(liveStop.watch) == "table" then
-        local w = liveStop.watch
-        if (tonumber(w.v) or 0) > 0 then
-            local wNow = getNow(w.t)
-            local wAt = elapsed + ((tonumber(w.t) or wNow) - wNow) + (1 - (tonumber(w.p) or 0)) / w.v
-            pushLethal(wAt)
-        end
+    -- 2. Cek apakah pintu sudah resmi tertutup rapat (stop.shut == true ATAU liveOpen <= 0.12 & v <= 0)
+    local officiallyShut = (type(liveStop) == "table" and liveStop.shut == true)
+        or (elapsed > DOOR_OPEN_TIME and liveOpen <= DOOR_GAP and liveVel <= 0)
+
+    if officiallyShut and not gripNow then
+        return true, string.format("Lantai %d | PINTU RAPAT", fl), "Pintu tertutup aman"
     end
 
-    -- Cek apakah ada sandera aktif di modul Hard (stop.hard)
-    if type(liveStop) == "table" and type(liveStop.hard) == "table" then
-        for _, hRec in ipairs(liveStop.hard) do
-            if type(hRec) == "table" and not hRec.free then
-                needProactiveRescue = true
-            end
-        end
-    end
+    local pendingHumans = 0
+    local latestHumanAt = 0
+    local earliestThreatAt = math.huge
+    local threatLabel = nil
+    local hasCaptor = false
 
-    -- 3. Evaluasi setiap karakter di cast secara dinamis (termasuk perubahan karena lempar item!)
-    local realHumans = {}
-    local castList = (type(msg) == "table" and type(msg.cast) == "table") and msg.cast or {}
+    local castList = type(spec.cast) == "table" and spec.cast or {}
 
     for idx, c in ipairs(castList) do
         if type(c) == "table" then
-            local k = c.k or idx
-            local liveEnt = liveBy and liveBy[k] or nil
-            local idStr = tostring(c.id or (liveEnt and liveEnt.id) or "")
-            local isMonsterPrefix = (string.sub(idStr, 1, 1) == "M")
+            local k = tostring(c.k or idx)
+            local cid = tostring(c.id or "")
+            local role = tostring(c.role or "")
+            local isProp = string.sub(cid, 1, 2) == "P_"
 
-            local entGone = liveEnt and (liveEnt.gone == true or liveEnt.left == true) or false
-            local fxAway = liveEnt and type(liveEnt.fx) == "table" and (liveEnt.fx.away == true) or false
-
-            if c.role == "monster" or isMonsterPrefix or (liveEnt and liveEnt.monster == true) then
-                if not entGone and not fxAway then
-                    hasLethalThreat = true
-                    local mAt = (liveEnt and type(liveEnt.fx) == "table" and tonumber(liveEnt.fx.at))
-                        or (liveEnt and type(liveEnt.e) == "table" and tonumber(liveEnt.e.at))
-                        or tonumber(c.at)
-                    if mAt and c.mode ~= "watch" then
-                        pushLethal(mAt)
+            if not isProp and not state.goneMap[k] then
+                local alreadyInside = false
+                if type(liveStop) == "table" and type(liveStop.by) == "table" then
+                    local rec = liveStop.by[c.k] or liveStop.by[k]
+                    if type(rec) == "table" and (rec.gone or rec.inside or rec.rides) then
+                        alreadyInside = true
                     end
                 end
 
-            elseif c.role == "double" or c.fake == true or (liveEnt and liveEnt.fake == true) then
-                if not entGone and not (liveEnt and (liveEnt.inside or liveEnt.rides)) then
-                    local dAt = (liveEnt and type(liveEnt.e) == "table" and tonumber(liveEnt.e.at)) or tonumber(c.at)
-                    if dAt then
-                        earliestDoubleAt = earliestDoubleAt and math.min(earliestDoubleAt, dAt) or dAt
+                local isThreat = (role == "monster" or role == "double" or c.fake == true or c.mode == "bait" or spec.bait == c.k or string.sub(cid, 1, 1) == "M")
+                local isRealHuman = (role == "person" or role == "friend") and not isThreat
+
+                if isThreat then
+                    local tAt = tonumber(c.at) or tonumber(c.reach) or tonumber(c.hit) or 2.5
+                    if c.captor or c.holds then
+                        hasCaptor = true
+                    end
+                    if tAt < earliestThreatAt then
+                        earliestThreatAt = tAt
+                        threatLabel = (role == "double" or c.fake) and ("DOUBLE " .. cid) or ("MONSTER " .. cid)
+                    end
+                elseif isRealHuman and not alreadyInside then
+                    local hAt = tonumber(c.at)
+                    if c.bait or c.lost then
+                        hAt = state.freeMap[k]
+                        hasCaptor = true
+                    elseif c.mode == "scene" and tonumber(c.run) and (not hAt or hAt < tonumber(c.run)) then
+                        hAt = tonumber(c.run) + 1.15
+                    end
+
+                    if hAt and elapsed <= (hAt + DOOR_SLACK + 0.12) then
+                        pendingHumans = pendingHumans + 1
+                        if hAt > latestHumanAt then
+                            latestHumanAt = hAt
+                        end
                     end
                 end
+            end
+        end
+    end
 
+    if tonumber(spec.hitAt) and tonumber(spec.hitAt) < earliestThreatAt then
+        earliestThreatAt = tonumber(spec.hitAt)
+        threatLabel = threatLabel or "SERANGAN"
+    end
+
+    if type(liveStop) == "table" and type(liveStop.by) == "table" then
+        for _, rec in pairs(liveStop.by) do
+            if type(rec) == "table" and not rec.gone then
+                local cid = tostring(rec.id or "")
+                if string.sub(cid, 1, 2) ~= "P_" then
+                    local isFoe = rec.monster == true or rec.fake == true or rec.role == "double" or rec.role == "monster" or string.sub(cid, 1, 1) == "M"
+                    if isFoe then
+                        local eAt = (type(rec.e) == "table" and tonumber(rec.e.at)) or nil
+                        if not eAt and type(rec.p) == "table" and typeof(rec.p.cf) == "CFrame" then
+                            local zDist = math.max(0, -10.2 - rec.p.cf.Position.Z)
+                            eAt = elapsed + (zDist / 14.0)
+                        end
+                        if eAt and eAt < earliestThreatAt then
+                            earliestThreatAt = eAt
+                            threatLabel = (rec.role == "double" or rec.fake) and ("DOUBLE " .. cid) or ("MONSTER " .. cid)
+                        end
+                    elseif (rec.role == "person" or rec.role == "friend") and not rec.inside and not rec.rides then
+                        local hAt = (type(rec.e) == "table" and tonumber(rec.e.at)) or nil
+                        if hAt and elapsed <= (hAt + DOOR_SLACK + 0.12) and pendingHumans == 0 then
+                            pendingHumans = 1
+                            latestHumanAt = math.max(latestHumanAt, hAt)
+                        end
+                    end
+                end
+            end
+        end
+    end
+
+    if tostring(spec.mode or "") == "ambush" and pendingHumans == 0 and earliestThreatAt == math.huge then
+        earliestThreatAt = DOOR_OPEN_TIME + 0.35
+        threatLabel = "AMBUSH"
+    end
+
+    -- 3. Auto Rescue Sandera
+    if cfg.autoRescue and (nowClock - state.lastRescueClock) >= 0.65 and elapsed >= 0.55 then
+        local useReady = false
+        if mods.Input and type(mods.Input.enabled) == "function" then
+            local okU, uOn = pcall(mods.Input.enabled, "Use")
+            useReady = (okU and uOn == true)
+        end
+        if hasCaptor and useReady then
+            state.lastRescueClock = nowClock
+            if mods.Play and type(mods.Play.use) == "function" then
+                pcall(mods.Play.use)
+            end
+            tapGameAction("Use")
+        end
+    end
+
+    -- 4. Keputusan Tutup Pintu
+    local closeDur = computeCloseDuration(needCnt)
+    local safetyLead = closeDur + 0.24
+    local shouldClose = false
+    local reasonTxt = ""
+
+    if earliestThreatAt < math.huge then
+        local deadline = earliestThreatAt - safetyLead
+        if pendingHumans > 0 then
+            if elapsed >= deadline then
+                shouldClose = true
+                reasonTxt = "DARURAT TUTUP (" .. (threatLabel or "ANCAMAN") .. ")"
+            elseif elapsed > (latestHumanAt + 0.08) then
+                shouldClose = true
+                reasonTxt = "MANUSIA MASUK -> BLOK " .. (threatLabel or "ANCAMAN")
             else
-                -- Cek apakah ini umpan murni atau manusia yang disandera monster (snatch / lost)
-                local isPureBait = (c.mode == "bait") or (type(msg) == "table" and msg.bait ~= nil and msg.bait == c.k)
-                local isHostage = (c.snatch ~= nil) or (c.lost == true) or (c.bait == true and c.on ~= nil)
-                local freedHostage = liveEnt and type(liveEnt.hard) == "table" and (liveEnt.hard.free ~= nil) or false
-
-                if isHostage and not freedHostage then
-                    needProactiveRescue = true
-                end
-
-                if isPureBait and not isHostage then
-                    local bAt = tonumber(c.at)
-                    if bAt and not entGone then
-                        earliestBaitAt = earliestBaitAt and math.min(earliestBaitAt, bAt) or bAt
-                    end
-                elseif (not isHostage) or freedHostage then
-                    -- MANUSIA ASLI YANG BISA DISELAMATKAN!
-                    local hAt = (liveEnt and type(liveEnt.e) == "table" and tonumber(liveEnt.e.at)) or tonumber(c.at)
-                    local runAt = tonumber(c.run) or 0
-                    if hAt and runAt > hAt then
-                        hAt = runAt + 0.8
-                    end
-
-                    local isAboard = false
-                    if boardedKeys[k] then
-                        isAboard = true
-                    elseif liveEnt then
-                        if liveEnt.inside == true or liveEnt.rides == true then
-                            isAboard = true
-                        end
-                    end
-
-                    if not entGone then
-                        table.insert(realHumans, {
-                            k = k,
-                            at = hAt or 3.2,
-                            run = runAt,
-                            aboard = isAboard,
-                            ent = liveEnt,
-                        })
-                    end
-                end
+                reasonTxt = string.format("TUNGGU %d MANUSIA (Ancaman %.1fs)", pendingHumans, math.max(0, earliestThreatAt - elapsed))
             end
-        end
-    end
-
-    -- 4. Pisahkan manusia yang sempat masuk sebelum monster mematikan
-    -- Berdasarkan Rules.inside: manusia masih sah masuk sampai shutTime + 0.12s (selisih >= 0.08s dari monster)
-    local savableUnboarded = 0
-    local savableTotal = 0
-    local maxSavableAt = 0
-    local maxSceneRun = 0
-
-    for _, h in ipairs(realHumans) do
-        local canMakeIt = true
-        if earliestLethalAt and (h.at > earliestLethalAt - 0.08) then
-            canMakeIt = false
-            needProactiveRescue = true
-        end
-        if canMakeIt then
-            savableTotal = savableTotal + 1
-            if h.at > maxSavableAt then
-                maxSavableAt = h.at
-            end
-            if h.run > maxSceneRun then
-                maxSceneRun = h.run
-            end
-            if not h.aboard then
-                savableUnboarded = savableUnboarded + 1
-            end
-        end
-    end
-
-    -- Fallback [NET] murni (tanpa liveBy): gunakan jumlah paket "inside" hanya jika TIDAK ada double di lantai ini
-    if not liveBy and savableTotal > 0 and earliestDoubleAt == nil then
-        if insidePacketCount >= savableTotal and elapsed >= (maxSceneRun + 0.15) then
-            savableUnboarded = 0
-        end
-    end
-
-    state.savedWaitCount = savableUnboarded
-
-    -- 5. Jika ada sandera atau monster menghalangi manusia, lempar item penyelamat secepatnya!
-    if needProactiveRescue and cfg.autoRescue then
-        tryUseToyNow()
-    end
-
-    -- 6. Hitung batas waktu keras (Hard Deadline) sebelum ancaman mematikan menembus pintu
-    local hardCloseAt = nil
-    if earliestLethalAt then
-        hardCloseAt = earliestLethalAt - lead
-    end
-    if earliestBaitAt and savableUnboarded == 0 then
-        local bClose = earliestBaitAt - 0.90
-        hardCloseAt = hardCloseAt and math.min(hardCloseAt, bClose) or bClose
-    end
-    -- Untuk Doppelganger: hanya tutup sebelum dia masuk JIKA tidak ada manusia asli di belakangnya
-    -- (Kalau ada manusia asli di belakangnya, biarkan manusia selamat lalu Doppelganger kita buang pakai Trapdoor!)
-    if earliestDoubleAt then
-        if savableUnboarded == 0 or (not cfg.autoRescue) or (earliestDoubleAt > maxSavableAt + 0.25) then
-            local dClose = earliestDoubleAt - lead
-            hardCloseAt = hardCloseAt and math.min(hardCloseAt, dClose) or dClose
-        end
-    end
-
-    -- 7. Sensor Fisik Darurat Jarak Bibir Pintu (HANYA M* / monster asli, ABAIKAN P_* prop dekorasi!)
-    -- Hanya memicu rem darurat jika monster benar-benar sudah di bibir pintu (Z >= -13.6 / < 3.5m dari pintu)
-    local mouthEmergency = false
-    if liveBy then
-        for _, ent in pairs(liveBy) do
-            if type(ent) == "table" and not ent.gone and not ent.inside and not ent.rides then
-                local idStr = tostring(ent.id or "")
-                local isRealMonster = (ent.monster == true) or (ent.role == "monster") or (string.sub(idStr, 1, 1) == "M")
-                local stunned = type(ent.fx) == "table" and ent.fx.away == true
-                if isRealMonster and not stunned then
-                    local pup = ent.p
-                    if type(pup) == "table" and pup.visible ~= false and typeof(pup.cf) == "CFrame" then
-                        local zPos = pup.cf.Position.Z
-                        local limitZ = (savableUnboarded > 0) and -13.2 or -18.5
-                        if zPos >= limitZ and zPos <= -8.5 then
-                            mouthEmergency = true
-                        end
-                    end
-                end
-            end
+        else
+            shouldClose = true
+            reasonTxt = "BLOKIR " .. (threatLabel or "ANCAMAN")
         end
     else
-        -- Fallback 3D khusus mode [NET] murni: HANYA awalan "M" (bukan "P_")
-        local rideFolder = Workspace:FindFirstChild("CTE3Ride")
-        local cabin = rideFolder and rideFolder:FindFirstChild("Cabin")
-        local doorL = cabin and cabin:FindFirstChild("DoorL")
-        local doorR = cabin and cabin:FindFirstChild("DoorR")
-        if doorL and doorR and doorL:IsA("BasePart") and doorR:IsA("BasePart") then
-            local doorCenter = (doorL.Position + doorR.Position) * 0.5
-            local maxDist = (savableUnboarded > 0) and 13.5 or 19.0
-            for _, child in ipairs(rideFolder:GetChildren()) do
-                if string.sub(child.Name, 1, 1) == "M" then
-                    local part = child:IsA("BasePart") and child or child:FindFirstChildWhichIsA("BasePart")
-                    if part and part.Transparency < 0.98 then
-                        if (part.Position - doorCenter).Magnitude <= maxDist then
-                            mouthEmergency = true
+        if pendingHumans > 0 then
+            reasonTxt = string.format("AMAN - TUNGGU %d MANUSIA MASUK", pendingHumans)
+        elseif #castList == 0 then
+            shouldClose = true
+            reasonTxt = "LANTAI KOSONG -> TUTUP CEPAT"
+        else
+            if elapsed >= math.max(DOOR_OPEN_TIME + 0.15, latestHumanAt + 0.16) then
+                shouldClose = true
+                reasonTxt = "SEMUA MANUSIA AMAN -> TUTUP"
+            else
+                reasonTxt = "MEMASTIKAN MANUSIA MASUK..."
+            end
+        end
+    end
+
+    if cfg.autoGuard and shouldClose and elapsed >= (DOOR_OPEN_TIME + 0.02) then
+        local canQuick = (mods.Play and mods.Play.quick == true) or (state.quickAvail and not state.quickUsed)
+        if canQuick and earliestThreatAt < math.huge and (earliestThreatAt - elapsed) <= (closeDur + 0.14) and (nowClock - state.lastQuickClock) >= 0.5 then
+            state.lastQuickClock = nowClock
+            state.quickUsed = true
+            tapGameAction("Quick")
+            local tok = (mods.Play and tonumber(mods.Play.token)) or state.token
+            sendWire("quick", { token = tok })
+        end
+
+        local alreadyPressed = (mods.Play and mods.Play.pressed == true) or (mods.Play == nil and state.netPressed)
+        local closingNow = (liveVel < -0.05) and (liveOpen < 0.96)
+        if (not alreadyPressed or (not closingNow and needCnt <= 1) or gripNow) and (nowClock - state.lastCloseClock) >= 0.18 then
+            state.lastCloseClock = nowClock
+            state.closesCount = state.closesCount + 1
+            triggerCloseDoor()
+        end
+    end
+
+    local topStr = string.format("Lantai %d | Pintu: %d%% (%.1fs)", fl, math.floor(liveOpen * 100 + 0.5), elapsed)
+    return true, topStr, reasonTxt
+end
+
+-- ===================== SAFE AUTO SKIP & AUTO KARTU PINTU CEPAT =====================
+local function stepSafeSkipAndCards(nowClock)
+    if cfg.autoSkip then
+        if mods.Play and type(mods.Play.ride) == "table" and type(mods.Play.ride.coming) == "table" then
+            preloadUpcomingFloor(mods.Play.ride.coming)
+        elseif mods.Director and type(mods.Director.coming) == "table" and type(mods.Director.coming.spec) == "table" then
+            preloadUpcomingFloor(mods.Director.coming.spec)
+        end
+
+        if mods.Play and mods.Play.reading == true then
+            if mods.Input and type(mods.Input.unblock) == "function" then
+                pcall(mods.Input.unblock, "cards")
+            end
+        end
+
+        if (nowClock - state.lastSkipClock) >= 0.60 then
+            local skipAllowed = false
+            if mods.Input and type(mods.Input.enabled) == "function" then
+                local okS, sOn = pcall(mods.Input.enabled, "Skip")
+                skipAllowed = (okS and sOn == true)
+            end
+            if not skipAllowed then
+                local hudGui = PlayerGui:FindFirstChild("CTE3Hud")
+                local skipObj = hudGui and hudGui:FindFirstChild("Skip", true)
+                if skipObj and skipObj:IsA("GuiObject") and skipObj.Visible then
+                    skipAllowed = true
+                end
+            end
+            if skipAllowed then
+                state.lastSkipClock = nowClock
+                state.skipsCount = state.skipsCount + 1
+                tapGameAction("Skip")
+                local tok = (mods.Play and tonumber(mods.Play.token)) or state.token
+                sendWire("skip", { token = tok })
+            end
+        end
+    end
+
+    if cfg.autoQuickCard and (nowClock - state.lastPaperClock) >= 0.45 then
+        local papersGui = PlayerGui:FindFirstChild("CTE3Papers")
+        if papersGui and papersGui.Enabled ~= false then
+            local bestBtn, bestRank = nil, 999
+            for _, desc in ipairs(papersGui:GetDescendants()) do
+                if desc:IsA("GuiButton") and desc.Visible and desc.AbsoluteSize.X > 40 and desc.AbsoluteSize.Y > 40 then
+                    local blob = string.lower(desc.Name)
+                    for _, sub in ipairs(desc:GetDescendants()) do
+                        if sub:IsA("TextLabel") or sub:IsA("TextButton") then
+                            blob = blob .. " " .. string.lower(sub.Text or "") .. " " .. string.lower(sub.Name or "")
+                        elseif sub:IsA("ImageLabel") or sub:IsA("ImageButton") then
+                            blob = blob .. " " .. string.lower(sub.Name or "")
                         end
+                    end
+                    local rank = 50
+                    for pIdx, rule in ipairs(CARD_PRIORITY) do
+                        for _, kw in ipairs(rule.keys) do
+                            if string.find(blob, kw, 1, true) then
+                                rank = pIdx
+                                break
+                            end
+                        end
+                        if rank == pIdx then break end
+                    end
+                    if rank < bestRank then
+                        bestRank = rank
+                        bestBtn = desc
                     end
                 end
             end
-        end
-    end
-
-    if mouthEmergency then
-        state.statusAction = "DARURAT BIBIR PINTU!"
-        return true, 0.25
-    end
-
-    -- 8. Keputusan Akhir: Tunggu manusia sampai masuk VS Tutup tepat waktu!
-    if savableUnboarded > 0 then
-        -- Tunggu sampai manusia terakhir benar-benar masuk (+0.28s buffer langkah kaki),
-        -- KECUALI sudah menyentuh detik terakhir sebelum monster mematikan (hardCloseAt)
-        local humanDoneAt = math.max(maxSavableAt + 0.28, maxSceneRun + 0.35)
-        local closeAt = hardCloseAt and math.min(humanDoneAt, hardCloseAt) or humanDoneAt
-
-        if elapsed >= closeAt then
-            state.statusAction = hardCloseAt and "TUTUP (KEJAR MONSTER!)" or "MANUSIA MASUK -> TUTUP"
-            return true, earliestLethalAt and (earliestLethalAt - elapsed) or nil
-        else
-            state.statusAction = string.format("TUNGGU %d MANUSIA (%.1fs)", savableUnboarded, math.max(0, closeAt - elapsed))
-            return false, earliestLethalAt and (earliestLethalAt - elapsed) or nil
-        end
-    end
-
-    -- Semua manusia yang bisa diselamatkan SUDAH di dalam kabin!
-    if savableTotal > 0 then
-        -- Pastikan sudah lewat sedikit dari waktu masuk agar animasi langkah aman
-        if elapsed >= math.max(0.45, maxSceneRun + 0.15) then
-            state.statusAction = "SEMUA MANUSIA AMAN!"
-            return true, earliestLethalAt and (earliestLethalAt - elapsed) or nil
-        end
-    end
-
-    -- Tidak ada manusia lagi di luar: bila lantai ini punya ancaman apa pun, langsung tutup!
-    if hasLethalThreat or earliestDoubleAt or earliestBaitAt then
-        local closeAt = hardCloseAt and math.min(0.85, math.max(0.30, hardCloseAt)) or 0.55
-        if elapsed >= closeAt then
-            state.statusAction = "TUTUP CEPAT (BAHAYA)"
-            return true, earliestLethalAt and (earliestLethalAt - elapsed) or nil
-        else
-            state.statusAction = string.format("SIAGA BAHAYA (%.1fs)", math.max(0, closeAt - elapsed))
-            return false, earliestLethalAt and (earliestLethalAt - elapsed) or nil
-        end
-    end
-
-    state.statusAction = "LANTAI KOSONG / AMAN"
-    return false, nil
-end
-
--- ====================================================================
--- [7] FITUR AUTO SKIP PINDAH LANTAI, PRELOAD, & KARTU PINTU CEPAT
--- ====================================================================
-local function preloadUpcoming(nxt, depth)
-    if not cfg.skipTrans or type(nxt) ~= "table" or (depth or 0) > 3 then
-        return
-    end
-    if type(nxt.floor) == "number" and (depth or 0) == 0 then
-        state.nextFloor = nxt.floor
-    end
-    local st = mods.Stock
-    if st and type(st.find) == "function" then
-        if nxt.hall ~= nil then
-            pcall(st.find, "halls", tostring(nxt.hall))
-        end
-        if type(nxt.scene) == "string" and nxt.scene ~= "" then
-            pcall(st.find, "scenes", nxt.scene)
-        end
-        local function scanCast(item)
-            if type(item) == "string" then
-                if string.match(item, "^[HM]%d") or string.match(item, "^P_") then
-                    pcall(st.find, "chars", item)
-                end
-            elseif type(item) == "table" then
-                for _, sub in pairs(item) do
-                    scanCast(sub)
-                end
-            end
-        end
-        if nxt.cast then
-            scanCast(nxt.cast)
-        end
-    end
-    if type(nxt.next) == "table" then
-        preloadUpcoming(nxt.next, (depth or 0) + 1)
-    end
-end
-
-local function skipMeetCutscene()
-    if not cfg.skipTrans then
-        return
-    end
-    local dir = mods.Director
-    local skipped = false
-
-    if dir and type(dir.Meet) == "table" then
-        local meetMod = dir.Meet
-        local activeOn = meetMod.on
-        if activeOn ~= nil and type(meetMod.stop) == "function" then
-            local savedTrip = type(activeOn) == "table" and activeOn.trip or nil
-            pcall(meetMod.stop)
-            skipped = true
-            if savedTrip and dir.trip == nil and type(dir.go) == "function" then
-                local now = getNow(state.nextAt)
-                local targetAt = (state.nextAt > now) and state.nextAt or (now + 1.0)
-                pcall(dir.go, now, math.max(targetAt, now + 0.8), savedTrip.floor, savedTrip.next)
-            end
-            if dir.Veil and type(dir.Veil.dark) == "function" then
-                pcall(dir.Veil.dark, 0, 25)
-            end
-        end
-    end
-
-    local rideFolder = Workspace:FindFirstChild("CTE3Ride")
-    local meetModel = rideFolder and rideFolder:FindFirstChild("Meet")
-    if meetModel then
-        pcall(function()
-            meetModel:Destroy()
-        end)
-        skipped = true
-    end
-
-    if skipped then
-        state.skipCount = state.skipCount + 1
-    end
-end
-
-local function stepTransitionVisualsAndSkip()
-    local isTraveling = state.inRide and (not state.atFloor)
-    local dir = mods.Director
-
-    if cfg.skipTrans and dir and dir.Dark and type(dir.Dark.mute) == "function" then
-        if isTraveling and not state.darkMuted then
-            pcall(dir.Dark.mute, true)
-            state.darkMuted = true
-        elseif (not isTraveling) and state.darkMuted then
-            pcall(dir.Dark.mute, false)
-            state.darkMuted = false
-        end
-    end
-
-    if cfg.skipTrans and isTraveling then
-        if mods.Hud and type(mods.Hud.gotEnd) == "function" then
-            pcall(mods.Hud.gotEnd, "stage")
-        end
-        local pgui = LocalPlayer:FindFirstChild("PlayerGui")
-        local hudGui = pgui and pgui:FindFirstChild("CTE3Hud")
-        if hudGui then
-            local resFrame = hudGui:FindFirstChild("Result")
-            if resFrame and resFrame:IsA("GuiObject") and resFrame.Visible then
-                resFrame.Visible = false
-            end
-        end
-    end
-
-    local nowClock = os.clock()
-    if nowClock - state.lastSkipClock < 0.85 then
-        return
-    end
-
-    if cfg.skipOver and state.gameOver then
-        state.lastSkipClock = nowClock
-        if sendServer("skip", {}) then
-            state.skipCount = state.skipCount + 1
-            state.gameOver = false
-        end
-        return
-    end
-
-    if not cfg.skipTrans or state.atFloor then
-        return
-    end
-
-    local inp = mods.Input
-    local skipEnabled, skipGrabbed = false, false
-    if inp then
-        if type(inp.enabled) == "function" then
-            local ok, v = pcall(inp.enabled, "Skip")
-            skipEnabled = ok and v == true
-        end
-        if type(inp.grabbed) == "function" then
-            local ok, v = pcall(inp.grabbed, "Skip")
-            skipGrabbed = ok and v == true
-        end
-    end
-
-    local pgui = LocalPlayer:FindFirstChild("PlayerGui")
-    local hudGui = pgui and pgui:FindFirstChild("CTE3Hud")
-    local skipFrame = hudGui and hudGui:FindFirstChild("Skip")
-    local skipUiVis = skipFrame and isActuallyVisible(skipFrame)
-
-    if skipEnabled or skipGrabbed or skipUiVis or state.onRoof then
-        state.lastSkipClock = nowClock
-        local did = false
-        if inp and type(inp.press) == "function" and (skipEnabled or skipGrabbed) then
-            pcall(inp.press, "Skip", true, "code")
-            task.defer(function()
-                pcall(inp.press, "Skip", false, "code")
-            end)
-            did = true
-        end
-        if skipUiVis then
-            local keyBtn = skipFrame:FindFirstChild("Key")
-            if keyBtn and keyBtn:IsA("GuiButton") then
-                fireGuiButton(keyBtn)
-                did = true
-            end
-        end
-        if state.onRoof or skipUiVis then
-            sendServer("skip", {})
-            did = true
-        end
-        if did then
-            state.skipCount = state.skipCount + 1
-        end
-    end
-end
-
-local BAD_CARD_WORDS = {
-    "robux", "r$", "reroll", "acak", "ulang", "beli", "buy", "shop", "toko", "close", "tutup"
-}
-
-local function scoreCardContainer(container)
-    if not container then
-        return 10
-    end
-    local combined = {}
-    for _, d in ipairs(container:GetDescendants()) do
-        if (d:IsA("TextLabel") or d:IsA("TextButton")) and d.Text and d.Text ~= "" then
-            table.insert(combined, string.lower(d.Text))
-        end
-    end
-    local fullText = string.lower(container.Name) .. " " .. table.concat(combined, " ")
-
-    for _, bad in ipairs(BAD_CARD_WORDS) do
-        if string.find(fullText, bad, 1, true) then
-            return -100
-        end
-    end
-    if string.find(fullText, "pintu cepat", 1, true)
-        or string.find(fullText, "quick", 1, true)
-        or string.find(fullText, "fast door", 1, true)
-        or string.find(fullText, "cepat", 1, true)
-    then
-        return 100
-    end
-    if string.find(fullText, "singkat", 1, true) or string.find(fullText, "short", 1, true) then
-        return 85
-    end
-    if string.find(fullText, "hati", 1, true)
-        or string.find(fullText, "heart", 1, true)
-        or string.find(fullText, "perisai", 1, true)
-    then
-        return 70
-    end
-    return 20
-end
-
-local function tryAutoPickCard()
-    if not cfg.autoCard then
-        return
-    end
-    local nowClock = os.clock()
-    if nowClock - state.lastCardClock < 0.65 then
-        return
-    end
-
-    local pgui = LocalPlayer:FindFirstChild("PlayerGui")
-    local papers = pgui and pgui:FindFirstChild("CTE3Papers")
-    if not papers or not papers:IsA("ScreenGui") or not papers.Enabled then
-        return
-    end
-
-    local bestBtn, bestScore = nil, -1
-    for _, desc in ipairs(papers:GetDescendants()) do
-        if desc:IsA("GuiButton") and desc.Active and isActuallyVisible(desc) then
-            local sz = desc.AbsoluteSize
-            if sz.X >= 36 and sz.Y >= 36 then
-                local box = desc.Parent
-                if box and box.Parent and box.Parent ~= papers and box.Parent:IsA("GuiObject") then
-                    box = box.Parent
-                end
-                local sc = scoreCardContainer(box)
-                if sc > bestScore then
-                    bestScore = sc
-                    bestBtn = desc
-                end
-            end
-        end
-    end
-
-    if bestBtn and bestScore > 0 then
-        state.lastCardClock = nowClock
-        if fireGuiButton(bestBtn) then
-            state.cardCount = state.cardCount + 1
-        end
-    end
-end
-
--- ====================================================================
--- [8] HOOK PACKET SERVER CTE3.Net.Net
--- ====================================================================
-local function onServerPacket(kind, payload)
-    if type(kind) ~= "string" then
-        return
-    end
-    payload = type(payload) == "table" and payload or {}
-
-    if kind == "stop" then
-        state.onRoof = false
-        state.gameOver = false
-        if state.darkMuted and mods.Director and mods.Director.Dark and type(mods.Director.Dark.mute) == "function" then
-            pcall(mods.Director.Dark.mute, false)
-            state.darkMuted = false
-        end
-        pcall(resetFloorState, payload)
-
-    elseif kind == "inside" then
-        if payload.k ~= nil then
-            boardedKeys[payload.k] = true
-        end
-        if payload.fake ~= true and payload.role ~= "double" then
-            insidePacketCount = insidePacketCount + 1
-        end
-        task.delay(1.15, function()
-            pcall(tryEjectFakePassengers)
-        end)
-
-    elseif kind == "grip" then
-        state.gripActive = (payload.over ~= true)
-        if state.gripActive then
-            pcall(fireCloseDoor)
-        end
-
-    elseif kind == "stuck" then
-        local freed = (payload.free ~= nil) or (payload.over == true)
-        state.stuckActive = not freed
-        if state.stuckActive then
-            pcall(fireCloseDoor)
-        end
-
-    elseif kind == "closing" then
-        state.serverShut = true
-        state.gripActive = false
-        state.stuckActive = false
-
-    elseif kind == "result" then
-        state.inRide = true
-        state.atFloor = false
-        state.serverShut = true
-        state.gripActive = false
-        state.stuckActive = false
-        state.rawStop = nil
-        if type(payload.floor) == "number" then
-            state.floor = payload.floor
-        end
-        if type(payload.nextAt) == "number" then
-            state.nextAt = payload.nextAt
-        end
-        if payload.next then
-            pcall(preloadUpcoming, payload.next, 0)
-        end
-
-    elseif kind == "ride" then
-        state.inRide = true
-        state.gameOver = false
-        if type(payload.floor) == "number" then
-            state.floor = payload.floor
-        end
-        if type(payload.nextAt) == "number" then
-            state.nextAt = payload.nextAt
-        end
-        if payload.next then
-            pcall(preloadUpcoming, payload.next, 0)
-        end
-        table.clear(trappedSlots)
-        task.defer(skipMeetCutscene)
-
-    elseif kind == "longer" then
-        if type(payload.nextAt) == "number" then
-            state.nextAt = payload.nextAt
-        end
-
-    elseif kind == "meet" then
-        task.defer(skipMeetCutscene)
-
-    elseif kind == "roof" or kind == "chapter" then
-        state.onRoof = (kind == "roof")
-        state.atFloor = false
-        if payload.next then
-            pcall(preloadUpcoming, payload.next, 0)
-        end
-
-    elseif kind == "over" then
-        state.atFloor = false
-        state.gameOver = true
-
-    elseif kind == "revived" then
-        state.gameOver = false
-
-    elseif kind == "back" or kind == "gone" then
-        if kind ~= "gone" or payload.me ~= false then
-            state.inRide = false
-            state.atFloor = false
-            state.onRoof = false
-            state.gameOver = false
-            state.rawStop = nil
-            state.token = nil
-            table.clear(trappedSlots)
-            table.clear(boardedKeys)
-            if state.darkMuted and mods.Director and mods.Director.Dark and type(mods.Director.Dark.mute) == "function" then
-                pcall(mods.Director.Dark.mute, false)
-                state.darkMuted = false
+            if bestBtn then
+                state.lastPaperClock = nowClock
+                state.skipsCount = state.skipsCount + 1
+                fireGuiButton(bestBtn)
             end
         end
     end
 end
 
-local function bindNetRemote()
-    local cte3 = ReplicatedStorage:FindFirstChild("CTE3")
-    local netFolder = cte3 and cte3:FindFirstChild("Net")
-    local rem = netFolder and netFolder:FindFirstChild("Net")
-    if rem and rem:IsA("RemoteEvent") and rem ~= netRemote then
-        netRemote = rem
-        addConn(rem.OnClientEvent:Connect(onServerPacket))
+-- ===================== CLEANUP & MAIN LOOP =====================
+local function destroyAll()
+    if not running then return end
+    running = false
+    for _, c in ipairs(connections) do
+        pcall(function() c:Disconnect() end)
+    end
+    table.clear(connections)
+    for _, item in ipairs(espPool) do
+        pcall(function() item.bb:Destroy() end)
+        pcall(function() item.box:Destroy() end)
+        pcall(function() item.part:Destroy() end)
+    end
+    table.clear(espPool)
+    if anchorFolder then
+        pcall(function() anchorFolder:Destroy() end)
+        anchorFolder = nil
+    end
+    if screenGui then
+        pcall(function() screenGui:Destroy() end)
     end
 end
 
-bindNetRemote()
-scanLiveModules()
-
-if mods.Play and type(rawget(mods.Play, "ride")) == "table" then
-    local r = rawget(mods.Play, "ride")
-    state.inRide = true
-    state.floor = tonumber(r.floor) or state.floor
-    state.nextAt = tonumber(r.nextAt) or state.nextAt
-end
-if mods.Director and type(rawget(mods.Director, "stop")) == "table" then
-    local st = rawget(mods.Director, "stop")
-    if type(st.msg) == "table" and not st.shut and not st.over then
-        pcall(resetFloorState, st.msg)
-    end
-elseif Workspace:FindFirstChild("CTE3Ride") then
-    state.inRide = true
-end
-
--- ====================================================================
--- [9] MAIN HEARTBEAT LOOP & CLEANUP
--- ====================================================================
-local uiAccum = 0
-
-addConn(RunService.Heartbeat:Connect(function(dt)
-    if not state.running then
-        return
-    end
-
-    local nowClock = os.clock()
-    if (not netRemote or not netRemote.Parent or not mods.directCloseFns or not mods.Director)
-        and (nowClock - state.lastScanClock > 2.5)
-    then
-        state.lastScanClock = nowClock
-        pcall(bindNetRemote)
-        pcall(scanLiveModules)
-    end
-
-    -- Sinkronkan status live dari tabel GC Play/Director bila ada
-    if mods.Play then
-        local liveRide = rawget(mods.Play, "ride")
-        if type(liveRide) == "table" then
-            state.inRide = true
-            if type(liveRide.floor) == "number" then
-                state.floor = liveRide.floor
-            end
-            if type(liveRide.nextAt) == "number" then
-                state.nextAt = liveRide.nextAt
-            end
-        elseif rawget(mods.Play, "riding") == false then
-            state.inRide = false
-            state.atFloor = false
-        end
-        if rawget(mods.Play, "onRoof") == true then
-            state.onRoof = true
-        end
-    end
-
-    if state.inRide then
-        pcall(tryEjectFakePassengers)
-    end
-
-    -- Evaluasi Auto Lift Guard saat berhenti di lantai
-    if state.atFloor and cfg.autoGuard then
-        local elapsed = math.max(0, getNow(state.openAt) - state.openAt)
-        local okEval, shouldClose, remToHit = pcall(evaluateFloorDecision, elapsed)
-
-        if okEval and shouldClose and not isConfirmedShut() then
-            local alreadyPressed = (mods.Play and rawget(mods.Play, "pressed") == true) or false
-            local fastMash = state.gripActive or state.stuckActive or (not alreadyPressed)
-            local cooldown = fastMash and 0.11 or 0.45
-
-            if nowClock - state.lastPressClock >= cooldown then
-                state.lastPressClock = nowClock
-                pcall(fireCloseDoor)
-            end
-
-            -- Bila monster tinggal < 0.45s masuk & pintu belum sah tertutup, lempar item darurat
-            if type(remToHit) == "number" and remToHit <= 0.45 and not isConfirmedShut() then
-                pcall(tryUseToyNow)
-            end
-        end
-    end
-
-    -- Evaluasi Auto Skip Pindah Lantai & Auto Kartu
-    pcall(skipMeetCutscene)
-    pcall(stepTransitionVisualsAndSkip)
-    pcall(tryAutoPickCard)
-
-    -- Update UI
-    uiAccum = uiAccum + dt
-    if uiAccum >= 0.12 then
-        uiAccum = 0
-        titleLbl.Text = string.format("CLOSE IT 3D v4.0 [%s]", state.engine)
-
-        local line1 = "Fase  : Lobby / Siaga"
-        local line2 = "Info  : Menunggu Lift"
-
-        if state.onRoof then
-            line1 = "Fase  : Transisi Chapter (Roof)"
-            line2 = "Info  : Auto Skip Aktif"
-            statusLbl.TextColor3 = Color3.fromRGB(175, 215, 255)
-        elseif state.atFloor then
-            local elapsed = math.max(0, getNow(state.openAt) - state.openAt)
-            line1 = string.format("Fase  : Lantai %d (%.1fs)", state.floor, elapsed)
-            if isConfirmedShut() then
-                line2 = "Info  : PINTU TERTUTUP AMAN"
-                statusLbl.TextColor3 = Color3.fromRGB(130, 240, 170)
-            else
-                line2 = "Info  : " .. state.statusAction
-                if state.gripActive or state.stuckActive then
-                    statusLbl.TextColor3 = Color3.fromRGB(255, 110, 110)
-                elseif state.savedWaitCount > 0 then
-                    statusLbl.TextColor3 = Color3.fromRGB(135, 225, 255)
-                else
-                    statusLbl.TextColor3 = Color3.fromRGB(255, 210, 115)
-                end
-            end
-        elseif state.inRide then
-            local rem = state.nextAt - getNow(state.nextAt)
-            if rem > 0 and rem < 60 then
-                line1 = string.format("Fase  : Travel -> L.%d (%.1fs)", math.max(state.nextFloor, state.floor + 1), rem)
-            else
-                line1 = string.format("Fase  : Travel Shaft (L.%d)", state.floor)
-            end
-            line2 = "Info  : Preload & Skip Siaga"
-            statusLbl.TextColor3 = Color3.fromRGB(175, 210, 255)
-        else
-            statusLbl.TextColor3 = Color3.fromRGB(165, 235, 185)
-        end
-
-        statusLbl.Text = string.format(
-            "%s\n%s\nTutup : %d | Skip: %d | Trap: %d",
-            line1,
-            line2,
-            state.closedCount,
-            state.skipCount + state.cardCount,
-            state.trappedCount
-        )
-    end
-end))
-
-local function cleanup()
-    if not state.running then
-        return
-    end
-    state.running = false
-    if state.darkMuted and mods.Director and mods.Director.Dark and type(mods.Director.Dark.mute) == "function" then
-        pcall(mods.Director.Dark.mute, false)
-    end
-    state.darkMuted = false
-    for i = #conns, 1, -1 do
-        pcall(function()
-            conns[i]:Disconnect()
-        end)
-        conns[i] = nil
-    end
-    if screenGui and screenGui.Parent then
-        pcall(function()
-            screenGui:Destroy()
-        end)
-    end
-end
-
-addConn(closeBtn.MouseButton1Click:Connect(cleanup))
+trackConn(closeGuiBtn.Activated:Connect(destroyAll))
 
 _G.KimCloseItAllInOne3D = {
-    Cleanup = cleanup,
-    State = state,
+    Destroy = destroyAll,
     Config = cfg,
+    State = state,
+    Mods = mods,
 }
+
+scanLiveModules()
+attachRemoteListener()
+
+trackConn(RunService.Heartbeat:Connect(function()
+    if not running then return end
+    local nowClock = os.clock()
+
+    if (nowClock - state.lastRescanClock) >= 3.5 then
+        state.lastRescanClock = nowClock
+        if not (mods.Play and mods.Director and mods.Stage and mods.Input) then
+            scanLiveModules()
+        end
+    end
+
+    stepCabinEspAndPick(nowClock)
+    local inStop, stopTop, stopMid = stepFloorGuard(nowClock)
+    stepSafeSkipAndCards(nowClock)
+
+    titleLbl.Text = string.format("CLOSE IT 3D v5.0 [%s]", mods.mode)
+
+    local fakeCount = #state.cabinFakes
+    if state.askActive and fakeCount > 0 then
+        local f1 = state.cabinFakes[1]
+        statusTopLbl.TextColor3 = Color3.fromRGB(255, 95, 95)
+        statusTopLbl.Text = string.format("!! PILIH ANOMALI: #%d [%s] !!", f1.slot, f1.id)
+        statusMidLbl.TextColor3 = Color3.fromRGB(255, 232, 120)
+        statusMidLbl.Text = "Auto Lihat + Act + Trap -> " .. f1.oddity
+    elseif inStop then
+        statusTopLbl.TextColor3 = Color3.fromRGB(255, 232, 135)
+        statusTopLbl.Text = stopTop or "Lantai Aktif"
+        statusMidLbl.TextColor3 = Color3.fromRGB(160, 245, 180)
+        statusMidLbl.Text = stopMid or "-"
+    else
+        local crewCount = 0
+        if mods.Director and type(mods.Director.crew) == "table" then
+            for _, m in pairs(mods.Director.crew) do
+                if type(m) == "table" and not m.gone then
+                    crewCount = crewCount + 1
+                end
+            end
+        elseif type(state.aboard) == "table" then
+            crewCount = #state.aboard
+        end
+
+        local eta = math.max(0, state.nextAt - safeServerNow())
+        if fakeCount > 0 then
+            local f1 = state.cabinFakes[1]
+            statusTopLbl.TextColor3 = Color3.fromRGB(255, 125, 110)
+            statusTopLbl.Text = string.format("ANOMALI KABIN: #%d [%s]", f1.slot, f1.id)
+            statusMidLbl.TextColor3 = Color3.fromRGB(255, 220, 130)
+            statusMidLbl.Text = string.format("Ciri: %s | ESP + Trap ON", f1.oddity)
+        else
+            local curFl = (mods.Play and tonumber(mods.Play.floor)) or state.floor
+            statusTopLbl.TextColor3 = Color3.fromRGB(175, 230, 255)
+            statusTopLbl.Text = string.format("Lantai %d | Kabin: %d/20 Aman", curFl, crewCount)
+            statusMidLbl.TextColor3 = Color3.fromRGB(160, 245, 180)
+            statusMidLbl.Text = eta > 0.1 and string.format("Naik Lantai (%.1fs) | Kabin Bersih", eta) or "Siap / Menunggu Lift Jalan"
+        end
+    end
+
+    statusBotLbl.Text = string.format("Tutup: %d | Kabin: %d | Skip/Kartu: %d", state.closesCount, state.trapsCount, state.skipsCount)
+end))
