@@ -1,0 +1,4765 @@
+=== LACAK ANOMALI LIFT CTE3 v3.1 (PART 1: KABIN & ANOMALI) ===
+PlaceId=107709631459673 | Ver=144
+
+--- TABLE CTE3.anim.Oddities ---
+{act={arms={f=<function>, len=3.1, rig=false}, back={f=<function>, len=2.9}, bat={f=<function>, len=3}, crab={f=<function>, len=3.1}, grow={f=<function>, len=2.9, rig=false}, mouth={f=<function>, len=2.8, rig=false}, neck={f=<function>, len=2.9, rig=false}, plank={f=<function>, len=3.1}, rubber={f=<function>, len=2.8}, sink={f=<function>, len=2.9}, spin={f=<function>, len=2.9}, stuck={f=<function>, fade=0.02, len=2.3}, swim={f=<function>, len=3.3}, top={f=<function>, len=2.6}}, any={1="spin", 2="bat", 3="top", 4="stuck", 5="plank", 6="sink", 7="rubber", 8="swim", 9="crab"}, human=<function>, new=<function>, own={M100="back", M151="mouth", M152="sink", M153="top", M154="neck", M156="rubber", M157="bat", M158="spin", M159="grow", M161="swim", M188="plank", M193="sink", M202="grow", M85="mouth", M87="rubber", M88="mouth", M89="grow", M90="swim", M92="mouth", M93="arms", ...(+5 keys)}, pick=<function>, step=<function>}
+
+--- LIVE Director.Meet & Crew ---
+Meet={begin=<function>, kinds={hand={cold=<function>, cues={...}, falls=6.65, light=<function>, look={...}, need={...}, seat=5.859999999999999, show=<function>, shut={...}, tail=true, tails=<function>}, ropes={cold=<function>, cues={...}, falls=6.45, light=<function>, look={...}, seat=6.57, shut={...}}, twin={cold=<function>, cues={...}, falls=99, light=<function>, look={...}, seat=5.72, show=<function>, shut={...}, tail=true, tails=<function>}}, moves={hand=<function>, ropes=<function>, twin=<function>}, start=<function>, step=<function>, stop=<function>, times={brake=0, creep=4.6, dark=0.62, fall={1=2.3, 2=2.62}, gone=7.25, grab=5.72, light=1.3, open={1=1.78, 2=2.3}, over=9.6, run={1=2.72, 2=4.4}, shake={1=5.92, 2=6.6}, smack=7.5, still=1.72, tear=6.65, turn=4.3}}
+asked=<nil>
+floorsAsked={}
+crew[1]={id=H53, role=person, fake=nil, taken=nil, film=nil, rides=true, w={shutAt=3.775838851928711, slot={1=-3.1, 2=8.5, 3=176}}}
+crew[2]={id=H67, role=person, fake=nil, taken=nil, film=nil, rides=true, w={brake=-0.07576641619600816, shutAt=3.775838851928711, slot={1=3.1, 2=8.5, 3=-176}, unseen=true}}
+crew[3]={id=H91, role=person, fake=nil, taken=nil, film=nil, rides=nil, w={shutAt=4.267337083816528, slot={1=-8.6, 2=4.4, 3=90, 4="sit"}}}
+crew[4]={id=H85, role=person, fake=nil, taken=nil, film=nil, rides=true, w={shutAt=8.460439205169678, slot={1=8.6, 2=4.4, 3=-90, 4="sit"}, unseen=true}}
+crew[5]={id=H10, role=person, fake=nil, taken=nil, film=nil, rides=true, w={brake=-0.05474123570161589, shutAt=8.460439205169678, slot={1=0, 2=8.7, 3=180}, unseen=true}}
+crew[6]={id=H94, role=person, fake=nil, taken=nil, film=nil, rides=true, w={shutAt=7.014539003372192, slot={1=-8.6, 2=1.4, 3=90, 4="sit"}}}
+crew[7]={id=H92, role=person, fake=nil, taken=nil, film=nil, rides=true, w={brake=-0.08913696023059783, shutAt=7.014539003372192, slot={1=8.6, 2=1.4, 3=-90, 4="sit"}, unseen=true}}
+crew[8]={id=H54, role=person, fake=nil, taken=nil, film=nil, rides=true, w={shutAt=7.225883960723877, slot={1=-6.2, 2=8.4, 3=168}}}
+crew[9]={id=H73, role=person, fake=nil, taken=nil, film=nil, rides=true, w={shutAt=9.326502084732056, slot={1=6.2, 2=8.4, 3=-168}, unseen=true}}
+crew[10]={id=H04, role=person, fake=nil, taken=nil, film=nil, rides=true, w={shutAt=7.225883960723877, slot={1=-8.6, 2=7.4, 3=100, 4="sit"}}}
+crew[11]={id=H29, role=person, fake=nil, taken=nil, film=nil, rides=true, w={shutAt=8.111196041107178, slot={1=8.6, 2=7.4, 3=-100, 4="sit"}, unseen=true}}
+crew[12]={id=H96, role=person, fake=nil, taken=nil, film=nil, rides=true, w={shutAt=8.111196041107178, slot={1=-7.9, 2=-7.6, 3=40}}}
+crew[13]={id=H56, role=person, fake=nil, taken=nil, film=nil, rides=true, w={shutAt=10.267322301864624, slot={1=7.9, 2=-7.6, 3=-40}, unseen=true}}
+crew[14]={id=H89, role=person, fake=nil, taken=nil, film=nil, rides=true, w={shutAt=10.267322301864624, slot={1=-4.7, 2=6.1, 3=172}}}
+crew[15]={id=H60, role=person, fake=nil, taken=nil, film=nil, rides=true, w={brake=-0.10486701203599744, shutAt=7.086493015289307, slot={1=4.7, 2=6.1, 3=-172}, unseen=true}}
+crew[16]={id=H80, role=person, fake=nil, taken=nil, film=nil, rides=true, w={shutAt=7.086493015289307, slot={1=-8.6, 2=-1.6, 3=90, 4="sit"}}}
+crew[17]={id=H86, role=person, fake=nil, taken=nil, film=nil, rides=true, w={brake=-0.14514465333702067, shutAt=7.086493015289307, slot={1=8.6, 2=-1.6, 3=-90, 4="sit"}, unseen=true}}
+crew[18]={id=H97, role=person, fake=nil, taken=nil, film=nil, rides=true, w={shutAt=9.769757986068726, slot={1=-1.6, 2=6.9, 3=180}}}
+crew[19]={id=H88, role=person, fake=nil, taken=nil, film=nil, rides=true, w={shutAt=9.769757986068726, slot={1=1.6, 2=6.9, 3=180}, unseen=true}}
+crew[20]={id=H78, role=person, fake=nil, taken=nil, film=nil, rides=true, w={brake=-0.08913696023059783, slot={1=6.2, 2=-7.8, 3=-38}, unseen=true}}
+
+=== CLIENT Eyes ===
+[LINES 1..437 of 437]
+L0001: local Parent = script.Parent.Parent
+L0002: local Safe = require(script.Parent:WaitForChild("Safe"))
+L0003: local Stage = require(script.Parent:WaitForChild("Stage"))
+L0004: local View = require(script.Parent:WaitForChild("View"))
+L0005: local v1 = Safe.need(Parent:WaitForChild("anim"), "EyePlaces", 5) or {}
+L0006: local v2 = Safe.need(Parent:WaitForChild("anim"), "HidePlaces", 5) or {}
+L0007: local clamp = math.clamp
+L0008: local max = math.max
+L0009: local min = math.min
+L0010: local floor = math.floor
+L0011: local abs = math.abs
+L0012: local sin = math.sin
+L0013: local new = Vector3.new
+L0014: local new_2 = CFrame.new
+L0015: local module = {
+L0016:     on = 0,
+L0017:     most = 12
+L0018: }
+L0019: 
+L0020: local function soft(param1)
+L0021:     local v1 = clamp(param1, 0, 1)
+L0022:     return v1 * v1 * (3 - 2 * v1)
+L0023: end
+L0024: 
+L0025: local function front(object, object_2)
+L0026:     if object.front == nil then
+L0027:         local v1 = object.e.hall and object.e.side
+L0028:         if v1 then
+L0029:             v1 = v2[object.e.hall]
+L0030:         end
+L0031:         if v1 then
+L0032:             v1 = v1[object.e.side]
+L0033:         end
+L0034:         object.front = v1 and v1.face or abs(object_2.x) - max(0.3, (object_2.wait or 1) - 0.3)
+L0035:         local v3
+L0036:         if v1 == nil then
+L0037:             v3 = false
+L0038:         else
+L0039:             v3 = v1.sound == nil
+L0040:         end
+L0041:         object.open = v3
+L0042:         local v4
+L0043:         if v1 == nil then
+L0044:             v4 = false
+L0045:         else
+L0046:             v4 = v1.prop ~= nil and true or v1.leaf ~= nil
+L0047:         end
+L0048:         object.black = v4
+L0049:     end
+L0050:     return object.front
+L0051: end
+L0052: 
+L0053: module.far = 11
+L0054: 
+L0055: function module.dusk(object, param2)
+L0056:     local e = object.e
+L0057:     local Z = object.p.cf.Position.Z
+L0058:     local actor = object.actor
+L0059:     if actor then
+L0060:         actor = object.actor.hide
+L0061:     end
+L0062:     if actor then
+L0063:         local v1 = param2 - actor.show + 0.1
+L0064:         local v2 = front(object, actor) + 0.5 - abs(object.p.cf.Position.X)
+L0065:         local v3 = clamp(v1 / 0.08, 0, 1)
+L0066:         local v4 = clamp(v2 / 1.7, 0, 1)
+L0067:         local v5 = 0.2 + 0.8 * (v4 * v4 * (3 - 2 * v4))
+L0068:         local v6 = clamp((v1 - 0.45) / 0.5, 0, 1)
+L0069:         return v3, (max(v5, v6 * v6 * (3 - 2 * v6)))
+L0070:     end
+L0071:     local v1 = max(0, Z - (object.z0 or e.z))
+L0072:     if not object.watch then
+L0073:         local v2 = clamp((param2 - e.go - 0.05) / 0.6, 0, 1)
+L0074:         local v3 = clamp((v1 - 1.3) / module.far, 0, 1)
+L0075:         return v2, v3 * v3 * (3 - 2 * v3)
+L0076:     end
+L0077:     local dark = e.dark
+L0078:     if dark then
+L0079:         dark = e.dark[1]
+L0080:     end
+L0081:     local go
+L0082:     if dark then
+L0083:         go = dark[1] + 0.1
+L0084:     else
+L0085:         go = e.go
+L0086:     end
+L0087:     local v2 = go <= param2 and 1 or 0
+L0088:     local v3 = clamp((v1 - 0.5) / module.far, 0, 1)
+L0089:     return v2, (max(0.34, v3 * v3 * (3 - 2 * v3)))
+L0090: end
+L0091: 
+L0092: local tbl = {}
+L0093: local tbl_2 = {
+L0094:     Color3.fromRGB(255, 238, 186),
+L0095:     Color3.fromRGB(255, 250, 232),
+L0096:     Color3.fromRGB(255, 214, 140),
+L0097:     Color3.fromRGB(232, 246, 255),
+L0098:     Color3.fromRGB(255, 226, 160)
+L0099: }
+L0100: local v3 = Color3.fromRGB(226, 248, 255)
+L0101: 
+L0102: local function round(parent, param2, backgroundColor3, zIndex)
+L0103:     local Frame = Instance.new("Frame")
+L0104:     local vector2 = Vector2.new(0.5, 0.5)
+L0105:     local position = UDim2.fromScale(0.5, 0.5)
+L0106:     local size = UDim2.fromScale(param2, param2)
+L0107: 
+L0108:     Frame.AnchorPoint = vector2
+L0109:     Frame.Position = position
+L0110:     Frame.Size = size
+L0111:     Frame.BorderSizePixel = 0
+L0112:     Frame.BackgroundColor3 = backgroundColor3
+L0113:     Frame.ZIndex = zIndex
+L0114:     local UICorner = Instance.new("UICorner")
+L0115:     UICorner.CornerRadius = UDim.new(0.5, 0)
+L0116:     UICorner.Parent = Frame
+L0117: 
+L0118:     Frame.Parent = parent
+L0119:     return Frame
+L0120: end
+L0121: 
+L0122: local function make()
+L0123:     local Eyes = Instance.new("Part")
+L0124:     Eyes.Name = "Eyes"
+L0125:     Eyes.Anchored = true
+L0126:     Eyes.CanCollide = false
+L0127:     Eyes.CanTouch = false
+L0128:     Eyes.CanQuery = false
+L0129:     Eyes.CastShadow = false
+L0130:     Eyes.Transparency = 1
+L0131:     Eyes.Size = Vector3.new(0.1, 0.1, 0.1)
+L0132:     local tbl = {
+L0133:         part = Eyes,
+L0134:         eye = {}
+L0135:     }
+L0136:     for i = 1, 2 do
+L0137:         local Attachment = Instance.new("Attachment")
+L0138:         Attachment.Parent = Eyes
+L0139:         local Eye = Instance.new("BillboardGui")
+L0140:         Eye.Adornee = Attachment
+L0141:         Eye.LightInfluence = 0
+L0142:         Eye.AlwaysOnTop = false
+L0143:         Eye.MaxDistance = 140
+L0144:         Eye.ResetOnSpawn = false
+L0145:         Eye.ClipsDescendants = false
+L0146:         Eye.Name = "Eye"
+L0147:         local ImageLabel = Instance.new("ImageLabel")
+L0148:         local vector2 = Vector2.new(0.5, 0.5)
+L0149:         local position = UDim2.fromScale(0.5, 0.5)
+L0150:         local size = UDim2.fromScale(1, 1)
+L0151: 
+L0152:         ImageLabel.BackgroundTransparency = 1
+L0153:         ImageLabel.Image = "rbxasset://textures/particles/smoke_main.dds"
+L0154:         ImageLabel.AnchorPoint = vector2
+L0155:         ImageLabel.Position = position
+L0156:         ImageLabel.Size = size
+L0157:         ImageLabel.ZIndex = 1
+L0158:         ImageLabel.Parent = Eye
+L0159:         local Frame = round(Eye, 0.4, Color3.new(1, 1, 1), 2)
+L0160: 
+L0161:         Eye.Parent = Eyes
+L0162:         tbl.eye[i] = {
+L0163:             at = Attachment,
+L0164:             gui = Eye,
+L0165:             glow = ImageLabel,
+L0166:             core = Frame
+L0167:         }
+L0168:     end
+L0169:     Eyes.Destroying:Connect(function()
+L0170:         tbl.dead = true
+L0171:     end)
+L0172:     return tbl
+L0173: end
+L0174: 
+L0175: local function take()
+L0176:     while #tbl > 0 do
+L0177:         local v1 = table.remove(tbl)
+L0178:         if not v1.dead then return v1 end
+L0179:     end
+L0180: 
+L0181:     return make()
+L0182: end
+L0183: 
+L0184: function module.drop(object)
+L0185:     local lights = object.lights
+L0186:     if not lights then return end
+L0187:     object.lights = nil
+L0188: 
+L0189:     module.on = module.on - 1
+L0190:     if lights.dead then return end
+L0191:     lights.part.Parent = nil
+L0192:     lights.k = nil
+L0193:     table.insert(tbl, lights)
+L0194: end
+L0195: 
+L0196: local function place(object)
+L0197:     if object.eyeAt ~= nil then
+L0198:         return object.eyeAt
+L0199:     end
+L0200:     local v2 = v1[object.id]
+L0201: 
+L0202:     object.eyeAt = v2 and {
+L0203:         l = new(v2[1], v2[2], v2[3]),
+L0204:         r = new(v2[4], v2[5], v2[6]),
+L0205:         w = v2[7],
+L0206:         sure = v2[8]
+L0207:     } or false
+L0208:     return object.eyeAt
+L0209: end
+L0210: 
+L0211: local function light(object, param2, param3)
+L0212:     local body = object.body
+L0213:     local v1 = place(object)
+L0214:     local rig = body.rig
+L0215:     local head
+L0216:     if v1 then
+L0217:         head = rig.index.head
+L0218:     else
+L0219:         head = v1
+L0220:     end
+L0221:     if v1 and head and not (param2 <= 0.02) and not body.away and not body.gone and not body.costume and Stage.folder then
+L0222:         local lights = object.lights
+L0223:         if not lights or lights.dead then
+L0224:             if module.on >= module.most then return end
+L0225:             lights = take()
+L0226:             object.lights = lights
+L0227: 
+L0228:             module.on = module.on + 1
+L0229:             local v2
+L0230:             if object.role == "double" or object.w.double then
+L0231:                 v2 = v3
+L0232:             else
+L0233:                 v2 = tbl_2[1 + (object.e and floor(object.e.seed or 1) or 1) % #tbl_2]
+L0234:             end
+L0235:             for _, value in ipairs(lights.eye) do
+L0236:                 local glow = value.glow
+L0237:                 local core = value.core
+L0238:                 local lerp = v2:Lerp(Color3.new(1, 1, 1), 0.45)
+L0239: 
+L0240:                 glow.ImageColor3 = v2
+L0241: 
+L0242:                 core.BackgroundColor3 = lerp
+L0243:             end
+L0244:         end
+L0245:         local v2 = body.grown or 1
+L0246:         local v4 = rig:_world(head)
+L0247:         local total = Stage.cf * new_2(0, body.up or 0, 0) * object.p.cf * (v4.Rotation + v4.Position * v2)
+L0248:         local actor = object.actor
+L0249:         if actor then
+L0250:             actor = object.actor.hide
+L0251:         end
+L0252:         if actor and not object.inside then
+L0253:             local X = object.p.cf.Position.X
+L0254:             local v5 = front(object, actor)
+L0255:             local v6 = abs(X) - v5 + 0.45
+L0256:             if object.black and v6 > 0 then
+L0257:                 local cf = Stage.cf
+L0258:                 if X > 0 then
+L0259:                     v6 = -v6
+L0260:                 end
+L0261:                 total = total + cf:VectorToWorldSpace((new(v6, 0, 0)))
+L0262:             end
+L0263:         end
+L0264:         lights.part.CFrame = total
+L0265:         if lights.part.Parent ~= Stage.folder then
+L0266:             lights.part.Parent = Stage.folder
+L0267:         end
+L0268:         local Magnitude = (Stage.cf:PointToObjectSpace(total.Position) - View.eye).Magnitude
+L0269:         local v5 = clamp((Magnitude - 16) / 34, 0, 1)
+L0270:         local v6 = max(v1.w * 0.62, 0.0046 * Magnitude) * v2
+L0271:         local v7 = v5 * 0.3 + 1
+L0272:         local v8 = (v1.l + v1.r) * 0.5
+L0273:         for key, value in ipairs(lights.eye) do
+L0274:             local v9
+L0275:             if key == 1 then
+L0276:                 v9 = v1.l
+L0277:             else
+L0278:                 v9 = v1.r
+L0279:             end
+L0280:             local position = (v8 + (v9 - v8) * v7 + Vector3.new(0, 0, 0.07)) * v2
+L0281:             if value.pos ~= position then
+L0282:                 value.pos = position
+L0283:                 value.at.Position = position
+L0284:             end
+L0285:             local v10 = v6 * 2 / 0.4
+L0286:             if not value.s or abs(value.s - v10) > 0.02 then
+L0287:                 value.s = v10
+L0288:                 value.gui.Size = UDim2.new(v10, 3, v10, 3)
+L0289:             end
+L0290:             local v11 = max(0.06, param3)
+L0291:             if value.y ~= v11 then
+L0292:                 value.y = v11
+L0293:                 value.core.Size = UDim2.fromScale(0.4, v11 * 0.4)
+L0294:             end
+L0295:             if value.k ~= param2 then
+L0296:                 value.k = param2
+L0297:                 local glow = value.glow
+L0298:                 local core = value.core
+L0299:                 local v12 = 1 - 0.62 * param2 * (v11 * 0.6 + 0.4)
+L0300:                 local v13 = 1 - param2
+L0301: 
+L0302:                 glow.ImageTransparency = v12
+L0303: 
+L0304:                 core.BackgroundTransparency = v13
+L0305:             end
+L0306:         end
+L0307:     else
+L0308:         module.drop(object)
+L0309:     end
+L0310: end
+L0311: 
+L0312: module.light = light
+L0313: 
+L0314: local function blink(object, param2)
+L0315:     local v1 = object.e and object.e.seed or 1
+L0316:     local v2 = (param2 + v1 * 0.37) % (2.3 + v1 % 5 * 0.3)
+L0317:     return not (v2 < 0.13) and 1 or abs(v2 - 0.065) / 0.065
+L0318: end
+L0319: 
+L0320: local function falseLight(object, param2, param3)
+L0321:     local v1 = object.S and object.S.msg and object.S.msg.chapter or 1
+L0322:     local v2 = v1 == 99 and 5 or v1
+L0323:     local e = object.e
+L0324:     if v2 <= 3 then
+L0325:         return 0.95
+L0326:     end
+L0327:     local v3 = (param2 - e.go) % (v2 <= 6 and 1.5 or 2.4)
+L0328:     local v4
+L0329:     if v3 < 0.5 then
+L0330:         local v5 = clamp(v3 / 0.1, 0, 1)
+L0331:         local v6 = v5 * v5 * (3 - 2 * v5)
+L0332:         local v7 = clamp((0.5 - v3) / 0.16, 0, 1)
+L0333:         v4 = v6 * (v7 * v7 * (3 - 2 * v7))
+L0334:     else
+L0335:         v4 = 0
+L0336:     end
+L0337:     return (max(v4, 0.9 * (1 - param3)))
+L0338: end
+L0339: 
+L0340: function module.come(object, param2, param3, param4)
+L0341:     local body = object.body
+L0342:     local e = object.e
+L0343:     if object.comes then
+L0344:         local v1, v2
+L0345:         if object.inside or object.plan or object.left or object.S and (object.S.shut or object.S.sliding) then
+L0346:             object.late = min(1, (object.late or 0) + param4 * 3)
+L0347:             local v3, v4 = module.dusk(object, param2)
+L0348:             v1 = max(v3, object.late)
+L0349:             v2 = max(v4, object.late)
+L0350:             if object.late >= 1 then
+L0351:                 object.comes = nil
+L0352:                 v2 = 1
+L0353:                 v1 = 1
+L0354:             end
+L0355:         else
+L0356:             v1, v2 = module.dusk(object, param2)
+L0357:             if v1 >= 1 and v2 >= 1 then
+L0358:                 object.comes = nil
+L0359:             end
+L0360:         end
+L0361:         object.light = v2 * v1
+L0362:         body:veil(v1)
+L0363:         body:dusk(v2 ^ 1.25)
+L0364:     elseif object.light ~= 1 then
+L0365:         object.light = 1
+L0366:         body:veil(1)
+L0367:         body:dusk(1)
+L0368:     end
+L0369:     local v1 = 0
+L0370:     if (object.monster or object.role == "double") and not (object.inside or object.plan or object.left or object.film or body.away or object.S and object.S.shut) then
+L0371:         local actor = object.actor
+L0372:         if actor then
+L0373:             actor = object.actor.hide
+L0374:         end
+L0375:         local v2
+L0376:         if actor then
+L0377:             v2 = front(object, actor) and object.open and actor.show - 1.15 or actor.show - 0.04
+L0378:         elseif object.watch and e.dark and e.dark[1] then
+L0379:             v2 = e.dark[1][1] + 0.1
+L0380:         else
+L0381:             v2 = e.go - (object.monster and 1.05 or -0.1)
+L0382:         end
+L0383:         if v2 <= param2 then
+L0384:             local v3 = place(object)
+L0385:             local v4 = object.light or 1
+L0386:             if object.monster then
+L0387:                 local v5 = clamp((v4 - 0.3) / 0.5, 0, 1)
+L0388:                 v1 = 1 - v5 * v5 * (3 - 2 * v5)
+L0389:             elseif v3 then
+L0390:                 v1 = falseLight(object, param2, v4)
+L0391:             end
+L0392:             v1 = v1 * clamp((param2 - v2) / 0.16, 0, 1)
+L0393:         end
+L0394:     end
+L0395:     if v1 > 0.02 then
+L0396:         local v2 = object.e and object.e.seed or 1
+L0397:         local v3 = (param2 + v2 * 0.37) % (2.3 + v2 % 5 * 0.3)
+L0398:         light(object, v1, not (v3 < 0.13) and 1 or abs(v3 - 0.065) / 0.065)
+L0399:     elseif object.lights then
+L0400:         module.drop(object)
+L0401:     end
+L0402: end
+L0403: 
+L0404: function module.among(param1, param2)
+L0405:     if param1 <= 0 then
+L0406:         return 0
+L0407:     end
+L0408:     if param2 <= 3 then
+L0409:         local v1 = clamp(param1 / 0.5, 0, 1)
+L0410:         return 0.95 * (v1 * v1 * (3 - 2 * v1))
+L0411:     end
+L0412:     local v1 = (param2 <= 6 or param2 == 99) and 1.7 or 2.6
+L0413:     local v2 = (param1 - 0.6) % v1
+L0414:     if not (param1 > 0.6 and v2 < 0.55) then
+L0415:         return 0
+L0416:     end
+L0417:     local v3 = clamp(v2 / 0.1, 0, 1)
+L0418:     local v4 = v3 * v3 * (3 - 2 * v3)
+L0419:     local v5 = clamp((0.55 - v2) / 0.18, 0, 1)
+L0420:     return v4 * (v5 * v5 * (3 - 2 * v5))
+L0421: end
+L0422: 
+L0423: function module.shine(object, param2, param3)
+L0424:     if param2 > 0.02 then
+L0425:         if not param3 then
+L0426:             local v1 = Stage.now() % 1000
+L0427:             local v2 = object.e and object.e.seed or 1
+L0428:             local v3 = (v1 + v2 * 0.37) % (2.3 + v2 % 5 * 0.3)
+L0429:             param3 = not (v3 < 0.13) and 1 or abs(v3 - 0.065) / 0.065
+L0430:         end
+L0431:         light(object, param2, param3)
+L0432:     elseif object.lights then
+L0433:         module.drop(object)
+L0434:     end
+L0435: end
+L0436: 
+L0437: return module
+
+=== CLIENT Faces ===
+[LINES 1..900 of 1488]
+L0001: local module = {}
+L0002: 
+L0003: local function asset(param1)
+L0004:     return string.format("rbxassetid://%.0f", param1)
+L0005: end
+L0006: 
+L0007: local tbl = {
+L0008:     80968341033962,
+L0009:     137406789823734,
+L0010:     134629012228136,
+L0011:     111614871532957,
+L0012:     80845979756159,
+L0013:     80671510971925
+L0014: }
+L0015: local tbl_2 = {
+L0016:     H09 = {
+L0017:         104157670892005,
+L0018:         24,
+L0019:         29,
+L0020:         216,
+L0021:         216
+L0022:     },
+L0023:     H90 = {
+L0024:         70761922768671,
+L0025:         10,
+L0026:         20,
+L0027:         214,
+L0028:         214
+L0029:     },
+L0030:     H91 = {
+L0031:         98432291905597,
+L0032:         1,
+L0033:         20,
+L0034:         211,
+L0035:         211
+L0036:     },
+L0037:     H92 = {
+L0038:         87142252516797,
+L0039:         1,
+L0040:         15,
+L0041:         184,
+L0042:         184
+L0043:     },
+L0044:     H93 = {
+L0045:         96375468333011,
+L0046:         14,
+L0047:         16,
+L0048:         196,
+L0049:         196
+L0050:     },
+L0051:     H94 = {
+L0052:         106335313123022,
+L0053:         29,
+L0054:         17,
+L0055:         200,
+L0056:         200
+L0057:     },
+L0058:     H95 = {
+L0059:         135627534979710,
+L0060:         11,
+L0061:         11,
+L0062:         185,
+L0063:         185
+L0064:     },
+L0065:     H96 = {
+L0066:         113495257498212,
+L0067:         24,
+L0068:         28,
+L0069:         154,
+L0070:         154
+L0071:     },
+L0072:     H97 = {
+L0073:         123685177081517,
+L0074:         13,
+L0075:         14,
+L0076:         180,
+L0077:         180
+L0078:     },
+L0079:     H98 = {
+L0080:         95082964364616,
+L0081:         46,
+L0082:         11,
+L0083:         161,
+L0084:         161
+L0085:     },
+L0086:     H99 = {
+L0087:         87150574062005,
+L0088:         57,
+L0089:         7,
+L0090:         149,
+L0091:         149
+L0092:     },
+L0093:     H53 = {
+L0094:         89401319106167,
+L0095:         21,
+L0096:         19,
+L0097:         203,
+L0098:         203
+L0099:     },
+L0100:     H54 = {
+L0101:         117857546972325,
+L0102:         50,
+L0103:         20,
+L0104:         151,
+L0105:         151
+L0106:     },
+L0107:     H55 = {
+L0108:         103434332325739,
+L0109:         29,
+L0110:         17,
+L0111:         197,
+L0112:         197
+L0113:     },
+L0114:     H56 = {
+L0115:         122659153151140,
+L0116:         3,
+L0117:         17,
+L0118:         221,
+L0119:         221
+L0120:     },
+L0121:     H57 = {
+L0122:         138984488020765,
+L0123:         38,
+L0124:         20,
+L0125:         184,
+L0126:         184
+L0127:     },
+L0128:     H58 = {
+L0129:         90758794012576,
+L0130:         38,
+L0131:         10,
+L0132:         178,
+L0133:         178
+L0134:     },
+L0135:     H59 = {
+L0136:         135368297176579,
+L0137:         44,
+L0138:         22,
+L0139:         156,
+L0140:         156
+L0141:     },
+L0142:     H60 = {
+L0143:         113232472586852,
+L0144:         1,
+L0145:         24,
+L0146:         191,
+L0147:         191
+L0148:     },
+L0149:     H61 = {
+L0150:         118845812304638,
+L0151:         43,
+L0152:         22,
+L0153:         143,
+L0154:         143
+L0155:     },
+L0156:     H62 = {
+L0157:         115922520187907,
+L0158:         38,
+L0159:         19,
+L0160:         185,
+L0161:         185
+L0162:     },
+L0163:     H63 = {
+L0164:         71718811433317,
+L0165:         25,
+L0166:         10,
+L0167:         148,
+L0168:         148
+L0169:     },
+L0170:     H64 = {
+L0171:         130170500886374,
+L0172:         45,
+L0173:         13,
+L0174:         153,
+L0175:         153
+L0176:     },
+L0177:     H65 = {
+L0178:         138727721681802,
+L0179:         46,
+L0180:         29,
+L0181:         177,
+L0182:         177
+L0183:     },
+L0184:     H66 = {
+L0185:         130590736313482,
+L0186:         34,
+L0187:         43,
+L0188:         183,
+L0189:         183
+L0190:     },
+L0191:     H67 = {
+L0192:         135957963368527,
+L0193:         51,
+L0194:         18,
+L0195:         145,
+L0196:         145
+L0197:     },
+L0198:     H68 = {
+L0199:         83880305182683,
+L0200:         26,
+L0201:         16,
+L0202:         166,
+L0203:         166
+L0204:     },
+L0205:     H69 = {
+L0206:         106575966010756,
+L0207:         1,
+L0208:         26,
+L0209:         214,
+L0210:         214
+L0211:     },
+L0212:     H84 = {
+L0213:         122903674713688,
+L0214:         1,
+L0215:         8,
+L0216:         211,
+L0217:         211
+L0218:     },
+L0219:     H85 = {
+L0220:         110949724818344,
+L0221:         21,
+L0222:         20,
+L0223:         218,
+L0224:         218
+L0225:     },
+L0226:     H86 = {
+L0227:         123706862438272,
+L0228:         54,
+L0229:         14,
+L0230:         164,
+L0231:         164
+L0232:     },
+L0233:     H87 = {
+L0234:         123533393332113,
+L0235:         19,
+L0236:         16,
+L0237:         202,
+L0238:         202
+L0239:     },
+L0240:     H88 = {
+L0241:         123785430336391,
+L0242:         24,
+L0243:         23,
+L0244:         187,
+L0245:         187
+L0246:     },
+L0247:     H89 = {
+L0248:         73865791625348,
+L0249:         54,
+L0250:         67,
+L0251:         160,
+L0252:         160
+L0253:     },
+L0254:     H00 = {
+L0255:         123130856602580,
+L0256:         38,
+L0257:         14,
+L0258:         172,
+L0259:         172
+L0260:     },
+L0261:     H39 = {
+L0262:         113163160700259,
+L0263:         38,
+L0264:         21,
+L0265:         143,
+L0266:         143
+L0267:     },
+L0268:     H29 = {
+L0269:         76757312578633,
+L0270:         1,
+L0271:         18,
+L0272:         172,
+L0273:         172
+L0274:     }
+L0275: }
+L0276: local tbl_3 = {
+L0277:     H00 = {
+L0278:         123130856602580,
+L0279:         1,
+L0280:         1,
+L0281:         250,
+L0282:         390
+L0283:     },
+L0284:     H01 = {
+L0285:         135326248327471,
+L0286:         17,
+L0287:         4,
+L0288:         94,
+L0289:         196
+L0290:     },
+L0291:     H02 = {
+L0292:         86175772044793,
+L0293:         7,
+L0294:         8,
+L0295:         241,
+L0296:         496
+L0297:     },
+L0298:     H03 = {
+L0299:         132681728566420,
+L0300:         13,
+L0301:         10,
+L0302:         230,
+L0303:         492
+L0304:     },
+L0305:     H04 = {
+L0306:         125840669812098,
+L0307:         27,
+L0308:         6,
+L0309:         201,
+L0310:         499
+L0311:     },
+L0312:     H05 = {
+L0313:         134349335578991,
+L0314:         18,
+L0315:         9,
+L0316:         219,
+L0317:         494
+L0318:     },
+L0319:     H06 = {
+L0320:         137456887573146,
+L0321:         9,
+L0322:         4,
+L0323:         238,
+L0324:         504
+L0325:     },
+L0326:     H08 = {
+L0327:         109887241606552,
+L0328:         3,
+L0329:         23,
+L0330:         250,
+L0331:         466
+L0332:     },
+L0333:     H09 = {
+L0334:         104157670892005,
+L0335:         13,
+L0336:         8,
+L0337:         230,
+L0338:         495
+L0339:     },
+L0340:     H10 = {
+L0341:         91979667287316,
+L0342:         33,
+L0343:         19,
+L0344:         189,
+L0345:         473
+L0346:     },
+L0347:     H11 = {
+L0348:         106542891541769,
+L0349:         32,
+L0350:         3,
+L0351:         192,
+L0352:         506
+L0353:     },
+L0354:     H12 = {
+L0355:         84617471717055,
+L0356:         4,
+L0357:         8,
+L0358:         247,
+L0359:         496
+L0360:     },
+L0361:     H13 = {
+L0362:         102964595237627,
+L0363:         25,
+L0364:         12,
+L0365:         206,
+L0366:         488
+L0367:     },
+L0368:     H14 = {
+L0369:         114434989533053,
+L0370:         3,
+L0371:         22,
+L0372:         250,
+L0373:         468
+L0374:     },
+L0375:     H15 = {
+L0376:         101790725925366,
+L0377:         3,
+L0378:         12,
+L0379:         250,
+L0380:         488
+L0381:     },
+L0382:     H16 = {
+L0383:         79711596902483,
+L0384:         3,
+L0385:         18,
+L0386:         250,
+L0387:         475
+L0388:     },
+L0389:     H17 = {
+L0390:         137111030896705,
+L0391:         3,
+L0392:         38,
+L0393:         250,
+L0394:         436
+L0395:     },
+L0396:     H19 = {
+L0397:         133567589868158,
+L0398:         21,
+L0399:         10,
+L0400:         213,
+L0401:         491
+L0402:     },
+L0403:     H20 = {
+L0404:         80587720516074,
+L0405:         10,
+L0406:         7,
+L0407:         235,
+L0408:         497
+L0409:     },
+L0410:     H25 = {
+L0411:         107402467457296,
+L0412:         7,
+L0413:         8,
+L0414:         241,
+L0415:         496
+L0416:     },
+L0417:     H29 = {
+L0418:         76757312578633,
+L0419:         1,
+L0420:         1,
+L0421:         172,
+L0422:         506
+L0423:     },
+L0424:     H32 = {
+L0425:         121125391430093,
+L0426:         3,
+L0427:         49,
+L0428:         250,
+L0429:         413
+L0430:     },
+L0431:     H34 = {
+L0432:         124461334701454,
+L0433:         3,
+L0434:         12,
+L0435:         250,
+L0436:         488
+L0437:     },
+L0438:     H37 = {
+L0439:         132165648081521,
+L0440:         3,
+L0441:         30,
+L0442:         250,
+L0443:         451
+L0444:     },
+L0445:     H39 = {
+L0446:         113163160700259,
+L0447:         1,
+L0448:         1,
+L0449:         278,
+L0450:         335
+L0451:     },
+L0452:     H43 = {
+L0453:         115633054946388,
+L0454:         11,
+L0455:         8,
+L0456:         233,
+L0457:         496
+L0458:     },
+L0459:     H45 = {
+L0460:         130895540985481,
+L0461:         28,
+L0462:         6,
+L0463:         200,
+L0464:         500
+L0465:     },
+L0466:     H51 = {
+L0467:         125324556324174,
+L0468:         10,
+L0469:         7,
+L0470:         235,
+L0471:         497
+L0472:     },
+L0473:     H53 = {
+L0474:         89401319106167,
+L0475:         1,
+L0476:         1,
+L0477:         235,
+L0478:         464
+L0479:     },
+L0480:     H54 = {
+L0481:         117857546972325,
+L0482:         1,
+L0483:         1,
+L0484:         250,
+L0485:         358
+L0486:     },
+L0487:     H55 = {
+L0488:         103434332325739,
+L0489:         1,
+L0490:         1,
+L0491:         250,
+L0492:         449
+L0493:     },
+L0494:     H56 = {
+L0495:         122659153151140,
+L0496:         1,
+L0497:         1,
+L0498:         224,
+L0499:         501
+L0500:     },
+L0501:     H57 = {
+L0502:         138984488020765,
+L0503:         1,
+L0504:         1,
+L0505:         250,
+L0506:         422
+L0507:     },
+L0508:     H58 = {
+L0509:         90758794012576,
+L0510:         1,
+L0511:         1,
+L0512:         250,
+L0513:         401
+L0514:     },
+L0515:     H59 = {
+L0516:         135368297176579,
+L0517:         1,
+L0518:         1,
+L0519:         250,
+L0520:         365
+L0521:     },
+L0522:     H60 = {
+L0523:         113232472586852,
+L0524:         1,
+L0525:         1,
+L0526:         191,
+L0527:         482
+L0528:     },
+L0529:     H61 = {
+L0530:         118845812304638,
+L0531:         1,
+L0532:         1,
+L0533:         281,
+L0534:         335
+L0535:     },
+L0536:     H62 = {
+L0537:         115922520187907,
+L0538:         1,
+L0539:         1,
+L0540:         250,
+L0541:         425
+L0542:     },
+L0543:     H63 = {
+L0544:         71718811433317,
+L0545:         1,
+L0546:         1,
+L0547:         269,
+L0548:         335
+L0549:     },
+L0550:     H64 = {
+L0551:         130170500886374,
+L0552:         1,
+L0553:         1,
+L0554:         250,
+L0555:         358
+L0556:     },
+L0557:     H65 = {
+L0558:         138727721681802,
+L0559:         1,
+L0560:         1,
+L0561:         250,
+L0562:         417
+L0563:     },
+L0564:     H66 = {
+L0565:         130590736313482,
+L0566:         1,
+L0567:         1,
+L0568:         250,
+L0569:         444
+L0570:     },
+L0571:     H67 = {
+L0572:         135957963368527,
+L0573:         1,
+L0574:         1,
+L0575:         249,
+L0576:         336
+L0577:     },
+L0578:     H68 = {
+L0579:         83880305182683,
+L0580:         1,
+L0581:         1,
+L0582:         250,
+L0583:         381
+L0584:     },
+L0585:     H69 = {
+L0586:         106575966010756,
+L0587:         1,
+L0588:         1,
+L0589:         235,
+L0590:         495
+L0591:     },
+L0592:     H70 = {
+L0593:         114485865648300,
+L0594:         5,
+L0595:         4,
+L0596:         118,
+L0597:         196
+L0598:     },
+L0599:     H71 = {
+L0600:         102559976145209,
+L0601:         18,
+L0602:         4,
+L0603:         92,
+L0604:         196
+L0605:     },
+L0606:     H72 = {
+L0607:         72049974180474,
+L0608:         2,
+L0609:         30,
+L0610:         124,
+L0611:         170
+L0612:     },
+L0613:     H73 = {
+L0614:         115557006789601,
+L0615:         2,
+L0616:         20,
+L0617:         124,
+L0618:         180
+L0619:     },
+L0620:     H74 = {
+L0621:         93125098607759,
+L0622:         2,
+L0623:         18,
+L0624:         124,
+L0625:         182
+L0626:     },
+L0627:     H75 = {
+L0628:         120383240502852,
+L0629:         3,
+L0630:         4,
+L0631:         122,
+L0632:         196
+L0633:     },
+L0634:     H76 = {
+L0635:         123118131874069,
+L0636:         11,
+L0637:         4,
+L0638:         106,
+L0639:         196
+L0640:     },
+L0641:     H77 = {
+L0642:         84469727763894,
+L0643:         16,
+L0644:         4,
+L0645:         96,
+L0646:         196
+L0647:     },
+L0648:     H78 = {
+L0649:         121087392323008,
+L0650:         9,
+L0651:         4,
+L0652:         110,
+L0653:         196
+L0654:     },
+L0655:     H79 = {
+L0656:         107669208506610,
+L0657:         10,
+L0658:         4,
+L0659:         108,
+L0660:         196
+L0661:     },
+L0662:     H80 = {
+L0663:         110167564796397,
+L0664:         14,
+L0665:         4,
+L0666:         100,
+L0667:         196
+L0668:     },
+L0669:     H81 = {
+L0670:         130039921080616,
+L0671:         11,
+L0672:         4,
+L0673:         106,
+L0674:         196
+L0675:     },
+L0676:     H82 = {
+L0677:         115142816393682,
+L0678:         3,
+L0679:         13,
+L0680:         250,
+L0681:         486
+L0682:     },
+L0683:     H84 = {
+L0684:         122903674713688,
+L0685:         1,
+L0686:         1,
+L0687:         211,
+L0688:         506
+L0689:     },
+L0690:     H85 = {
+L0691:         110949724818344,
+L0692:         1,
+L0693:         1,
+L0694:         239,
+L0695:         498
+L0696:     },
+L0697:     H86 = {
+L0698:         123706862438272,
+L0699:         1,
+L0700:         1,
+L0701:         250,
+L0702:         373
+L0703:     },
+L0704:     H87 = {
+L0705:         123533393332113,
+L0706:         1,
+L0707:         1,
+L0708:         233,
+L0709:         460
+L0710:     },
+L0711:     H88 = {
+L0712:         123785430336391,
+L0713:         1,
+L0714:         1,
+L0715:         234,
+L0716:         434
+L0717:     },
+L0718:     H89 = {
+L0719:         73865791625348,
+L0720:         1,
+L0721:         1,
+L0722:         250,
+L0723:         373
+L0724:     },
+L0725:     H90 = {
+L0726:         70761922768671,
+L0727:         1,
+L0728:         1,
+L0729:         227,
+L0730:         490
+L0731:     },
+L0732:     H91 = {
+L0733:         98432291905597,
+L0734:         1,
+L0735:         1,
+L0736:         211,
+L0737:         482
+L0738:     },
+L0739:     H92 = {
+L0740:         87142252516797,
+L0741:         1,
+L0742:         1,
+L0743:         184,
+L0744:         468
+L0745:     },
+L0746:     H93 = {
+L0747:         96375468333011,
+L0748:         1,
+L0749:         1,
+L0750:         250,
+L0751:         446
+L0752:     },
+L0753:     H94 = {
+L0754:         106335313123022,
+L0755:         1,
+L0756:         1,
+L0757:         250,
+L0758:         456
+L0759:     },
+L0760:     H95 = {
+L0761:         135627534979710,
+L0762:         1,
+L0763:         1,
+L0764:         202,
+L0765:         418
+L0766:     },
+L0767:     H96 = {
+L0768:         113495257498212,
+L0769:         1,
+L0770:         1,
+L0771:         250,
+L0772:         365
+L0773:     },
+L0774:     H97 = {
+L0775:         123685177081517,
+L0776:         1,
+L0777:         1,
+L0778:         250,
+L0779:         408
+L0780:     },
+L0781:     H98 = {
+L0782:         95082964364616,
+L0783:         1,
+L0784:         1,
+L0785:         250,
+L0786:         364
+L0787:     },
+L0788:     H99 = {
+L0789:         87150574062005,
+L0790:         1,
+L0791:         1,
+L0792:         266,
+L0793:         335
+L0794:     },
+L0795:     M01 = {
+L0796:         139337126473261,
+L0797:         3,
+L0798:         48,
+L0799:         250,
+L0800:         415
+L0801:     },
+L0802:     M04 = {
+L0803:         125336739919049,
+L0804:         43,
+L0805:         14,
+L0806:         169,
+L0807:         484
+L0808:     },
+L0809:     M05 = {
+L0810:         99431906752012,
+L0811:         3,
+L0812:         87,
+L0813:         250,
+L0814:         337
+L0815:     },
+L0816:     M06 = {
+L0817:         111486058846991,
+L0818:         3,
+L0819:         74,
+L0820:         250,
+L0821:         364
+L0822:     },
+L0823:     M07 = {
+L0824:         89105484919631,
+L0825:         30,
+L0826:         3,
+L0827:         280,
+L0828:         335
+L0829:     },
+L0830:     M10 = {
+L0831:         73902980241809,
+L0832:         45,
+L0833:         3,
+L0834:         250,
+L0835:         335
+L0836:     },
+L0837:     M13 = {
+L0838:         82362278764490,
+L0839:         68,
+L0840:         3,
+L0841:         376,
+L0842:         250
+L0843:     },
+L0844:     M16 = {
+L0845:         89128366907432,
+L0846:         3,
+L0847:         30,
+L0848:         335,
+L0849:         281
+L0850:     },
+L0851:     M18 = {
+L0852:         124861738231155,
+L0853:         3,
+L0854:         73,
+L0855:         250,
+L0856:         365
+L0857:     },
+L0858:     M20 = {
+L0859:         90288739413872,
+L0860:         23,
+L0861:         13,
+L0862:         209,
+L0863:         486
+L0864:     },
+L0865:     M24 = {
+L0866:         97314790605601,
+L0867:         18,
+L0868:         13,
+L0869:         220,
+L0870:         486
+L0871:     },
+L0872:     M25 = {
+L0873:         94249793712433,
+L0874:         75,
+L0875:         3,
+L0876:         362,
+L0877:         250
+L0878:     },
+L0879:     M34 = {
+L0880:         116081750454454,
+L0881:         17,
+L0882:         3,
+L0883:         307,
+L0884:         335
+L0885:     },
+L0886:     M37 = {
+L0887:         78241927734334,
+L0888:         3,
+L0889:         8,
+L0890:         250,
+L0891:         496
+L0892:     },
+L0893:     M38 = {
+L0894:         112361292241348,
+L0895:         3,
+L0896:         61,
+L0897:         250,
+L0898:         389
+L0899:     },
+L0900:     M52 = {
+
+=== CLIENT Meet ===
+[LINES 1..900 of 2267]
+L0001: local Players = game:GetService("Players")
+L0002: local Parent = script.Parent.Parent
+L0003: local Safe = require(script.Parent:WaitForChild("Safe"))
+L0004: local Stage = require(script.Parent:WaitForChild("Stage"))
+L0005: local Bodies = require(script.Parent:WaitForChild("Bodies"))
+L0006: local Avatar = require(script.Parent:WaitForChild("Avatar"))
+L0007: local Shaft = require(script.Parent:WaitForChild("Shaft"))
+L0008: local View = require(script.Parent:WaitForChild("View"))
+L0009: local Veil = require(script.Parent:WaitForChild("Veil"))
+L0010: local Riders = require(script.Parent:WaitForChild("Riders"))
+L0011: local Halls = require(script.Parent:WaitForChild("Halls"))
+L0012: local v1 = Safe.need(Parent:WaitForChild("scenes"):WaitForChild("lib"), "Kit3", 5)
+L0013: local Config = Stage.Config
+L0014: local LocalPlayer = Players.LocalPlayer
+L0015: local new = Vector3.new
+L0016: local new_2 = CFrame.new
+L0017: local Angles = CFrame.Angles
+L0018: local rad = math.rad
+L0019: local sin = math.sin
+L0020: local cos = math.cos
+L0021: local abs = math.abs
+L0022: local max = math.max
+L0023: local min = math.min
+L0024: local clamp = math.clamp
+L0025: local exp = math.exp
+L0026: local noise = math.noise
+L0027: local identity = CFrame.identity
+L0028: local v2 = Config.meet or {
+L0029:     seconds = 8.6,
+L0030:     land = 4.4,
+L0031:     sill = -6.2
+L0032: }
+L0033: local module = {
+L0034:     on = nil,
+L0035:     times = nil
+L0036: }
+L0037: local v3, v4, v5
+L0038: local tbl = {
+L0039:     brake = 0,
+L0040:     dark = 0.62,
+L0041:     light = 1.3,
+L0042:     still = 1.72,
+L0043:     turn = 4.3,
+L0044:     creep = 4.6,
+L0045:     grab = 5.72,
+L0046:     tear = 6.65,
+L0047:     gone = 7.25,
+L0048:     smack = 7.5,
+L0049:     open = { 1.78, 2.3 },
+L0050:     fall = { 2.3, 2.62 },
+L0051:     run = { 2.72, v2.land or 4.4 },
+L0052:     over = v2.seconds or 9.6,
+L0053:     shake = { 5.92, 6.6 }
+L0054: }
+L0055: 
+L0056: module.times = tbl
+L0057: local v6 = new_2(0, 0, -26) * Angles(0, 3.141592653589793, 0)
+L0058: 
+L0059: local function s(param1, param2, param3)
+L0060:     local v1 = clamp((param3 - param1) / (param2 - param1), 0, 1)
+L0061:     return v1 * v1 * (3 - v1 * 2)
+L0062: end
+L0063: 
+L0064: local function late(param1, param2, param3)
+L0065:     local v1 = clamp((param3 - param1) / (param2 - param1), 0, 1)
+L0066:     return v1 * v1 * v1
+L0067: end
+L0068: 
+L0069: local function early(param1, param2, param3)
+L0070:     local v1 = 1 - clamp((param3 - param1) / (param2 - param1), 0, 1)
+L0071:     return 1 - v1 * v1 * v1
+L0072: end
+L0073: 
+L0074: local function ring(param1, param2, param3, param4)
+L0075:     local v1 = param1 - param2
+L0076:     return v1 <= 0 and 0 or sin(6.283185307179586 * param3 * v1) * exp(-param4 * v1)
+L0077: end
+L0078: 
+L0079: local function bump(param1, param2, param3)
+L0080:     return (sin(3.141592653589793 * clamp((param3 - param1) / (param2 - param1), 0, 1)))
+L0081: end
+L0082: 
+L0083: local function once(object, key)
+L0084:     if object.done[key] then return false end
+L0085:     object.done[key] = true
+L0086:     return true
+L0087: end
+L0088: 
+L0089: local function hud(param1, ...)
+L0090:     if v4 then
+L0091:         Safe.func("Hud." .. param1, v4, param1, ...)
+L0092:     end
+L0093: end
+L0094: 
+L0095: local function comes(param1)
+L0096:     local v1 = tbl.light - 0.25
+L0097:     local still = tbl.still
+L0098:     local v2 = 1 - clamp((param1 - v1) / (still - v1), 0, 1)
+L0099:     local v3 = -13 * (1 - (1 - v2 * v2 * v2))
+L0100:     local v4 = param1 - tbl.still
+L0101:     return v3 + 0.16 * (v4 <= 0 and 0 or sin(31.41592653589793 * v4) * exp(-6 * v4))
+L0102: end
+L0103: 
+L0104: local tbl_2 = {
+L0105:     hand = function(param1)
+L0106:         local v1 = 0
+L0107:         local v2 = tbl.light - 0.25
+L0108:         local still = tbl.still
+L0109:         local v3 = 1 - clamp((param1 - v2) / (still - v2), 0, 1)
+L0110:         local v4 = -13 * (1 - (1 - v3 * v3 * v3))
+L0111:         local v5 = param1 - tbl.still
+L0112:         local v6 = v4 + 0.16 * (v5 <= 0 and 0 or sin(31.41592653589793 * v5) * exp(-6 * v5))
+L0113:         local v7 = 0
+L0114:         local v8 = 0
+L0115:         local total = 0
+L0116:         for i = 0, 3 do
+L0117:             local v9 = tbl.creep + i * 0.16
+L0118:             local v10 = v9 + 0.22
+L0119:             v6 = v6 - 0.1 * sin(3.141592653589793 * clamp((param1 - v9) / (v10 - v9), 0, 1))
+L0120:             local v11 = (i % 2 == 0 and 1 or -1) * 0.5
+L0121:             local v12 = v9 + 0.3
+L0122:             total = total + v11 * sin(3.141592653589793 * clamp((param1 - v9) / (v12 - v9), 0, 1))
+L0123:         end
+L0124:         local grab = tbl.grab
+L0125:         local v9 = tbl.grab + 0.1
+L0126:         local v10 = 1 - clamp((param1 - grab) / (v9 - grab), 0, 1)
+L0127:         local v11 = 0.85 * (1 - v10 * v10 * v10)
+L0128:         local v12 = tbl.grab + 0.1
+L0129:         local v13 = tbl.grab + 0.3
+L0130:         local v14 = clamp((param1 - v12) / (v13 - v12), 0, 1)
+L0131:         local v15 = v6 - v11 * (1 - 0.4 * (v14 * v14 * (3 - v14 * 2)))
+L0132:         local v16 = tbl.shake[1]
+L0133:         local v17 = tbl.shake[1] + 0.08
+L0134:         local v18 = clamp((param1 - v16) / (v17 - v16), 0, 1)
+L0135:         local v19 = v18 * v18 * (3 - v18 * 2)
+L0136:         local v20 = tbl.shake[2] - 0.05
+L0137:         local v21 = tbl.shake[2] + 0.05
+L0138:         local v22 = clamp((param1 - v20) / (v21 - v20), 0, 1)
+L0139:         local v23 = v19 * (1 - v22 * v22 * (3 - v22 * 2))
+L0140:         local v24 = v1 + 1.15 * v23 * sin((param1 - tbl.shake[1]) * 2 * 3.141592653589793 * 3.1)
+L0141:         local v25 = total + 6.5 * v23 * sin((param1 - tbl.shake[1]) * 2 * 3.141592653589793 * 3.1 + 0.6)
+L0142:         local v26 = v15 + 0.5 * v23 * abs((sin((param1 - tbl.shake[1]) * 2 * 3.141592653589793 * 3.1)))
+L0143:         local tear = tbl.tear
+L0144:         local gone = tbl.gone
+L0145:         local v27 = clamp((param1 - tear) / (gone - tear), 0, 1)
+L0146:         local v28 = v27 * v27 * v27
+L0147:         local v29 = v26 + 46 * v28
+L0148:         local v30 = v24 + 7 * v28
+L0149:         local v31 = v25 - 24 * v28
+L0150:         local v32 = v8 + 14 * v28
+L0151:         return new_2(v30, v29, v7 - 5 * v28) * Angles(rad(v32), 0, (rad(v31)))
+L0152:     end
+L0153: }
+L0154: local tbl_3 = {
+L0155:     out = 5,
+L0156:     smack = 7.42,
+L0157:     a = { 5.5, 6.05 },
+L0158:     b = { 6.45, 7 }
+L0159: }
+L0160: 
+L0161: function tbl_2.twin(param1)
+L0162:     if tbl_3.b[2] + 0.06 < param1 then
+L0163:         return new_2(0, -260, 0)
+L0164:     end
+L0165:     local v1 = tbl.light - 0.25
+L0166:     local still = tbl.still
+L0167:     local v2 = 1 - clamp((param1 - v1) / (still - v1), 0, 1)
+L0168:     local v3 = -13 * (1 - (1 - v2 * v2 * v2))
+L0169:     local v4 = param1 - tbl.still
+L0170:     local v5 = v3 + 0.16 * (v4 <= 0 and 0 or sin(31.41592653589793 * v4) * exp(-6 * v4))
+L0171:     local v6 = param1 - tbl_3.a[1]
+L0172:     local v7 = new_2(0, v5 + 0.05 * (v6 <= 0 and 0 or sin(25.132741228718345 * v6) * exp(-5 * v6)), 0)
+L0173:     local v8 = param1 - tbl_3.out
+L0174:     return v7 * Angles(0, 0, (rad(0.5 * (v8 <= 0 and 0 or sin(10.053096491487338 * v8) * exp(-2 * v8)))))
+L0175: end
+L0176: 
+L0177: function tbl_2.ropes(param1)
+L0178:     local v1 = tbl.light - 0.25
+L0179:     local still = tbl.still
+L0180:     local v2 = 1 - clamp((param1 - v1) / (still - v1), 0, 1)
+L0181:     local v3 = -13 * (1 - (1 - v2 * v2 * v2))
+L0182:     local v4 = param1 - tbl.still
+L0183:     local v5 = v3 + 0.16 * (v4 <= 0 and 0 or sin(31.41592653589793 * v4) * exp(-6 * v4))
+L0184:     local total = 0
+L0185:     local v6 = 1 - clamp((param1 - 3.5) / 0.08999999999999986, 0, 1)
+L0186:     local v7 = 0.38 * (1 - v6 * v6 * v6)
+L0187:     local v8 = 1 - clamp((param1 - 5.02) / 0.1200000000000001, 0, 1)
+L0188:     local v9 = v7 + 1.25 * (1 - v8 * v8 * v8)
+L0189:     local v10 = param1 - 3.5
+L0190:     local v11 = v9 - 0.25 * (v10 <= 0 and 0 or sin(20.106192982974676 * v10) * exp(-4 * v10))
+L0191:     local v12 = param1 - 5.02
+L0192:     local v13 = v5 - (v11 - 0.3 * (v12 <= 0 and 0 or sin(16.336281798666924 * v12) * exp(-3 * v12)))
+L0193:     local v14 = 1 - clamp((param1 - 3.5) / 0.16000000000000014, 0, 1)
+L0194:     local v15 = 2.6 * (1 - v14 * v14 * v14)
+L0195:     local v16 = 1 - clamp((param1 - 5.02) / 0.21999999999999975, 0, 1)
+L0196:     local v17 = v15 - 10.5 * (1 - v16 * v16 * v16)
+L0197:     local v18 = param1 - 3.5
+L0198:     local v19 = v17 + 1.6 * (v18 <= 0 and 0 or sin(9.42477796076938 * v18) * exp(-2 * v18))
+L0199:     local v20 = param1 - 5.02
+L0200:     local v21 = 0 + (v19 + 3.6 * (v20 <= 0 and 0 or sin(6.911503837897546 * v20) * exp(-1.3 * v20)))
+L0201:     local v22 = param1 - 5.02
+L0202:     local v23 = 0 + 0.4 * (v22 <= 0 and 0 or sin(6.911503837897546 * v22) * exp(-1.3 * v22))
+L0203:     if param1 > 6.45 then
+L0204:         local v24 = param1 - 6.45
+L0205:         v13 = v13 - 52 * v24 * v24
+L0206:         v21 = v21 - 26 * v24 * v24
+L0207:         total = total + 18 * v24 * v24
+L0208:     end
+L0209:     return new_2(v23, v13, 0) * Angles(rad(total), 0, (rad(v21)))
+L0210: end
+L0211: 
+L0212: module.moves = tbl_2
+L0213: 
+L0214: local function way(param1)
+L0215:     local v1 = tbl.run[1]
+L0216:     local v3 = tbl.run[2]
+L0217:     local v4 = clamp((param1 - v1) / (v3 - v1), 0, 1)
+L0218:     local v5
+L0219:     if v4 < 0.16 then
+L0220:         v5 = v4 * v4 / 0.32 / 0.92
+L0221:     else
+L0222:         v5 = (v4 - 0.08) / 0.92
+L0223:     end
+L0224:     return -24 + (v2.sill + 26 - 2) * clamp(v5, 0, 1), v4
+L0225: end
+L0226: 
+L0227: local function part(object, name, size, color, param5, shape)
+L0228:     local Part = Instance.new("Part")
+L0229:     Part.Name = name
+L0230:     Part.Anchored = true
+L0231:     Part.CanCollide = false
+L0232:     Part.CanQuery = false
+L0233:     Part.CanTouch = false
+L0234:     Part.CastShadow = false
+L0235:     if shape then
+L0236:         Part.Shape = shape
+L0237:     end
+L0238:     local v1 = param5 or Enum.Material.Metal
+L0239: 
+L0240:     Part.Size = size
+L0241:     Part.Color = color
+L0242:     Part.Material = v1
+L0243:     local Smooth = Enum.SurfaceType.Smooth
+L0244:     local Smooth_2 = Enum.SurfaceType.Smooth
+L0245: 
+L0246:     Part.TopSurface = Smooth
+L0247:     Part.BottomSurface = Smooth_2
+L0248:     Part.Parent = object.model
+L0249:     return Part
+L0250: end
+L0251: 
+L0252: local function lamp(object, name, param3, color, range, brightness)
+L0253:     local Part = Instance.new("Part")
+L0254:     Part.Name = name
+L0255:     Part.Anchored = true
+L0256:     Part.CanCollide = false
+L0257:     Part.CanQuery = false
+L0258:     Part.CanTouch = false
+L0259:     Part.CastShadow = false
+L0260:     local Metal = Enum.Material.Metal
+L0261: 
+L0262:     Part.Size = Vector3.new(0.2, 0.2, 0.2)
+L0263:     Part.Color = color
+L0264:     Part.Material = Metal
+L0265:     local Smooth = Enum.SurfaceType.Smooth
+L0266:     local Smooth_2 = Enum.SurfaceType.Smooth
+L0267: 
+L0268:     Part.TopSurface = Smooth
+L0269:     Part.BottomSurface = Smooth_2
+L0270:     Part.Parent = object.model
+L0271:     local v1 = Stage.cf * new_2(param3)
+L0272: 
+L0273:     Part.Transparency = 1
+L0274:     Part.CFrame = v1
+L0275:     local PointLight = Instance.new("PointLight")
+L0276:     PointLight.Color = color
+L0277:     PointLight.Range = range
+L0278:     PointLight.Brightness = brightness
+L0279:     PointLight.Shadows = false
+L0280:     PointLight.Parent = Part
+L0281:     return {
+L0282:         part = Part,
+L0283:         light = PointLight,
+L0284:         at = param3
+L0285:     }
+L0286: end
+L0287: 
+L0288: local fromRGB = Color3.fromRGB
+L0289: local v7 = fromRGB(74, 68, 66)
+L0290: local v8 = fromRGB(20, 17, 18)
+L0291: local v9 = fromRGB(96, 56, 42)
+L0292: local v10 = fromRGB(112, 80, 40)
+L0293: local v11 = fromRGB(176, 130, 44)
+L0294: local clock = os.clock
+L0295: 
+L0296: local function cost(object, param2, param3)
+L0297:     if object.info.test then
+L0298:         object.costs = object.costs or {}
+L0299:         local costs = object.costs
+L0300:         local format = string.format
+L0301:         local v1 = (clock() - param3) * 1000
+L0302:         table.insert(costs, format("%s %.0f ms", param2, v1))
+L0303:         workspace:SetAttribute("CTE3_MEETCOST", table.concat(object.costs, ", "))
+L0304:     end
+L0305:     return clock()
+L0306: end
+L0307: 
+L0308: local tbl_4 = {
+L0309:     function(object)
+L0310:         object.model = Instance.new("Model")
+L0311:         local model = object.model
+L0312:         local model_2 = object.model
+L0313:         local folder = Stage.folder
+L0314: 
+L0315:         model.Name = "Meet"
+L0316: 
+L0317:         model_2.Parent = folder
+L0318: 
+L0319:         object.built = Stage.folder
+L0320:         local v1 = Stage.cf * new_2(0, -70, -26)
+L0321: 
+L0322:         object.cab = Stage.build(object.model, v1, object.info.look, true)
+L0323:     end,
+L0324:     function(object)
+L0325:         Safe.method("other cabin", object.cab, "doors", 0)
+L0326:         Safe.method("other cabin", object.cab, "update", 0.016666666666666666)
+L0327:         object.parts = {}
+L0328:         object.offs = {}
+L0329:         object.side = {}
+L0330:         object.cfs = {}
+L0331:         local tbl = {}
+L0332:         for key, value in ipairs({ object.cab.doorL or false, object.cab.doorR or false }) do
+L0333:             if value and value.parts then
+L0334:                 for _, value_2 in ipairs(value.parts) do
+L0335:                     tbl[value_2] = key == 1 and -1 or 1
+L0336:                 end
+L0337:             end
+L0338:         end
+L0339:         local v1 = Stage.cf * new_2(0, -70, -26)
+L0340:         local v2 = object.cab.root or v1
+L0341:         if object.cab.model then
+L0342:             for _, descendant in ipairs(object.cab.model:GetDescendants()) do
+L0343:                 if descendant:IsA("BasePart") then
+L0344:                     local parts = object.parts
+L0345:                     table.insert(parts, descendant)
+L0346:                     local offs = object.offs
+L0347:                     if typeof(v2) == "CFrame" then
+L0348:                         v1 = v2 or v1
+L0349:                     end
+L0350:                     local CFrame_2 = descendant.CFrame
+L0351:                     table.insert(offs, v1:ToObjectSpace(CFrame_2))
+L0352:                     object.side[#object.parts] = tbl[descendant] or 0
+L0353:                 end
+L0354:             end
+L0355:         end
+L0356:         object.main = object.cab.lights and object.cab.lights.main and object.cab.lights.main.light or nil
+L0357:         object.bright = object.main and max(0.8, object.main.Brightness) or 1
+L0358: 
+L0359:         local function face(param1, param2, value, param4, param5, param6)
+L0360:             local v1 = part(object, param1, param2, param4, param5, param6)
+L0361:             local parts = object.parts
+L0362:             table.insert(parts, v1)
+L0363:             local offs = object.offs
+L0364:             table.insert(offs, value)
+L0365:             object.side[#object.parts] = 0
+L0366:             return v1
+L0367:         end
+L0368: 
+L0369:         for _, value in ipairs({ -1, 1 }) do
+L0370:             local v3 = new_2(value * 7.65, 5.6, -11.25)
+L0371:             local DiamondPlate = Enum.Material.DiamondPlate
+L0372:             local Plate = Instance.new("Part")
+L0373:             Plate.Name = "Plate"
+L0374:             Plate.Anchored = true
+L0375:             Plate.CanCollide = false
+L0376:             Plate.CanQuery = false
+L0377:             Plate.CanTouch = false
+L0378:             Plate.CastShadow = false
+L0379:             local v4 = DiamondPlate or Enum.Material.Metal
+L0380: 
+L0381:             Plate.Size = Vector3.new(5.7, 12.6, 0.3)
+L0382:             Plate.Color = v7
+L0383:             Plate.Material = v4
+L0384:             local Smooth = Enum.SurfaceType.Smooth
+L0385:             local Smooth_2 = Enum.SurfaceType.Smooth
+L0386: 
+L0387:             Plate.TopSurface = Smooth
+L0388:             Plate.BottomSurface = Smooth_2
+L0389:             Plate.Parent = object.model
+L0390:             local parts = object.parts
+L0391:             table.insert(parts, Plate)
+L0392:             local offs = object.offs
+L0393:             table.insert(offs, v3)
+L0394:             object.side[#object.parts] = 0
+L0395:             local v5 = new_2(value * 4.95, 4.45, -11.35)
+L0396:             local Post = Instance.new("Part")
+L0397:             Post.Name = "Post"
+L0398:             Post.Anchored = true
+L0399:             Post.CanCollide = false
+L0400:             Post.CanQuery = false
+L0401:             Post.CanTouch = false
+L0402:             Post.CastShadow = false
+L0403:             local Metal = Enum.Material.Metal
+L0404: 
+L0405:             Post.Size = Vector3.new(0.5, 9.2, 0.5)
+L0406:             Post.Color = v10
+L0407:             Post.Material = Metal
+L0408:             local Smooth_3 = Enum.SurfaceType.Smooth
+L0409:             local Smooth_4 = Enum.SurfaceType.Smooth
+L0410: 
+L0411:             Post.TopSurface = Smooth_3
+L0412:             Post.BottomSurface = Smooth_4
+L0413:             Post.Parent = object.model
+L0414:             local parts_2 = object.parts
+L0415:             table.insert(parts_2, Post)
+L0416:             local offs_2 = object.offs
+L0417:             table.insert(offs_2, v5)
+L0418:             object.side[#object.parts] = 0
+L0419:             local v6 = new_2(value * 10.4, 5.6, -11.2)
+L0420:             local CorrodedMetal = Enum.Material.CorrodedMetal
+L0421:             local Edge = Instance.new("Part")
+L0422:             Edge.Name = "Edge"
+L0423:             Edge.Anchored = true
+L0424:             Edge.CanCollide = false
+L0425:             Edge.CanQuery = false
+L0426:             Edge.CanTouch = false
+L0427:             Edge.CastShadow = false
+L0428:             local v11 = CorrodedMetal or Enum.Material.Metal
+L0429: 
+L0430:             Edge.Size = Vector3.new(0.36, 12.8, 0.5)
+L0431:             Edge.Color = v9
+L0432:             Edge.Material = v11
+L0433:             local Smooth_5 = Enum.SurfaceType.Smooth
+L0434:             local Smooth_6 = Enum.SurfaceType.Smooth
+L0435: 
+L0436:             Edge.TopSurface = Smooth_5
+L0437:             Edge.BottomSurface = Smooth_6
+L0438:             Edge.Parent = object.model
+L0439:             local parts_3 = object.parts
+L0440:             table.insert(parts_3, Edge)
+L0441:             local offs_3 = object.offs
+L0442:             table.insert(offs_3, v6)
+L0443:             object.side[#object.parts] = 0
+L0444:             for i = 0, 5 do
+L0445:                 local v12 = new_2(value * 9.6, i * 2.1 + 0.6, -11.45) * Angles(0, 1.5707963267948966, 0)
+L0446:                 local v13 = part(object, "Rivet", Vector3.new(0.16, 0.3, 0.3), v8, nil, Enum.PartType.Cylinder)
+L0447:                 local parts_4 = object.parts
+L0448:                 table.insert(parts_4, v13)
+L0449:                 local offs_4 = object.offs
+L0450:                 table.insert(offs_4, v12)
+L0451:                 object.side[#object.parts] = 0
+L0452:             end
+L0453:             local v12 = new_2(value * 6.5, 9.4, -11.7)
+L0454:             local v13 = part(object, "Glow", Vector3.new(0.7, 0.7, 0.7), fromRGB(255, 176, 92), Enum.Material.Neon, Enum.PartType.Ball)
+L0455:             local parts_4 = object.parts
+L0456:             table.insert(parts_4, v13)
+L0457:             local offs_4 = object.offs
+L0458:             table.insert(offs_4, v12)
+L0459:             object.side[#object.parts] = 0
+L0460:             object.glows = object.glows or {}
+L0461:             local glows = object.glows
+L0462:             table.insert(glows, v13)
+L0463:         end
+L0464:         local v3 = new_2(0, 10.5, -11.25)
+L0465:         local DiamondPlate = Enum.Material.DiamondPlate
+L0466:         local Lintel = Instance.new("Part")
+L0467:         Lintel.Name = "Lintel"
+L0468:         Lintel.Anchored = true
+L0469:         Lintel.CanCollide = false
+L0470:         Lintel.CanQuery = false
+L0471:         Lintel.CanTouch = false
+L0472:         Lintel.CastShadow = false
+L0473:         local v4 = DiamondPlate or Enum.Material.Metal
+L0474: 
+L0475:         Lintel.Size = Vector3.new(10.4, 3.4, 0.3)
+L0476:         Lintel.Color = v7
+L0477:         Lintel.Material = v4
+L0478:         local Smooth = Enum.SurfaceType.Smooth
+L0479:         local Smooth_2 = Enum.SurfaceType.Smooth
+L0480: 
+L0481:         Lintel.TopSurface = Smooth
+L0482:         Lintel.BottomSurface = Smooth_2
+L0483:         Lintel.Parent = object.model
+L0484:         local parts = object.parts
+L0485:         table.insert(parts, Lintel)
+L0486:         local offs = object.offs
+L0487:         table.insert(offs, v3)
+L0488:         object.side[#object.parts] = 0
+L0489:         local v5 = new_2(0, 9.05, -11.35)
+L0490:         local Beam = Instance.new("Part")
+L0491:         Beam.Name = "Beam"
+L0492:         Beam.Anchored = true
+L0493:         Beam.CanCollide = false
+L0494:         Beam.CanQuery = false
+L0495:         Beam.CanTouch = false
+L0496:         Beam.CastShadow = false
+L0497:         local Metal = Enum.Material.Metal
+L0498: 
+L0499:         Beam.Size = Vector3.new(10.4, 0.5, 0.5)
+L0500:         Beam.Color = v10
+L0501:         Beam.Material = Metal
+L0502:         local Smooth_3 = Enum.SurfaceType.Smooth
+L0503:         local Smooth_4 = Enum.SurfaceType.Smooth
+L0504: 
+L0505:         Beam.TopSurface = Smooth_3
+L0506:         Beam.BottomSurface = Smooth_4
+L0507:         Beam.Parent = object.model
+L0508:         local parts_2 = object.parts
+L0509:         table.insert(parts_2, Beam)
+L0510:         local offs_2 = object.offs
+L0511:         table.insert(offs_2, v5)
+L0512:         object.side[#object.parts] = 0
+L0513:         local v6 = new_2(0, -0.36, -10.75)
+L0514:         local CorrodedMetal = Enum.Material.CorrodedMetal
+L0515:         local Sill = Instance.new("Part")
+L0516:         Sill.Name = "Sill"
+L0517:         Sill.Anchored = true
+L0518:         Sill.CanCollide = false
+L0519:         Sill.CanQuery = false
+L0520:         Sill.CanTouch = false
+L0521:         Sill.CastShadow = false
+L0522:         local v11 = CorrodedMetal or Enum.Material.Metal
+L0523: 
+L0524:         Sill.Size = Vector3.new(10.4, 0.7, 1.3)
+L0525:         Sill.Color = v9
+L0526:         Sill.Material = v11
+L0527:         local Smooth_5 = Enum.SurfaceType.Smooth
+L0528:         local Smooth_6 = Enum.SurfaceType.Smooth
+L0529: 
+L0530:         Sill.TopSurface = Smooth_5
+L0531:         Sill.BottomSurface = Smooth_6
+L0532:         Sill.Parent = object.model
+L0533:         local parts_3 = object.parts
+L0534:         table.insert(parts_3, Sill)
+L0535:         local offs_3 = object.offs
+L0536:         table.insert(offs_3, v6)
+L0537:         object.side[#object.parts] = 0
+L0538:         local v12 = new_2(0, -1.3, 0)
+L0539:         local Under = Instance.new("Part")
+L0540:         Under.Name = "Under"
+L0541:         Under.Anchored = true
+L0542:         Under.CanCollide = false
+L0543:         Under.CanQuery = false
+L0544:         Under.CanTouch = false
+L0545:         Under.CastShadow = false
+L0546:         local Metal_2 = Enum.Material.Metal
+L0547: 
+L0548:         Under.Size = Vector3.new(21, 1.4, 21)
+L0549:         Under.Color = v8
+L0550:         Under.Material = Metal_2
+L0551:         local Smooth_7 = Enum.SurfaceType.Smooth
+L0552:         local Smooth_8 = Enum.SurfaceType.Smooth
+L0553: 
+L0554:         Under.TopSurface = Smooth_7
+L0555:         Under.BottomSurface = Smooth_8
+L0556:         Under.Parent = object.model
+L0557:         local parts_4 = object.parts
+L0558:         table.insert(parts_4, Under)
+L0559:         local offs_4 = object.offs
+L0560:         table.insert(offs_4, v12)
+L0561:         object.side[#object.parts] = 0
+L0562:         local v13 = new_2(0, 12, 0)
+L0563:         local Roof = Instance.new("Part")
+L0564:         Roof.Name = "Roof"
+L0565:         Roof.Anchored = true
+L0566:         Roof.CanCollide = false
+L0567:         Roof.CanQuery = false
+L0568:         Roof.CanTouch = false
+L0569:         Roof.CastShadow = false
+L0570:         local Metal_3 = Enum.Material.Metal
+L0571: 
+L0572:         Roof.Size = Vector3.new(21, 0.5, 21)
+L0573:         Roof.Color = v8
+L0574:         Roof.Material = Metal_3
+L0575:         local Smooth_9 = Enum.SurfaceType.Smooth
+L0576:         local Smooth_10 = Enum.SurfaceType.Smooth
+L0577: 
+L0578:         Roof.TopSurface = Smooth_9
+L0579:         Roof.BottomSurface = Smooth_10
+L0580:         Roof.Parent = object.model
+L0581:         local parts_5 = object.parts
+L0582:         table.insert(parts_5, Roof)
+L0583:         local offs_5 = object.offs
+L0584:         table.insert(offs_5, v13)
+L0585:         object.side[#object.parts] = 0
+L0586:         object.ropes = {}
+L0587:         for key, value in ipairs({
+L0588:             -2.4,
+L0589:             2.2,
+L0590:             -0.9,
+L0591:             0.8
+L0592:         }) do
+L0593:             local ropes = object.ropes
+L0594:             local tbl_2 = {
+L0595:                 p = part(object, "Rope", Vector3.new(60, 0.34, 0.34), fromRGB(58, 50, 46), nil, Enum.PartType.Cylinder),
+L0596:                 x = value,
+L0597:                 at = ({
+L0598:                     3.5,
+L0599:                     5.02,
+L0600:                     6.45,
+L0601:                     6.45
+L0602:                 })[key]
+L0603:             }
+L0604:             table.insert(ropes, tbl_2)
+L0605:         end
+L0606:     end,
+L0607:     function(object)
+L0608:         local DiamondPlate = Enum.Material.DiamondPlate
+L0609:         local Bridge = Instance.new("Part")
+L0610:         Bridge.Name = "Bridge"
+L0611:         Bridge.Anchored = true
+L0612:         Bridge.CanCollide = false
+L0613:         Bridge.CanQuery = false
+L0614:         Bridge.CanTouch = false
+L0615:         Bridge.CastShadow = false
+L0616:         local v1 = DiamondPlate or Enum.Material.Metal
+L0617: 
+L0618:         Bridge.Size = Vector3.new(6.4, 0.3, 7.5)
+L0619:         Bridge.Color = v7
+L0620:         Bridge.Material = v1
+L0621:         local Smooth = Enum.SurfaceType.Smooth
+L0622:         local Smooth_2 = Enum.SurfaceType.Smooth
+L0623: 
+L0624:         Bridge.TopSurface = Smooth
+L0625:         Bridge.BottomSurface = Smooth_2
+L0626:         Bridge.Parent = object.model
+L0627: 
+L0628:         object.bridge = Bridge
+L0629:         object.stripes = {}
+L0630:         for i = -2, 2 do
+L0631:             local stripes = object.stripes
+L0632:             local tbl = {}
+L0633:             local Metal = Enum.Material.Metal
+L0634:             local Stripe = Instance.new("Part")
+L0635:             Stripe.Name = "Stripe"
+L0636:             Stripe.Anchored = true
+L0637:             Stripe.CanCollide = false
+L0638:             Stripe.CanQuery = false
+L0639:             Stripe.CanTouch = false
+L0640:             Stripe.CastShadow = false
+L0641:             local v2 = Metal or Enum.Material.Metal
+L0642: 
+L0643:             Stripe.Size = Vector3.new(0.7, 0.34, 0.5)
+L0644:             Stripe.Color = v11
+L0645:             Stripe.Material = v2
+L0646:             local Smooth_3 = Enum.SurfaceType.Smooth
+L0647:             local Smooth_4 = Enum.SurfaceType.Smooth
+L0648: 
+L0649:             Stripe.TopSurface = Smooth_3
+L0650:             Stripe.BottomSurface = Smooth_4
+L0651:             Stripe.Parent = object.model
+L0652:             tbl[1], tbl[2] = Stripe, i * 1.35
+L0653:             table.insert(stripes, tbl)
+L0654:         end
+L0655:         object.chains = { part(object, "Chain", Vector3.new(1, 0.18, 0.18), v8, nil, Enum.PartType.Cylinder), part(object, "Chain", Vector3.new(1, 0.18, 0.18), v8, nil, Enum.PartType.Cylinder) }
+L0656: 
+L0657:         local function wall(size, param2)
+L0658:             local v1 = object
+L0659:             local v2 = fromRGB(3, 2, 2)
+L0660:             local Neon = Enum.Material.Neon
+L0661:             local Wall = Instance.new("Part")
+L0662:             Wall.Name = "Wall"
+L0663:             Wall.Anchored = true
+L0664:             Wall.CanCollide = false
+L0665:             Wall.CanQuery = false
+L0666:             Wall.CanTouch = false
+L0667:             Wall.CastShadow = false
+L0668:             local v3 = Neon or Enum.Material.Metal
+L0669: 
+L0670:             Wall.Size = size
+L0671:             Wall.Color = v2
+L0672:             Wall.Material = v3
+L0673:             local Smooth = Enum.SurfaceType.Smooth
+L0674:             local Smooth_2 = Enum.SurfaceType.Smooth
+L0675: 
+L0676:             Wall.TopSurface = Smooth
+L0677:             Wall.BottomSurface = Smooth_2
+L0678:             Wall.Parent = v1.model
+L0679:             Wall.CFrame = Stage.cf * param2
+L0680:         end
+L0681: 
+L0682:         Safe.call("floors wait deeper", Halls.sink, true)
+L0683:         local v2 = new_2(0, 0, -62)
+L0684:         local v3 = fromRGB(3, 2, 2)
+L0685:         local Neon = Enum.Material.Neon
+L0686:         local Wall = Instance.new("Part")
+L0687:         Wall.Name = "Wall"
+L0688:         Wall.Anchored = true
+L0689:         Wall.CanCollide = false
+L0690:         Wall.CanQuery = false
+L0691:         Wall.CanTouch = false
+L0692:         Wall.CastShadow = false
+L0693:         local v4 = Neon or Enum.Material.Metal
+L0694: 
+L0695:         Wall.Size = Vector3.new(120, 160, 1)
+L0696:         Wall.Color = v3
+L0697:         Wall.Material = v4
+L0698:         local Smooth_3 = Enum.SurfaceType.Smooth
+L0699:         local Smooth_4 = Enum.SurfaceType.Smooth
+L0700: 
+L0701:         Wall.TopSurface = Smooth_3
+L0702:         Wall.BottomSurface = Smooth_4
+L0703:         Wall.Parent = object.model
+L0704:         Wall.CFrame = Stage.cf * v2
+L0705:         local v5 = new_2(-34, 0, -38)
+L0706:         local v6 = fromRGB(3, 2, 2)
+L0707:         local Neon_2 = Enum.Material.Neon
+L0708:         local Wall_2 = Instance.new("Part")
+L0709:         Wall_2.Name = "Wall"
+L0710:         Wall_2.Anchored = true
+L0711:         Wall_2.CanCollide = false
+L0712:         Wall_2.CanQuery = false
+L0713:         Wall_2.CanTouch = false
+L0714:         Wall_2.CastShadow = false
+L0715:         local v9 = Neon_2 or Enum.Material.Metal
+L0716: 
+L0717:         Wall_2.Size = Vector3.new(1, 160, 60)
+L0718:         Wall_2.Color = v6
+L0719:         Wall_2.Material = v9
+L0720:         local Smooth_5 = Enum.SurfaceType.Smooth
+L0721:         local Smooth_6 = Enum.SurfaceType.Smooth
+L0722: 
+L0723:         Wall_2.TopSurface = Smooth_5
+L0724:         Wall_2.BottomSurface = Smooth_6
+L0725:         Wall_2.Parent = object.model
+L0726:         Wall_2.CFrame = Stage.cf * v5
+L0727:         local v10 = new_2(34, 0, -38)
+L0728:         local v12 = fromRGB(3, 2, 2)
+L0729:         local Neon_3 = Enum.Material.Neon
+L0730:         local Wall_3 = Instance.new("Part")
+L0731:         Wall_3.Name = "Wall"
+L0732:         Wall_3.Anchored = true
+L0733:         Wall_3.CanCollide = false
+L0734:         Wall_3.CanQuery = false
+L0735:         Wall_3.CanTouch = false
+L0736:         Wall_3.CastShadow = false
+L0737:         local v13 = Neon_3 or Enum.Material.Metal
+L0738: 
+L0739:         Wall_3.Size = Vector3.new(1, 160, 60)
+L0740:         Wall_3.Color = v12
+L0741:         Wall_3.Material = v13
+L0742:         local Smooth_7 = Enum.SurfaceType.Smooth
+L0743:         local Smooth_8 = Enum.SurfaceType.Smooth
+L0744: 
+L0745:         Wall_3.TopSurface = Smooth_7
+L0746:         Wall_3.BottomSurface = Smooth_8
+L0747:         Wall_3.Parent = object.model
+L0748:         Wall_3.CFrame = Stage.cf * v10
+L0749:         local v14 = new_2(0, -46, -38)
+L0750:         local v15 = fromRGB(3, 2, 2)
+L0751:         local Neon_4 = Enum.Material.Neon
+L0752:         local Wall_4 = Instance.new("Part")
+L0753:         Wall_4.Name = "Wall"
+L0754:         Wall_4.Anchored = true
+L0755:         Wall_4.CanCollide = false
+L0756:         Wall_4.CanQuery = false
+L0757:         Wall_4.CanTouch = false
+L0758:         Wall_4.CastShadow = false
+L0759:         local v16 = Neon_4 or Enum.Material.Metal
+L0760: 
+L0761:         Wall_4.Size = Vector3.new(120, 1, 60)
+L0762:         Wall_4.Color = v15
+L0763:         Wall_4.Material = v16
+L0764:         local Smooth_9 = Enum.SurfaceType.Smooth
+L0765:         local Smooth_10 = Enum.SurfaceType.Smooth
+L0766: 
+L0767:         Wall_4.TopSurface = Smooth_9
+L0768:         Wall_4.BottomSurface = Smooth_10
+L0769:         Wall_4.Parent = object.model
+L0770:         Wall_4.CFrame = Stage.cf * v14
+L0771:         for i = 0, 3 do
+L0772:             local v17 = fromRGB(34, 27, 26)
+L0773:             local CorrodedMetal = Enum.Material.CorrodedMetal
+L0774:             local Girder = Instance.new("Part")
+L0775:             Girder.Name = "Girder"
+L0776:             Girder.Anchored = true
+L0777:             Girder.CanCollide = false
+L0778:             Girder.CanQuery = false
+L0779:             Girder.CanTouch = false
+L0780:             Girder.CastShadow = false
+L0781:             local v18 = CorrodedMetal or Enum.Material.Metal
+L0782: 
+L0783:             Girder.Size = Vector3.new(70, 1.2, 1.2)
+L0784:             Girder.Color = v17
+L0785:             Girder.Material = v18
+L0786:             local Smooth_11 = Enum.SurfaceType.Smooth
+L0787:             local Smooth_12 = Enum.SurfaceType.Smooth
+L0788: 
+L0789:             Girder.TopSurface = Smooth_11
+L0790:             Girder.BottomSurface = Smooth_12
+L0791:             Girder.Parent = object.model
+L0792:             Girder.CFrame = Stage.cf * new_2(0, i * 17 + -24, -48) * Angles(0, 0, (rad(i % 2 == 0 and 3 or -4)))
+L0793:         end
+L0794:         object.gap = lamp(object, "Gap", Vector3.new(0, 10.4, -13), fromRGB(255, 188, 120), 20, 0)
+L0795:         object.cold = lamp(object, "Cold", Vector3.new(7, 17, -13.5), fromRGB(150, 178, 220), 30, 0)
+L0796:     end,
+L0797:     function(object)
+L0798:         object.walkers = {}
+L0799:         object.used = {}
+L0800:         if not object.mine then
+L0801:             local v2 = Bodies.get("H83", abs(object.info.id) % 97 + 1)
+L0802:             Avatar.dress(v2, {
+L0803:                 user = object.info.user or object.info.id,
+L0804:                 name = object.info.name
+L0805:             })
+L0806:             v2.away = true
+L0807:             v2.within = true
+L0808: 
+L0809:             object.guest = v2
+L0810:             local walkers = object.walkers
+L0811:             local tbl_2 = {
+L0812:                 x0 = 0,
+L0813:                 z0 = -24,
+L0814:                 b = v2,
+L0815:                 go = tbl.run[1]
+L0816:             }
+L0817:             table.insert(walkers, tbl_2)
+L0818:         end
+L0819:         local count = 0
+L0820:         for key, value in ipairs(object.info.with or {}) do
+L0821:             if count < 3 and type(value) == "string" and string.sub(value, 1, 1) == "H" and Bodies.ready(value) then
+L0822:                 count = count + 1
+L0823:                 local v2 = Bodies.get(value, key)
+L0824:                 v2.away = true
+L0825:                 v2.within = true
+L0826:                 local walkers = object.walkers
+L0827:                 local tbl_2 = {
+L0828:                     b = v2,
+L0829:                     id = value,
+L0830:                     n = count,
+L0831:                     go = tbl.run[1] + 0.16 + count * 0.26,
+L0832:                     x0 = ({ -3.4, 3.5, -0.6 })[count],
+L0833:                     z0 = -27 - count
+L0834:                 }
+L0835:                 table.insert(walkers, tbl_2)
+L0836:             end
+L0837:         end
+L0838:         if object.kind == "hand" and v1 then
+L0839:             object.hand = Bodies.get("M86", 3)
+L0840:             local hand = object.hand
+L0841:             local hand_2 = object.hand
+L0842: 
+L0843:             hand.away = true
+L0844: 
+L0845:             hand_2.within = true
+L0846:         elseif object.kind == "twin" then
+L0847:             object.hand = Bodies.get("H83", abs(object.info.id) % 97 + 2)
+L0848:             Avatar.dress(object.hand, {
+L0849:                 sign = false,
+L0850:                 user = object.info.user or object.info.id,
+L0851:                 tells = { "smile", "eyes" }
+L0852:             })
+L0853:             local hand = object.hand
+L0854:             local hand_2 = object.hand
+L0855: 
+L0856:             hand.away = true
+L0857: 
+L0858:             hand_2.within = true
+L0859:         end
+L0860:     end
+L0861: }
+L0862: 
+L0863: local function build(object)
+L0864:     object.step = (object.step or 0) + 1
+L0865:     local v1 = clock()
+L0866:     tbl_4[object.step](object)
+L0867:     cost(object, "step " .. object.step, v1)
+L0868:     return object.step >= #tbl_4
+L0869: end
+L0870: 
+L0871: local function clear(object)
+L0872:     for _, value in ipairs(object.walkers or {}) do
+L0873:         value.b:free()
+L0874:     end
+L0875:     if object.hand then
+L0876:         object.hand:free()
+L0877:     end
+L0878:     object.walkers = {}
+L0879:     object.hand = nil
+L0880:     object.guest = nil
+L0881:     if object.cab then
+L0882:         Stage.dropCabin(object.cab)
+L0883:         object.cab = nil
+L0884:     end
+L0885:     if object.model then
+L0886:         object.model:Destroy()
+L0887:         object.model = nil
+L0888:     end
+L0889:     Safe.call("floors wait as before", Halls.sink, false)
+L0890:     object.parts = {}
+L0891:     object.offs = {}
+L0892:     object.built = nil
+L0893:     object.step = nil
+L0894:     object.whole = nil
+L0895: end
+L0896: 
+L0897: local tbl_5 = {
+L0898:     t = {
+L0899:         14,
+L0900:         22,
+
+=== SHARED anim.Oddities ===
+[LINES 1..600 of 832]
+L0001: local v1
+L0002: if script then
+L0003:     v1 = {
+L0004:         CFrame = CFrame,
+L0005:         Vector3 = Vector3
+L0006:     }
+L0007: else
+L0008:     v1 = require("./Shim")
+L0009: end
+L0010: local CFrame_2 = v1.CFrame
+L0011: local Vector3_2 = v1.Vector3
+L0012: local v2
+L0013: if script then
+L0014:     v2 = require(script.Parent:WaitForChild("Rig"))
+L0015: else
+L0016:     v2 = require("./Rig")
+L0017: end
+L0018: local E = v2.E
+L0019: local clamp = math.clamp
+L0020: local max = math.max
+L0021: local min = math.min
+L0022: local abs = math.abs
+L0023: local sin = math.sin
+L0024: local cos = math.cos
+L0025: local floor = math.floor
+L0026: local rad = math.rad
+L0027: local deg = math.deg
+L0028: local atan2 = math.atan2
+L0029: local sqrt = math.sqrt
+L0030: local new = CFrame_2.new
+L0031: local Angles = CFrame_2.Angles
+L0032: local new_2 = Vector3_2.new
+L0033: local module = {}
+L0034: local v3 = new_2(0, 4.6, -16)
+L0035: 
+L0036: local function crack(object, object_2, param3, param4, param5)
+L0037:     if object.mark ~= param3 then
+L0038:         object.mark = param3
+L0039:         object_2:event(param4 or "crack", param5 or 1)
+L0040:     end
+L0041: end
+L0042: 
+L0043: local function once(object, object_2, param3, param4, param5)
+L0044:     local told = object.told
+L0045:     if bit32.band(told, param3) == 0 then
+L0046:         object.told = object.told + param3
+L0047:         object_2:event(param4, param5 or 1)
+L0048:     end
+L0049: end
+L0050: 
+L0051: local function stare(object, object_2, param3, param4, param5)
+L0052:     local r = object.r
+L0053:     local v1 = object_2.eye or v3
+L0054:     local v2 = r.rest[r.index.head or 1]
+L0055:     local v4 = object.cf:PointToObjectSpace(v1) - v2
+L0056:     local v5 = v4.Y - (param4 or 0)
+L0057:     r:look(clamp(deg((atan2(v4.X, v4.Z))), -80, 80) * param3, clamp(-deg((atan2(v5, sqrt(v4.X * v4.X + v4.Z * v4.Z)))), param5 or -48, 62) * param3, 0)
+L0058: end
+L0059: 
+L0060: local function gap(object, object_2)
+L0061:     local v1 = 99
+L0062:     local Position = object.cf.Position
+L0063:     if object_2.push then
+L0064:         for i = 1, #object_2.push do
+L0065:             local v2 = object_2.push[i]
+L0066:             local v3 = (v2.X - Position.X) ^ 2 + (v2.Z - Position.Z) ^ 2
+L0067:             if v3 < v1 * v1 then
+L0068:                 v1 = sqrt(v3)
+L0069:             end
+L0070:         end
+L0071:     end
+L0072:     return v1
+L0073: end
+L0074: 
+L0075: local function room(param1, param2, param3)
+L0076:     return (clamp((gap(param1, param2) - 2.2) / max(0.5, param3 - 2.2), 0, 1))
+L0077: end
+L0078: 
+L0079: local tbl = {
+L0080:     l = {
+L0081:         uarm = "luarm",
+L0082:         farm = "lfarm",
+L0083:         hand = "lhand",
+L0084:         fing = "lfing",
+L0085:         thigh = "lthigh",
+L0086:         shin = "lshin",
+L0087:         foot = "lfoot",
+L0088:         toe = "ltoe"
+L0089:     },
+L0090:     r = {
+L0091:         uarm = "ruarm",
+L0092:         farm = "rfarm",
+L0093:         hand = "rhand",
+L0094:         fing = "rfing",
+L0095:         thigh = "rthigh",
+L0096:         shin = "rshin",
+L0097:         foot = "rfoot",
+L0098:         toe = "rtoe"
+L0099:     }
+L0100: }
+L0101: 
+L0102: local function arm(object, key, param3, param4, param5, param6)
+L0103:     local v1 = tbl[key]
+L0104:     object:set(v1.uarm, param3, 0, param4, param6)
+L0105:     object:set(v1.farm, param5, 0, 0, param6)
+L0106: end
+L0107: 
+L0108: local tbl_2 = {}
+L0109: 
+L0110: module.act = tbl_2
+L0111: 
+L0112: tbl_2.spin = {
+L0113:     len = 2.9,
+L0114:     f = function(object, object_2, object_3, param4, param5, param6, param7)
+L0115:         stare(object_2, param6, 1)
+L0116:         local v1 = max(0, param4 - (param7 and 0 or 0.1))
+L0117:         local v2 = floor(v1 / 1.6)
+L0118:         local v3 = v1 - v2 * 1.6
+L0119:         local v4 = min(8, floor(v3 / 0.15))
+L0120:         local v5 = (v4 >= 8 or not param7 and v2 > 1) and 0 or (v4 + E.back(v3 / 0.15 - v4, 0, 0.6)) * 45
+L0121:         object_3:add("head", 0, v5, 0)
+L0122:         object_3:move("head", 0, 0.1 * object_3.scale * sin(rad(v5) / 2), 0)
+L0123:         if v5 > 0 then
+L0124:             local v6 = v2 * 4 + floor(v4 / 2)
+L0125:             if object.mark ~= v6 then
+L0126:                 object.mark = v6
+L0127:                 object_2:event("crack", 1)
+L0128:             end
+L0129:         end
+L0130:     end
+L0131: }
+L0132: tbl_2.top = {
+L0133:     len = 2.6,
+L0134:     f = function(object, object_2, object_3, param4, param5, param6, param7)
+L0135:         stare(object_2, param6, 1)
+L0136:         local v1
+L0137:         if param7 then
+L0138:             v1 = 620 * param4
+L0139:         else
+L0140:             v1 = 1440 * E.s(param4, 0.1, 2.5)
+L0141:         end
+L0142:         local v2 = param7 and 1 or E.bump(param4, 0.1, 2.5)
+L0143: 
+L0144:         object_2.cf = object_2.cf * Angles(0, rad(v1), 0)
+L0145:         object_3:add("head", 0, -v1, 0)
+L0146:         local v3 = 30 + 44 * clamp((gap(object_2, param6) - 2.2) / 2.3999999999999995, 0, 1)
+L0147:         local v4 = -v3
+L0148:         local v5 = v2 * param5
+L0149:         local r = tbl.r
+L0150:         object_3:set(r.uarm, 0, 0, v4, v5)
+L0151:         object_3:set(r.farm, 0, 0, 0, v5)
+L0152:         local v6 = v2 * param5
+L0153:         local l = tbl.l
+L0154:         object_3:set(l.uarm, 0, 0, v3, v6)
+L0155:         object_3:set(l.farm, 0, 0, 0, v6)
+L0156:         object_3:hip(0, 0.14 * v2 * object_3.scale, 0)
+L0157:         object_3:add("rfoot", 34 * v2, 0, 0)
+L0158:         object_3:add("lfoot", 34 * v2, 0, 0)
+L0159:         if v2 > 0.3 then
+L0160:             local v7 = floor(v1 / 360)
+L0161:             if object.mark ~= v7 then
+L0162:                 object.mark = v7
+L0163:                 object_2:event("whoosh", 0.8)
+L0164:             end
+L0165:         end
+L0166:     end
+L0167: }
+L0168: tbl_2.back = {
+L0169:     len = 2.9,
+L0170:     f = function(object, object_2, object_3, param4, param5, param6, param7)
+L0171:         stare(object_2, param6, 1)
+L0172:         local v1 = 180 * (param7 and 1 or E.back(param4, 0.08, 0.4) * (1 - E.s(param4, 2.45, 2.8)))
+L0173: 
+L0174:         object_2.cf = object_2.cf * Angles(0, rad(v1), 0)
+L0175:         object_3:clip("walk", param4 * 0.85, param5 * (param7 and 1 or E.hold(param4, 0.4, 0.6, 2.2, 2.5)), "legs")
+L0176:         object_3:add("head", sin(param4 * 5.3) * 6, -v1, 0)
+L0177:         if param4 > 0.08 then
+L0178:             local v2
+L0179:             if param7 then
+L0180:                 v2 = floor(param4 / 2.4)
+L0181:             else
+L0182:                 v2 = param4 > 2.45 and 2 or 1
+L0183:             end
+L0184:             if object.mark ~= v2 then
+L0185:                 object.mark = v2
+L0186:                 object_2:event("crack", 1)
+L0187:             end
+L0188:         end
+L0189:     end
+L0190: }
+L0191: local tbl_3 = { 0.06, 0.2, 0.34 }
+L0192: local tbl_4 = { -6, 0, 9 }
+L0193: 
+L0194: tbl_2.stuck = {
+L0195:     len = 2.3,
+L0196:     fade = 0.02,
+L0197:     f = function(object, object_2, object_3, param4, param5, param6, param7)
+L0198:         local v1 = floor(param4 * 9)
+L0199:         local v2 = v1 % 3 + 1
+L0200:         local v3 = object_2:move("walk")
+L0201:         object_3:reset()
+L0202:         v3(object_3, tbl_3[v2], object_2.a)
+L0203:         object_2.cf = object_2.cf * new(0, 0, (tbl_3[v2] - 0.06) * object_2:stride("walk") * 1.5 * clamp((gap(object_2, param6) - 2.2) / 2.8, 0, 1))
+L0204:         stare(object_2, param6, 1)
+L0205:         object_3:add("head", 0, 0, tbl_4[v2] * 2)
+L0206:         object_3:add("neck", 0, 0, tbl_4[v2])
+L0207:         if v2 == 1 and object.mark ~= v1 then
+L0208:             object.mark = v1
+L0209:             object_2:event("clack", 0.8)
+L0210:         end
+L0211:     end
+L0212: }
+L0213: tbl_2.neck = {
+L0214:     len = 2.9,
+L0215:     rig = false,
+L0216:     f = function(object, object_2, object_3, param4, param5, object_4, param7)
+L0217:         local v1
+L0218:         if param7 then
+L0219:             v1 = sin(param4 * 2.1) * 0.18 + 0.82
+L0220:         else
+L0221:             v1 = E.s(param4, 0.05, 0.8) * (1 - E.i(param4, 2.45, 2.85))
+L0222:         end
+L0223:         local v2 = v1 * param5
+L0224:         local v3 = 10.65
+L0225:         if object_4.eye then
+L0226:             local Position = object_2.cf.Position
+L0227:             local look = object_4.look
+L0228:             local v4 = Position.X - object_4.eye.X
+L0229:             local v5 = Position.Z - object_4.eye.Z
+L0230:             local v6 = sqrt(v4 * v4 + v5 * v5)
+L0231:             local v7
+L0232:             if look then
+L0233:                 v7 = v4 * look.X + v5 * look.Z
+L0234:                 if not (v6 * 0.35 < v7) then
+L0235:                     v7 = v6
+L0236:                 end
+L0237:             else
+L0238:                 v7 = v6
+L0239:             end
+L0240:             v3 = min(v3, object_4.eye.Y + v7 * 0.6)
+L0241:         end
+L0242:         local v4 = max(1.2, v3 - object_3.height) * v2
+L0243:         local v5 = sin(param4 * 2.3) * v2
+L0244:         object_3:add("neck", 0, 0, 13 * v5)
+L0245:         object_3:move("neck", 0, 0.3 * v4, 0)
+L0246:         object_3:move("head", 0, 0.7 * v4, 0)
+L0247:         stare(object_2, object_4, 1, v4)
+L0248:         object_3:add("head", 0, 0, -13 * v5)
+L0249:         if v2 > 0.97 then
+L0250:             local v6 = not param7 and 1 or floor(param4 / 3)
+L0251:             if object.mark ~= v6 then
+L0252:                 object.mark = v6
+L0253:                 object_2:event("knock", 1)
+L0254:             end
+L0255:         end
+L0256:     end
+L0257: }
+L0258: local tbl_5 = {
+L0259:     {
+L0260:         w = 1,
+L0261:         pole = new_2(-1, 0.2, -0.6)
+L0262:     },
+L0263:     {
+L0264:         w = 1,
+L0265:         pole = new_2(1, 0.2, -0.6)
+L0266:     }
+L0267: }
+L0268: 
+L0269: tbl_2.arms = {
+L0270:     len = 3.1,
+L0271:     rig = false,
+L0272:     f = function(object, object_2, object_3, param4, param5, param6, param7)
+L0273:         local v1 = param7 and 1 or E.back(param4, 0.05, 0.55) * (1 - E.s(param4, 2.6, 3))
+L0274:         local scale = object_3.scale
+L0275:         local index = object_3.index
+L0276:         local v2 = param4 * 5.6
+L0277:         local v3 = (sin(v2 * 2) * 0.12 + 2.1) * scale * v1
+L0278: 
+L0279:         object_2.cf = object_2.cf * new(sin(v2) * 0.28 * v1, v3, 0) * Angles(0, 0, sin(v2) * -0.09 * v1)
+L0280:         stare(object_2, param6, 1)
+L0281:         for i = 1, 2 do
+L0282:             local v4 = tbl[i == 1 and "r" or "l"]
+L0283:             local v5 = i == 1 and -1 or 1
+L0284:             local v6 = v2 + (i == 1 and 0 or 3.141592653589793)
+L0285:             local v7 = max(0, (cos(v6)))
+L0286:             local v8 = new_2(v5 * 1.75 * scale, 0.36 * scale - v3 + v7 * 0.8 * scale, (sin(v6) * 0.5 + 0.35) * scale)
+L0287:             local v9 = tbl_5[i]
+L0288:             v9.w = min(1, v1 * 1.3)
+L0289:             object_3:reach(i == 1 and "r" or "l", v8, v9)
+L0290:             local v10 = object_3.at[index[v4.farm]]
+L0291:             local v11 = (v8 - object_3:_chain(v4.hand).Position).Magnitude * clamp(v1, 0, 1) / v10.Magnitude
+L0292:             object_3:move(v4.farm, v10.X * v11, v10.Y * v11, v10.Z * v11)
+L0293:             object_3:set(v4.fing, v7 * -30, 0, 0, param5)
+L0294:             object_3:set(v4.thigh, 9 + sin(v6 + 0.8) * 13 * v1, 0, v5 * 4 * v1, v1 * param5)
+L0295:             object_3:set(v4.shin, 20 * v1, 0, 0, v1 * param5)
+L0296:             object_3:set(v4.foot, 34 * v1, 0, 0, v1 * param5)
+L0297:         end
+L0298:         if v1 > 0.8 then
+L0299:             local v4 = floor(v2 / 3.141592653589793 + 0.5)
+L0300:             if object.mark ~= v4 then
+L0301:                 object.mark = v4
+L0302:                 object_2:event("tap", 0.9)
+L0303:             end
+L0304:         end
+L0305:     end
+L0306: }
+L0307: tbl_2.bat = {
+L0308:     len = 3,
+L0309:     f = function(object, object_2, object_3, param4, param5, param6, param7)
+L0310:         local v1 = param7 and 1 or E.back(param4, 0.05, 0.42) * (1 - E.s(param4, 2.55, 2.92))
+L0311:         local height = object_3.height
+L0312:         local v2 = height * 0.5 + (10.9 - height) * v1
+L0313: 
+L0314:         object_2.cf = object_2.cf * new(0, v2, 0) * Angles(0, 0, 3.141592653589793 * v1 + sin(param4 * 2.2) * 0.05 * min(1, v1)) * new(0, -height * 0.5, 0)
+L0315:         stare(object_2, param6, (min(1, v1 * 1.2)))
+L0316:         if not (object_2.def.hold or object_2.def.layer) then
+L0317:             local v3 = sin(param4 * 2.2) * 0.5 + 0.5
+L0318:             local v4 = v3 * 9 + -172
+L0319:             local v5 = v1 * param5
+L0320:             local r = tbl.r
+L0321:             object_3:set(r.uarm, v4, 0, -7, v5)
+L0322:             object_3:set(r.farm, -8, 0, 0, v5)
+L0323:             local v6 = -172 - v3 * 9
+L0324:             local v7 = v1 * param5
+L0325:             local l = tbl.l
+L0326:             object_3:set(l.uarm, v6, 0, 7, v7)
+L0327:             object_3:set(l.farm, -8, 0, 0, v7)
+L0328:         end
+L0329:         if param4 > 0.3 then
+L0330:             local told = object.told
+L0331:             if bit32.band(told, 1) == 0 then
+L0332:                 object.told = object.told + 1
+L0333:                 object_2:event("knock", 1)
+L0334:             end
+L0335:         end
+L0336:     end
+L0337: }
+L0338: local tbl_6 = {
+L0339:     w = 1,
+L0340:     pole = new_2(0, 1, -0.35)
+L0341: }
+L0342: local tbl_7 = {
+L0343:     w = 1,
+L0344:     pole = new_2(0, 1, 0.5)
+L0345: }
+L0346: 
+L0347: tbl_2.crab = {
+L0348:     len = 3.1,
+L0349:     f = function(object, object_2, object_3, param4, param5, param6, param7)
+L0350:         local v1 = param7 and 1 or E.s(param4, 0.14, 0.48) * (1 - E.s(param4, 2.6, 2.94))
+L0351:         local scale = object_3.scale
+L0352: 
+L0353:         object_2.cf = object_2.cf * Angles(0, (3.141592653589793 + 1.2 * (1 - clamp((gap(object_2, param6) - 2.2) / 2.7, 0, 1))) * (param7 and 1 or E.s(param4, 0, 0.22) * (1 - E.s(param4, 2.86, 3.1))), 0)
+L0354:         local index = object_3.index
+L0355:         local Y = object_3.rest[index.hips].Y
+L0356:         object_3:hip(0, (2.35 * scale - Y) * v1, 0.35 * scale * v1)
+L0357:         object_3:add("hips", -76 * v1, 0, sin(param4 * 9) * 5 * v1)
+L0358:         object_3:add("spine", -26 * v1, 0, 0)
+L0359:         object_3:add("chest", -22 * v1, 0, 0)
+L0360:         object_3:add("neck", -14 * v1, 0, 0)
+L0361:         object_3:add("head", -6 * v1, 0, sin(param4 * 4.1) * 18 * v1)
+L0362:         local v2 = param4 * 9
+L0363:         local v3 = v1 * param5
+L0364:         local v4 = v1 * param5
+L0365: 
+L0366:         tbl_6.w = v3
+L0367: 
+L0368:         tbl_7.w = v4
+L0369:         local v5 = max(0, (sin(v2)))
+L0370:         local v6 = max(0, -sin(v2))
+L0371:         object_3:reach("r", new_2(-1.05 * scale, 0.22 * scale + v5 * 0.5 * scale, (cos(v2) * 0.22 + -2.1) * scale), tbl_6)
+L0372:         object_3:reach("l", new_2(1.05 * scale, 0.22 * scale + v6 * 0.5 * scale, (-2.1 - cos(v2) * 0.22) * scale), tbl_6)
+L0373:         object_3:plant("r", new_2(-0.62 * scale, object_3.rest[index.rfoot].Y + v6 * 0.4 * scale, (1.05 - cos(v2) * 0.2) * scale), tbl_7)
+L0374:         object_3:plant("l", new_2(0.62 * scale, object_3.rest[index.lfoot].Y + v5 * 0.4 * scale, (cos(v2) * 0.2 + 1.05) * scale), tbl_7)
+L0375:         if v1 > 0.7 then
+L0376:             local v7 = floor(v2 / 3.141592653589793)
+L0377:             if object.mark ~= v7 then
+L0378:                 object.mark = v7
+L0379:                 object_2:event("tap", 0.8)
+L0380:             end
+L0381:         end
+L0382:     end
+L0383: }
+L0384: tbl_2.rubber = {
+L0385:     len = 2.8,
+L0386:     f = function(object, object_2, object_3, param4, param5, param6, param7)
+L0387:         local v1 = param4 * 7.4
+L0388:         stare(object_2, param6, 0.5)
+L0389:         object_3:add("spine", cos(v1 * 0.5) * 16 * param5, 0, sin(v1) * 34 * param5)
+L0390:         object_3:add("chest", 10 * param5, 0, sin(v1 - 0.8) * 36 * param5)
+L0391:         object_3:add("neck", 0, 0, sin(v1 - 1.4) * 24 * param5)
+L0392:         object_3:add("head", 0, 0, sin(v1 - 1.9) * 30 * param5)
+L0393:         local v2 = param5 * (0.35 + 0.65 * clamp((gap(object_2, param6) - 2.2) / 2, 0, 1))
+L0394:         local v3 = sin(v1) * -20
+L0395:         local v4 = sin(v1 - 1.7) * 36 + -152
+L0396:         local v5 = sin(v1 - 2.4) * -46
+L0397:         local r = tbl.r
+L0398:         object_3:set(r.uarm, v3, 0, v4, v2)
+L0399:         object_3:set(r.farm, v5, 0, 0, v2)
+L0400:         local v6 = sin(v1) * 20
+L0401:         local v7 = sin(v1 - 1.7) * 36 + 152
+L0402:         local v8 = sin(v1 - 2.4) * 46
+L0403:         local l = tbl.l
+L0404:         object_3:set(l.uarm, v6, 0, v7, v2)
+L0405:         object_3:set(l.farm, v8, 0, 0, v2)
+L0406:         object_3:fist("r", 0.2)
+L0407:         object_3:fist("l", 0.2)
+L0408:         local v9 = floor(v1 / 3.141592653589793)
+L0409:         if object.mark ~= v9 then
+L0410:             object.mark = v9
+L0411:             object_2:event("whoosh", 0.6)
+L0412:         end
+L0413:     end
+L0414: }
+L0415: tbl_2.sink = {
+L0416:     len = 2.9,
+L0417:     f = function(object, object_2, object_3, param4, param5, param6, param7)
+L0418:         local v1
+L0419:         if param7 then
+L0420:             v1 = sin(param4 * 2.6) * 0.22 + 0.72
+L0421:         else
+L0422:             v1 = E.s(param4, 0.05, 0.95) * (1 - E.back(param4, 2.25, 2.6))
+L0423:         end
+L0424:         stare(object_2, param6, 1)
+L0425:         object_3:look(sin(param4 * 3.4) * 34 * param5 * (param7 and 0.5 or E.hold(param4, 0.9, 1.1, 2, 2.2)), 0, 0)
+L0426:         local v2 = param5 * min(1, v1 * 1.4)
+L0427:         local r = tbl.r
+L0428:         object_3:set(r.uarm, 0, 0, -100, v2)
+L0429:         object_3:set(r.farm, -20, 0, 0, v2)
+L0430:         local v3 = param5 * min(1, v1 * 1.4)
+L0431:         local l = tbl.l
+L0432:         object_3:set(l.uarm, 0, 0, 100, v3)
+L0433:         object_3:set(l.farm, -20, 0, 0, v3)
+L0434:         object_2.cf = object_2.cf - new_2(0, (object_3.rest[object_3.index.head].Y - 0.05 * object_3.scale) * v1 * param5, 0)
+L0435:         if not (param4 > 0.1) then return end
+L0436:         local v4
+L0437:         if param7 then
+L0438:             v4 = floor((param4 * 2.6 + 1.5707963267948966) / 6.283185307179586)
+L0439:         else
+L0440:             v4 = param4 > 2.25 and 2 or 1
+L0441:         end
+L0442:         local v5 = param4 > 2.25 and not param7 and "pop" or "gulp"
+L0443:         if object.mark ~= v4 then
+L0444:             object.mark = v4
+L0445:             object_2:event(v5 or "crack", 1)
+L0446:         end
+L0447:     end
+L0448: }
+L0449: tbl_2.swim = {
+L0450:     len = 3.3,
+L0451:     f = function(object, object_2, object_3, param4, param5, param6, param7)
+L0452:         local v1 = param7 and 1 or E.s(param4, 0, 0.6) * (1 - E.s(param4, 2.7, 3.25))
+L0453:         local height = object_3.height
+L0454:         local scale = object_3.scale
+L0455:         local v2 = param4 * 3.6
+L0456:         local v3 = v2 / 6.283185307179586 % 1
+L0457:         local v4 = clamp((gap(object_2, param6) - 2.6) / 4.6, 0, 1)
+L0458: 
+L0459:         object_2.cf = object_2.cf * new(0, height * 0.5 + (sin(v2) * 0.28 + 5.1 - height * 0.5) * v1, (v4 * 2 + sin(v2 + 0.6) * 0.45 * v4) * v1) * Angles(rad(v4 * 46 + 34) * v1, 0, sin(v2 * 0.5) * 0.1 * v1) * new(0, -height * 0.5, 0)
+L0460:         object_3:set("spine", 0, 0, 0, v1)
+L0461:         object_3:set("chest", 0, 0, 0, v1)
+L0462:         stare(object_2, param6, 1, nil, -76)
+L0463:         local v5 = E.hold(v3, 0.1, 0.42, 0.5, 0.72)
+L0464:         local v6 = E.hold(v3, 0.4, 0.66, 0.72, 0.98)
+L0465:         local v7 = -172 + 40 * v6
+L0466:         local v8 = -8 - 86 * v5
+L0467:         local v9 = -96 * v6
+L0468:         local v10 = v1 * param5
+L0469:         local r = tbl.r
+L0470:         object_3:set(r.uarm, v7, 0, v8, v10)
+L0471:         object_3:set(r.farm, v9, 0, 0, v10)
+L0472:         local v11 = -172 + 40 * v6
+L0473:         local v12 = 8 + 86 * v5
+L0474:         local v13 = -96 * v6
+L0475:         local v14 = v1 * param5
+L0476:         local l = tbl.l
+L0477:         object_3:set(l.uarm, v11, 0, v12, v14)
+L0478:         object_3:set(l.farm, v13, 0, 0, v14)
+L0479:         object_3:set("rthigh", -52 * v6, 0, -34 * v6, v1 * param5)
+L0480:         object_3:set("lthigh", -52 * v6, 0, 34 * v6, v1 * param5)
+L0481:         object_3:set("rshin", 88 * v6 + 6, 0, 0, v1 * param5)
+L0482:         object_3:set("lshin", 88 * v6 + 6, 0, 0, v1 * param5)
+L0483:         object_3:set("rfoot", 40, 0, 0, v1 * param5)
+L0484:         object_3:set("lfoot", 40, 0, 0, v1 * param5)
+L0485:         local v15 = floor(v2 / 6.283185307179586)
+L0486:         if object.mark ~= v15 then
+L0487:             object.mark = v15
+L0488:             object_2:event("whoosh", 0.7)
+L0489:         end
+L0490:     end
+L0491: }
+L0492: tbl_2.grow = {
+L0493:     len = 2.9,
+L0494:     rig = false,
+L0495:     f = function(object, object_2, object_3, param4, param5, param6, param7)
+L0496:         stare(object_2, param6, 1)
+L0497:         local v1 = param4 * 4.4
+L0498: 
+L0499:         object_2.grow = min(1 + (sin(v1) > 0 and 0.52 or 0.44) * sin(v1) * param5, 10.8 / object_3.height)
+L0500:         object_3:bow(sin(v1) * -10 * param5, 0, 0)
+L0501:         object_3:add("ruarm", 0, 0, max(0, (sin(v1))) * -26 * param5)
+L0502:         object_3:add("luarm", 0, 0, max(0, (sin(v1))) * 26 * param5)
+L0503:         local v2 = floor(v1 / 3.141592653589793)
+L0504:         if object.mark ~= v2 then
+L0505:             object.mark = v2
+L0506:             object_2:event("whoosh", 0.7)
+L0507:         end
+L0508:     end
+L0509: }
+L0510: tbl_2.plank = {
+L0511:     len = 3.1,
+L0512:     f = function(object, object_2, object_3, param4, param5, param6, param7)
+L0513:         local v1 = param7 and 1 or E.s(param4, 0.05, 0.6) * (1 - E.back(param4, 2.6, 2.9))
+L0514:         local v2
+L0515:         if param7 then
+L0516:             v2 = param4 * 2.3
+L0517:         else
+L0518:             v2 = param4 * 2.7 - 0.9
+L0519:         end
+L0520:         object_3:reset()
+L0521:         local r = tbl.r
+L0522:         object_3:set(r.uarm, 0, 0, -3, 1)
+L0523:         object_3:set(r.farm, 0, 0, 0, 1)
+L0524:         local l = tbl.l
+L0525:         object_3:set(l.uarm, 0, 0, 3, 1)
+L0526:         object_3:set(l.farm, 0, 0, 0, 1)
+L0527:         local v3 = clamp((gap(object_2, param6) - 2.1) / object_3.height, 0.06, 0.83)
+L0528:         local v4 = math.asin(v3)
+L0529: 
+L0530:         object_2.cf = object_2.cf * new(0, 0, 0.4 * object_3.scale) * Angles(v4 * (cos(2 * v2) * 0.5 + 0.5) * v1, 0, sin(v2) * 0.92 * v1) * new(0, 0, -0.4 * object_3.scale)
+L0531:         stare(object_2, param6, 1)
+L0532:         local v5 = floor(v2 / 3.141592653589793)
+L0533:         if object.mark ~= v5 then
+L0534:             object.mark = v5
+L0535:             object_2:event("creak", 1)
+L0536:         end
+L0537:         if param4 > 2.75 and not param7 then
+L0538:             local told = object.told
+L0539:             if bit32.band(told, 1) == 0 then
+L0540:                 object.told = object.told + 1
+L0541:                 object_2:event("knock", 1)
+L0542:             end
+L0543:         end
+L0544:     end
+L0545: }
+L0546: local tbl_8 = {
+L0547:     { 0, 0 },
+L0548:     { 0.5, 0.5 },
+L0549:     { 2.2, 0.6 },
+L0550:     { 2.7, 0.1 }
+L0551: }
+L0552: 
+L0553: tbl_2.mouth = {
+L0554:     len = 2.8,
+L0555:     rig = false,
+L0556:     f = function(object, object_2, object_3, param4, param5, param6, param7)
+L0557:         local v1
+L0558:         if param7 then
+L0559:             v1 = sin(param4 * 5) * 0.05 + 0.56
+L0560:         else
+L0561:             v1 = E.lin(param4, tbl_8)
+L0562:         end
+L0563:         object_3:reset()
+L0564:         object_2:move("attack")(object_3, v1, object_2.a)
+L0565:         stare(object_2, param6, 0.8)
+L0566:         if param4 > 0.25 then
+L0567:             local told = object.told
+L0568:             if bit32.band(told, 1) == 0 then
+L0569:                 object.told = object.told + 1
+L0570:                 object_2:event("crack", 1)
+L0571:             end
+L0572:         end
+L0573:     end
+L0574: }
+L0575: local tbl_9 = {
+L0576:     M85 = "mouth",
+L0577:     M87 = "rubber",
+L0578:     M88 = "mouth",
+L0579:     M89 = "grow",
+L0580:     M90 = "swim",
+L0581:     M92 = "mouth",
+L0582:     M93 = "arms",
+L0583:     M94 = "bat",
+L0584:     M95 = "top",
+L0585:     M96 = "neck",
+L0586:     M97 = "crab",
+L0587:     M99 = "stuck",
+L0588:     M100 = "back",
+L0589:     M151 = "mouth",
+L0590:     M152 = "sink",
+L0591:     M153 = "top",
+L0592:     M154 = "neck",
+L0593:     M156 = "rubber",
+L0594:     M157 = "bat",
+L0595:     M158 = "spin",
+L0596:     M159 = "grow",
+L0597:     M161 = "swim",
+L0598:     M188 = "plank",
+L0599:     M193 = "sink",
+L0600:     M202 = "grow"
+
+=== LACAK ANOMALI LIFT CTE3 v3.1 (PART 2: PLAY UNCUT & CARDS) ===
+
+=== CLIENT Play (L165..L665) ===
+[LINES 165..665 of 2403]
+L0165:     if v2 then
+L0166:         local v3 = v2.silentTill or 0
+L0167:         local v4 = v8
+L0168: 
+L0169:         v2.silentTill = math.max(v3, v4)
+L0170:     end
+L0171:     Safe.call("one after the other", v1.fn)
+L0172: end
+L0173: 
+L0174: local function alone()
+L0175:     return #Riders.list <= 1
+L0176: end
+L0177: 
+L0178: local tbl_5 = {
+L0179:     admin = function()
+L0180:         if tbl_3.Admin == nil then
+L0181:             tbl_3.Admin = v7 and Safe.need(v7, "Admin") or false
+L0182:         end
+L0183:         local v1 = tbl_3.Admin or nil
+L0184:         if v1 then
+L0185:             local tbl = {
+L0186:                 riding = function()
+L0187:                     return Stage.on == true
+L0188:                 end
+L0189:             }
+L0190:             Safe.func("window Admin", v1, "offer", tbl)
+L0191:         end
+L0192:     end,
+L0193:     hello = function(object)
+L0194:         local v1 = object.profile or {}
+L0195:         if object.again then
+L0196:             module.carded = false
+L0197: 
+L0198:             Director.known = 0
+L0199:             v9 = nil
+L0200:         end
+L0201:         module.profile = v1
+L0202:         local known = Director.known
+L0203:         local v2 = v1.floors or 0
+L0204: 
+L0205:         Director.known = math.max(known, v2)
+L0206: 
+L0207:         module.novice = (v1.floors or 0) == 0
+L0208:         hud("known", Director.known)
+L0209:         hud("learned", v1.told)
+L0210:         if not Stage.on then
+L0211:             hud("pocket", v1.things)
+L0212:         end
+L0213:         local v5 = Safe.need(script.Parent, "Stock")
+L0214:         if v5 then
+L0215:             v5.chapter(v1.chapter)
+L0216:         end
+L0217:         if v6 then
+L0218:             local v7 = v1.quiet or 0
+L0219:             Safe.func("Sfx.mute", v6, "mute", v7 % 2 == 1)
+L0220:             local func = Safe.func
+L0221:             local v8 = v6
+L0222:             local v10 = v7 / 2
+L0223:             func("Buzz.off", v8, "still", math.floor(v10) % 2 == 1)
+L0224:         end
+L0225:         if v3 then
+L0226:             local v7 = v3
+L0227:             local v8 = (v1.quiet or 0) / 4
+L0228: 
+L0229:             v7.calmer = math.floor(v8) % 2 == 1
+L0230:         end
+L0231:         if not object.first or not v4 or module.carded then return end
+L0232:         module.carded = true
+L0233:         module.reading = true
+L0234:         module.toRead = {
+L0235:             at = Stage.now()
+L0236:         }
+L0237:     end,
+L0238:     ride = function(object)
+L0239:         local ride = module.ride
+L0240: 
+L0241:         module.ride = object
+L0242:         module.novice = nil
+L0243:         if Director.isOver and object.nextAt then
+L0244:             module.over()
+L0245:             Stage.cab("red", 0)
+L0246:             Stage.cab("lamp", "warm")
+L0247:             hud("mode", "ride")
+L0248:         end
+L0249:         Director.ride(object)
+L0250:         local tbl_2 = {}
+L0251:         for key, value in ipairs(object.riders or {}) do
+L0252:             tbl_2[key] = {
+L0253:                 id = value.id,
+L0254:                 name = value.name,
+L0255:                 away = value.rest
+L0256:             }
+L0257:         end
+L0258:         local v1 = module.rideId ~= object.id
+L0259: 
+L0260:         module.rideId = object.id
+L0261:         hud("riders", tbl_2, LocalPlayer.UserId)
+L0262:         if v4 and module.reading then
+L0263:             Safe.func("Cards.riders", v4, "riders", tbl_2)
+L0264:         end
+L0265:         local v2 = v1 or ride == nil and true or ride.chapter ~= object.chapter
+L0266:         local v3 = not v1
+L0267:         if v3 then
+L0268:             v3 = Director.tape ~= nil
+L0269:         end
+L0270:         if not v3 then
+L0271:             hud("hearts", object.hearts or 3, object.max or 3, v2)
+L0272:         end
+L0273:         hud("saved", object.saved or 0, not object.doors and 0 or object.goal or 15, v2)
+L0274:         local stop = Director.stop
+L0275:         local v5 = not v1 and stop ~= nil and not stop.gone
+L0276:         if v5 then
+L0277:             v5 = not stop.result
+L0278:         end
+L0279:         if not (v5 or v3) then
+L0280:             local v6 = object.floor or 1
+L0281:             hud("floor", math.max(1, v6), false)
+L0282:         end
+L0283:         hud("progress", object.door or 0, object.doors or 0)
+L0284:         local v6 = object.hearts or 3
+L0285:         local v8 = object.max or 3
+L0286:         local floor
+L0287:         if v5 or v3 then
+L0288:             floor = module.floor
+L0289:         else
+L0290:             local v9 = object.floor or 1
+L0291:             floor = math.max(1, v9)
+L0292:         end
+L0293:         module.hearts = v6
+L0294:         module.max = v8
+L0295:         module.floor = floor
+L0296:         if not v3 then
+L0297:             hands("screen", module.floor, module.hearts, module.max)
+L0298:         end
+L0299:         if object.me then
+L0300:             local perks = object.me.perks
+L0301:             if type(perks) == "table" then
+L0302:                 hud("perks", object.me.perks, v1)
+L0303:             end
+L0304:         end
+L0305:         if object.me then
+L0306:             local things = object.me.things
+L0307:             if type(things) == "table" then
+L0308:                 for _, value in ipairs(tbl) do
+L0309:                     module.things[value] = object.me.things[value] or 0
+L0310:                 end
+L0311:                 hud("things", module.things, nil)
+L0312:                 Stage.cab("things", module.things)
+L0313:                 if module.hand and (module.things[module.hand] or 0) <= 0 then
+L0314:                     module.empty()
+L0315:                 end
+L0316:             end
+L0317:         end
+L0318:         if v1 then
+L0319:             local v9 = object.look and object.look.button
+L0320:             if not v9 then
+L0321:                 v9 = module.profile.button or 0
+L0322:             end
+L0323:             hud("wear", v9)
+L0324:             hands("key", v9)
+L0325:             if object.look and object.look.charm then
+L0326:                 hands("charm", object.look.charm)
+L0327:             end
+L0328:             module.empty()
+L0329:         end
+L0330:         if not v1 then return end
+L0331:         module.pressed = false
+L0332:         hands("lamps", {}, #tbl_2, LocalPlayer.UserId, {})
+L0333:         hud("lamps", {}, #tbl_2, {})
+L0334:         if tbl_3.Window == nil then
+L0335:             tbl_3.Window = v7 and Safe.need(v7, "Window") or false
+L0336:         end
+L0337:         local v9 = tbl_3.Window or nil
+L0338:         if v9 then
+L0339:             Safe.func("windows of the hall", v9, "closeAll")
+L0340:         end
+L0341:     end,
+L0342:     stop = function(object)
+L0343:         if module.onRoof then
+L0344:             module.onRoof = nil
+L0345:             hud("mode", "ride")
+L0346:         end
+L0347:         module.token = object.token
+L0348:         module.pressed = false
+L0349:         module.need = nil
+L0350:         module.lit = nil
+L0351:         Director.stopAt(object)
+L0352:         hud("known", Director.known)
+L0353:         hud("ask", nil)
+L0354:         hud("lamps", {}, nil, {})
+L0355:         hands("lamps", {}, nil, LocalPlayer.UserId, {})
+L0356:         Director.lamps({})
+L0357:         module.floor = object.floor or module.floor
+L0358:         hud("floor", object.floor, false)
+L0359:         hud("progress", (object.door or 1) - 1, module.ride and module.ride.doors or 0)
+L0360:         hud("skip", nil)
+L0361:         hud("result", nil)
+L0362:         if v2 then
+L0363:             Safe.func("Input.enable", v2, "enable", "Skip", false)
+L0364:         end
+L0365:         hands("screen", module.floor, module.hearts, module.max)
+L0366:         hands("press", false)
+L0367:         hud("pressed", false)
+L0368:         local bonus = object.bonus
+L0369:         if type(bonus) == "table" then
+L0370:             local token = object.token
+L0371:             if bonus.bell then
+L0372:                 local after = Director.after
+L0373:                 local v1 = object.open + bonus.bell - Stage.now()
+L0374:                 after(math.max(0, v1), function()
+L0375:                     if module.token ~= token or not Director.stop or Director.stop.shut then return end
+L0376:                     Director.sound("ui:ding", nil, 1.3)
+L0377:                     Director.buzz("heart")
+L0378:                     hud("big", "big_bell", "alarm", 0.9)
+L0379:                 end)
+L0380:             end
+L0381:             if bonus.chill then
+L0382:                 local after = Director.after
+L0383:                 local v1 = object.open + 0.8 - Stage.now()
+L0384:                 after(math.max(0, v1), function()
+L0385:                     if module.token == token then
+L0386:                         for i = 0, 5 do
+L0387:                             Director.after(i * 0.16, function()
+L0388:                                 hands("tap")
+L0389:                                 Director.buzz("tick")
+L0390:                             end)
+L0391:                         end
+L0392:                         hud("toast", "bonus_chill", { "kit", 5 }, 2.4)
+L0393:                     end
+L0394:                 end)
+L0395:             end
+L0396:         end
+L0397:         if object.worth == 2 then
+L0398:             local function told()
+L0399:                 hud("big", "red_title", "alarm", 1.75, "red_note")
+L0400:             end
+L0401: 
+L0402:             local v1 = Safe.need(script.Parent, "Signs")
+L0403:             local v3, v4
+L0404:             if v1 and v1.ready then
+L0405:                 v3, v4 = Safe.func("Signs.fall", v1, "fall", {
+L0406:                     title = "red_title",
+L0407:                     note = "red_note",
+L0408:                     open = object.open,
+L0409:                     unseen = told
+L0410:                 })
+L0411:             else
+L0412:                 v3 = false
+L0413:                 v4 = false
+L0414:             end
+L0415:             if not (v3 and v4) then
+L0416:                 local after = Director.after
+L0417:                 local v5 = object.open - 1.15 - Stage.now()
+L0418:                 after(math.max(0, v5), told)
+L0419:             end
+L0420:         end
+L0421:         if not object.final then return end
+L0422:         local token = object.token
+L0423:         local after = Director.after
+L0424:         local v1 = object.open - 1.1 - Stage.now()
+L0425:         after(math.max(0, v1), function()
+L0426:             if module.token ~= token or Director.isOver then return end
+L0427:             hud("big", "last_floor", "alarm", 1.5)
+L0428:             Director.sound("alarm", nil, 0.8)
+L0429:             Director.buzz("heart")
+L0430:         end)
+L0431:     end,
+L0432:     door = function(param1)
+L0433:         Director.doorMoves(param1)
+L0434:         hud("door", param1)
+L0435:     end
+L0436: }
+L0437: 
+L0438: function module.quick()
+L0439:     local v1 = Stage.now()
+L0440:     if Stage.on or module.reading or v1 - (module.quickAt or -9) < 1.6 then return end
+L0441:     module.quickAt = v1
+L0442:     Wire.send("quick", {})
+L0443:     Director.buzz("tap")
+L0444: end
+L0445: 
+L0446: function tbl_5.lamps(object)
+L0447:     module.need = object.need
+L0448:     module.lit = object
+L0449:     hud("lamps", object.on, object.need, object.hold, object.weak)
+L0450:     hands("lamps", object.on, object.need, LocalPlayer.UserId, object.hold, object.weak)
+L0451:     if Stage.on then
+L0452:         Director.lamps(object)
+L0453:     end
+L0454:     local flag = false
+L0455:     for _, value in ipairs(object.on or {}) do
+L0456:         if value == LocalPlayer.UserId then
+L0457:             flag = true
+L0458:         end
+L0459:     end
+L0460:     if not Stage.on then
+L0461:         module.starting = flag
+L0462:     end
+L0463:     local v1
+L0464:     for _, value in ipairs(object.hold or {}) do
+L0465:         if value ~= LocalPlayer.UserId then
+L0466:             v1 = value
+L0467:         end
+L0468:     end
+L0469:     local v2 = v1 and v1 ~= module.holder and Stage.on and Stage.now() - (module.holdTold or 0) > 2.5 and Riders.get(v1)
+L0470:     if v2 then
+L0471:         module.holdTold = Stage.now()
+L0472:         hud("toast", {
+L0473:             "hold_by",
+L0474:             {
+L0475:                 name = v2.name
+L0476:             }
+L0477:         }, "wait", 1.8)
+L0478:     end
+L0479:     module.holder = v1
+L0480:     if not Stage.on or module.pressed == flag or not (Stage.now() - (module.pressAt or 0) > 0.6) then return end
+L0481:     module.pressed = flag
+L0482:     hud("pressed", flag)
+L0483:     hands("press", flag)
+L0484: end
+L0485: 
+L0486: function tbl_5.grip(object)
+L0487:     Director.grip(object)
+L0488:     if (object.power or 0) >= 1 then
+L0489:         hud("grip", nil)
+L0490:     else
+L0491:         hud("grip", {
+L0492:             count = object.count or object.taps,
+L0493:             need = object.need,
+L0494:             till = object.till,
+L0495:             power = object.power,
+L0496:             throw = Director.stop ~= nil and Director.stop.msg.brute == true and true or nil
+L0497:         })
+L0498:     end
+L0499:     if (object.power or 0) < 1 and module.pressed == false then
+L0500:         module.pressed = true
+L0501:     end
+L0502: end
+L0503: 
+L0504: function tbl_5.stuck(object)
+L0505:     if Director.Stuck then
+L0506:         Director.Stuck.message(object)
+L0507:     end
+L0508:     if object.done then
+L0509:         hud("grip", nil)
+L0510:     else
+L0511:         hud("grip", {
+L0512:             jam = true,
+L0513:             count = object.count,
+L0514:             need = object.need,
+L0515:             till = object.till
+L0516:         })
+L0517:         hud("red", 0)
+L0518:         module.pressed = true
+L0519:     end
+L0520: end
+L0521: 
+L0522: tbl_5.watch = Director.watching
+L0523: 
+L0524: local function forward()
+L0525:     local v1 = Riders.own()
+L0526:     if not v1 or not Stage.here or v1.Sit or Riders.floating or Riders.walking() or Director.attacking or Director.falling or Director.isOver or v1.MoveDirection.Magnitude > 0.1 then return end
+L0527:     local v2 = 1
+L0528:     for key, value in ipairs(Riders.list) do
+L0529:         if value.id == LocalPlayer.UserId then
+L0530:             v2 = key
+L0531:         end
+L0532:     end
+L0533:     local Position = Stage.Config.stand(v2).Position
+L0534:     local mine = Riders.mine
+L0535:     if mine then
+L0536:         mine = Riders.mine.at
+L0537:     end
+L0538:     if mine and mine.Z - Position.Z > 2.5 then
+L0539:         Riders.walk(Stage.point(Position), 1.4)
+L0540:     end
+L0541: end
+L0542: 
+L0543: local tbl_6 = {
+L0544:     left = "why_person",
+L0545:     breach = "why_monster"
+L0546: }
+L0547: 
+L0548: function tbl_5.result(object)
+L0549:     Director.result(object)
+L0550:     if object.outcome == "breach" then
+L0551:         Director.after(3.6, forward)
+L0552:     end
+L0553:     local trip = Director.trip
+L0554:     if object.fall and trip and trip.drop then
+L0555:         local after = Director.after
+L0556:         local v3 = trip.from - Stage.now()
+L0557:         after(math.max(0, v3), function()
+L0558:             if not (Director.isOver or Director.falling) then
+L0559:                 hud("big", object.fall == 2 and "fall_again" or "free_fall", "alarm", 1.15)
+L0560:             end
+L0561:         end)
+L0562:     end
+L0563:     local lit = module.lit
+L0564:     if lit and lit.hold and #lit.hold > 0 then
+L0565:         hud("lamps", lit.on, lit.need, {}, lit.weak)
+L0566:         hands("lamps", lit.on, lit.need, LocalPlayer.UserId, {}, lit.weak)
+L0567:         Director.lamps({
+L0568:             on = lit.on
+L0569:         })
+L0570:     end
+L0571:     hud("grip", nil)
+L0572:     hud("ask", nil)
+L0573:     module.hearts = object.hearts or module.hearts
+L0574:     module.last = {
+L0575:         outcome = object.outcome,
+L0576:         mine = object.by == LocalPlayer.UserId
+L0577:     }
+L0578:     local why
+L0579:     if object.outcome == "ok" or object.outcome == "empty" then
+L0580:         why = nil
+L0581:     elseif object.why then
+L0582:         why = object.why
+L0583:     elseif object.line and object.args then
+L0584:         why = { object.line, object.args }
+L0585:     else
+L0586:         why = object.line or tbl_6[object.outcome]
+L0587:     end
+L0588:     module.why = why
+L0589:     local count = 0
+L0590:     for _ in pairs(object.slots or {}) do
+L0591:         count = count + 1
+L0592:     end
+L0593:     local name
+L0594:     if object.by and not (#Riders.list <= 1) then
+L0595:         name = Riders.get(object.by)
+L0596:         if name then
+L0597:             name = name.name
+L0598:         end
+L0599:     else
+L0600:         name = nil
+L0601:     end
+L0602:     local v3 = object.outcome == "breach" and 1.9 or object.outcome == "left" and 0.5 or 0.15
+L0603:     if object.why and object.line then
+L0604:         module.linesTill = Stage.now() + v3 + 4.4
+L0605:     end
+L0606:     local v4 = object.delta or 0
+L0607:     local v5
+L0608:     if v4 == 0 then
+L0609:         v5 = false
+L0610:     else
+L0611:         local v6
+L0612:         if v1 then
+L0613:             local func = Safe.func
+L0614:             local v7 = "Hud.heart"
+L0615:             local v8 = v1
+L0616:             local v9 = "heart"
+L0617:             local hearts = object.hearts
+L0618:             local v10 = object.max or module.max
+L0619:             local tbl = {
+L0620:                 victim = 0,
+L0621:                 why = 0,
+L0622:                 delta = v4,
+L0623:                 wait = v4 > 0 and 0.5 or object.outcome == "breach" and 2.25 or 1.05
+L0624:             }
+L0625:             local name_2
+L0626:             if v4 < 0 and object.outcome == "breach" and object.args then
+L0627:                 name_2 = object.args.name
+L0628:             else
+L0629:                 name_2 = nil
+L0630:             end
+L0631:             tbl.victim = name_2
+L0632:             local line
+L0633:             if v4 > 0 then
+L0634:                 if object.line and object.line ~= "plus_heart" then
+L0635:                     if object.args then
+L0636:                         line = { object.line, object.args }
+L0637:                     else
+L0638:                         line = object.line
+L0639:                     end
+L0640:                 else
+L0641:                     line = nil
+L0642:                 end
+L0643:             elseif object.outcome == "breach" then
+L0644:                 line = nil
+L0645:             else
+L0646:                 line = object.why or tbl_6[object.outcome]
+L0647:             end
+L0648:             tbl.why = line
+L0649:             v5, v6 = func(v7, v8, v9, hearts, v10, tbl)
+L0650:         else
+L0651:             v5 = false
+L0652:             v6 = false
+L0653:         end
+L0654:         if v5 then
+L0655:             v5 = v6 == true
+L0656:         end
+L0657:     end
+L0658:     local stop = Director.stop
+L0659:     local v6 = stop and stop.msg
+L0660:     if v6 then
+L0661:         v6 = stop.msg.dice
+L0662:     end
+L0663:     if object.dice == "gift" and v6 and v6.got then
+L0664:         hud("got", v6.got, {
+L0665:             from = "dice",
+
+=== CLIENT Cards ===
+[LINES 1..700 of 981]
+L0001: local Skin = require(script.Parent:WaitForChild("Skin"))
+L0002: local Input = require(script.Parent:WaitForChild("Input"))
+L0003: local module = {}
+L0004: local color = Skin.color
+L0005: local fromOffset = UDim2.fromOffset
+L0006: local new = Vector2.new
+L0007: local fromRGB = Color3.fromRGB
+L0008: local node = Skin.node
+L0009: local unit = Skin.unit
+L0010: local soft = Skin.soft
+L0011: local over = Skin.over
+L0012: local sin = math.sin
+L0013: local max = math.max
+L0014: local min = math.min
+L0015: local floor = math.floor
+L0016: local exp = math.exp
+L0017: local v1, v2
+L0018: local tbl = {}
+L0019: local v3 = 4
+L0020: local v4
+L0021: task.spawn(function()
+L0022:     local Windows = script.Parent:WaitForChild("Windows", 20)
+L0023:     if Windows then
+L0024:         Windows = Windows:WaitForChild("HallFigure", 20)
+L0025:     end
+L0026:     local success, result = pcall(function()
+L0027:         local v1 = Windows
+L0028:         if v1 then
+L0029:             v1 = require(Windows)
+L0030:         end
+L0031:         return v1
+L0032:     end)
+L0033:     v4 = success and result and result or nil
+L0034: end)
+L0035: 
+L0036: local function leaf(param1, param2, param3, param4, param5)
+L0037:     local v1 = Skin.fill(param1, "Leaf" .. param5, param2, 0, param3, param4, 6, fromRGB(44, 32, 24), 1)
+L0038:     local v2 = floor(param4 * 0.2)
+L0039:     local v3 = Skin.fill(v1, "Glass", 6, 6, param3 - 12, param4 - v2 - 10, 1, fromRGB(196, 222, 226), 0.95)
+L0040:     for i = 1, 5 do
+L0041:         Skin.fill(v3, "Wire", (param3 - 12) * i / 6, 0, 1, param4 - v2 - 10, 2, color.ink, 0.62)
+L0042:     end
+L0043:     for i = 1, 5 do
+L0044:         Skin.fill(v3, "Wire", 0, (param4 - v2 - 10) * i / 6, param3 - 12, 1, 2, color.ink, 0.62)
+L0045:     end
+L0046:     local v4 = Skin.fill(v3, "Shine", 0, 0, param3 - 12, param4 - v2 - 10, 3, color.white, 0)
+L0047:     Skin.shade(v4, {
+L0048:         { 0, 0.9 },
+L0049:         { 0.34, 0.97 },
+L0050:         { 0.36, 0.87 },
+L0051:         { 0.46, 0.87 },
+L0052:         { 0.48, 0.98 },
+L0053:         { 1, 0.99 }
+L0054:     }, 24)
+L0055:     for _, value in ipairs({
+L0056:         {
+L0057:             0,
+L0058:             0,
+L0059:             param3,
+L0060:             6
+L0061:         },
+L0062:         {
+L0063:             0,
+L0064:             0,
+L0065:             6,
+L0066:             param4
+L0067:         },
+L0068:         {
+L0069:             param3 - 6,
+L0070:             0,
+L0071:             6,
+L0072:             param4
+L0073:         },
+L0074:         {
+L0075:             0,
+L0076:             param4 - v2 - 4,
+L0077:             param3,
+L0078:             v2 + 4
+L0079:         }
+L0080:     }) do
+L0081:         local v5 = Skin.fill(v1, "Bar", value[1], value[2], value[3], value[4], 4, color.white)
+L0082:         Skin.gradient(v5, fromRGB(96, 70, 46), fromRGB(44, 31, 22))
+L0083:     end
+L0084:     Skin.fill(v1, "Line", 5, param4 - v2 - 5, param3 - 10, 2, 5, color.brass)
+L0085:     local v5 = Skin.fill(v1, "Grip", param5 ~= 1 and 8 or param3 - 13, param4 * 0.42, 5, param4 * 0.2, 6, color.brass, 0, 0.5)
+L0086:     Skin.stroke(v5, 1, color.ink)
+L0087:     return v1
+L0088: end
+L0089: 
+L0090: local function stage(param1, param2, param3, param4, param5)
+L0091:     local tbl = {
+L0092:         w = param2,
+L0093:         h = param3
+L0094:     }
+L0095:     local v1 = Skin.fill(param1, "Stage", 0, 0, param2, param3, 2, color.ink, 0, 10)
+L0096:     v1.ClipsDescendants = true
+L0097: 
+L0098:     tbl.root = v1
+L0099:     local v2 = floor(param2 * (param2 > 420 and 0.19 or 0.17))
+L0100:     local v3 = param2 - v2 * 2
+L0101: 
+L0102:     tbl.side = v2
+L0103:     tbl.dw = v3
+L0104:     local v4 = Skin.fill(v1, "Door", v2, 0, v3, param3, 2, color.ink)
+L0105:     v4.ClipsDescendants = true
+L0106: 
+L0107:     tbl.door = v4
+L0108:     tbl.eye = param3 * (param5 or 0.4)
+L0109:     if param4 then
+L0110:         local v5 = max(v3 * 1.2 / 0.5395, param3 * 1.75)
+L0111:         local v6 = v5 * 0.5628
+L0112:         local v7 = Skin.picture(v4, "Hall", param4, v3 / 2 - v5 * 0.497, tbl.eye - v6 * 0.436, v5, v6, 1)
+L0113:         v7.ScaleType = Enum.ScaleType.Stretch
+L0114: 
+L0115:         tbl.hall = v7
+L0116:     end
+L0117:     local v5 = leaf(v4, -v3 / 2, v3 / 2, param3, 1)
+L0118:     local v6 = leaf(v4, v3, v3 / 2, param3, 2)
+L0119: 
+L0120:     tbl.left = v5
+L0121:     tbl.right = v6
+L0122: 
+L0123:     function tbl.doors(param1)
+L0124:         tbl.shut = param1
+L0125:         local left = tbl.left
+L0126:         local right = tbl.right
+L0127:         local position = fromOffset(-v3 / 2 * (1 - param1), 0)
+L0128:         local position_2 = fromOffset(v3 - v3 / 2 * param1, 0)
+L0129: 
+L0130:         left.Position = position
+L0131: 
+L0132:         right.Position = position_2
+L0133:     end
+L0134: 
+L0135:     tbl.doors(0)
+L0136:     for i = 1, 2 do
+L0137:         local v7 = Skin.fill(v1, "Wall" .. i, i == 1 and 0 or param2 - v2, 0, v2, param3, 4, color.white)
+L0138:         Skin.gradient(v7, color.wood3, color.deep)
+L0139:         for i_2 = 1, 3 do
+L0140:             Skin.fill(v7, "Gap", 0, param3 * i_2 / 4, v2, 2, 1, color.ink, 0.4)
+L0141:         end
+L0142:         Skin.fill(v7, "Brass", i ~= 1 and 0 or v2 - 4, 0, 4, param3, 3, color.brass)
+L0143:         Skin.fill(v7, "Ink", i ~= 1 and 4 or v2 - 6, 0, 2, param3, 3, color.ink, 0.2)
+L0144:         tbl["wall" .. i] = v7
+L0145:     end
+L0146: 
+L0147:     return tbl
+L0148: end
+L0149: 
+L0150: local function key(object, param2)
+L0151:     local v1 = object.side / 2 + 2
+L0152:     local v2 = object.h * 0.56
+L0153:     local v3 = node("Frame", object.wall2, "CloseKey", v1, v2, param2, param2, 5)
+L0154:     v3.AnchorPoint = new(0.5, 0.5)
+L0155:     local v4 = Skin.fill(v3, "Ring", -3, -3, param2 + 6, param2 + 6, 0, color.deep, 0, 0.5)
+L0156:     local v5 = Skin.stroke(v4, 2.5, color.brass)
+L0157:     Skin.picture(v3, "Cap", { "close", 1 }, param2 * 0.1, param2 * 0.1, param2 * 0.8, param2 * 0.8, 1)
+L0158:     Skin.picture(v3, "Teeth", { "close", 0 }, 0, 0, param2, param2, 2)
+L0159:     Skin.label(v3, "Word", param2 * 0.16, param2 * 0.3, param2 * 0.68, param2 * 0.4, 3, "close", floor(param2 * 0.38), color.cream, {
+L0160:         line = 1.4,
+L0161:         min = 6
+L0162:     })
+L0163:     local v6 = Skin.zoom(v3)
+L0164:     local v7 = Skin.picture(object.root, "Hand", { "icons", "tap" }, 0, 0, param2 * 0.8, param2 * 0.8, 9)
+L0165:     v7.AnchorPoint = new(0.5, 0.1)
+L0166:     v7.Rotation = 0
+L0167:     local v8 = object.w - object.side + v1
+L0168:     local tbl = {
+L0169:         root = v3,
+L0170:         press = function(param1)
+L0171:             v6.Scale = 1 - 0.1 * soft(0.8, 1, param1)
+L0172:             local v1
+L0173:             if param1 > 0.85 then
+L0174:                 v1 = color.green
+L0175:             else
+L0176:                 v1 = color.brass
+L0177:             end
+L0178:             v5.Color = v1
+L0179: 
+L0180:             v7.Position = fromOffset(v8 + 3, v2 - param2 * 0.62 - param2 * 0.55 * (1 - param1))
+L0181:             v7.ImageTransparency = 0
+L0182:         end
+L0183:     }
+L0184: 
+L0185:     v7.Rotation = 0
+L0186:     tbl.press(0)
+L0187:     return tbl
+L0188: end
+L0189: 
+L0190: local function runner(object, param2, param3, param4)
+L0191:     local v1 = node("Frame", object.door, "Runner", object.dw / 2, 0, 10, 10, 3)
+L0192:     v1.AnchorPoint = new(0.5, 1)
+L0193:     local v2 = Skin.zoom(v1)
+L0194:     local v3 = param4 * 0.82
+L0195: 
+L0196:     v1.Size = fromOffset(v3, param4)
+L0197:     local tbl = {
+L0198:         root = v1,
+L0199:         zoom = v2
+L0200:     }
+L0201:     if v4 then
+L0202:         local new_2 = v4.new
+L0203:         local success, result = pcall(new_2, v1, {
+L0204:             x = 0,
+L0205:             y = 0,
+L0206:             z = 1,
+L0207:             foot = false,
+L0208:             turn = 0,
+L0209:             air = 1.08,
+L0210:             name = "Living",
+L0211:             w = v3,
+L0212:             h = param4,
+L0213:             id = param2,
+L0214:             moves = param3
+L0215:         })
+L0216:         if success and result then
+L0217:             tbl.figure = result
+L0218:         end
+L0219:     end
+L0220:     if not tbl.figure then
+L0221:         local Faces = script.Parent:FindFirstChild("Faces")
+L0222:         local success, result = pcall(function()
+L0223:             local v1 = Faces
+L0224:             if v1 then
+L0225:                 v1 = require(Faces).figure(param2)
+L0226:             end
+L0227:             return v1
+L0228:         end)
+L0229: 
+L0230:         tbl.flat = Skin.picture(v1, "Drawing", not success and { "icons", 0 } or result, 0, 0, v3, param4, 1)
+L0231:     end
+L0232: 
+L0233:     function tbl.play(param1)
+L0234:         if not tbl.figure or tbl.now == param1 then return end
+L0235:         tbl.now = param1
+L0236: 
+L0237:         local function fn()
+L0238:             tbl.figure:play({ param1 })
+L0239:         end
+L0240: 
+L0241:         pcall(fn)
+L0242:     end
+L0243: 
+L0244:     function tbl.place(param1, param2, param3)
+L0245:         local v3 = 1 / max(0.2, param1)
+L0246: 
+L0247:         v2.Scale = v3
+L0248:         local v4
+L0249:         if tbl.figure then
+L0250:             v4 = 0
+L0251:         else
+L0252:             local v5 = sin((param3 or 0) * 13)
+L0253:             v4 = math.abs(v5) * 7 * v3
+L0254:         end
+L0255:         v1.Position = fromOffset(object.dw / 2 + (param2 or 0) * v3, object.eye + (object.h * 1.08 - object.eye) * v3 - v4)
+L0256:         if tbl.flat then
+L0257:             tbl.flat.Rotation = sin((param3 or 0) * 13) * 3.5
+L0258:         end
+L0259:     end
+L0260: 
+L0261:     return tbl
+L0262: end
+L0263: 
+L0264: local function sign(object, param2, param3)
+L0265:     local v1 = node("Frame", object.door, "Sign", object.dw / 2, 0, 190, 44, 8)
+L0266:     v1.AnchorPoint = new(0.5, 1)
+L0267:     Skin.label(v1, "Word", 0, 0, 190, 34, 2, param2, 34, param3, {
+L0268:         line = 2.6,
+L0269:         min = 12
+L0270:     })
+L0271:     for _, value in ipairs({
+L0272:         { color.ink, 7.5, -1 },
+L0273:         { param3, 4.5, 0 }
+L0274:     }) do
+L0275:         Skin.line(v1, 87, 34, 95, 42, value[2], value[1], 3 + value[3])
+L0276:         Skin.line(v1, 95, 42, 103, 34, value[2], value[1], 3 + value[3])
+L0277:     end
+L0278: 
+L0279:     return {
+L0280:         root = v1,
+L0281:         zoom = Skin.zoom(v1)
+L0282:     }
+L0283: end
+L0284: 
+L0285: local function badge(object, param2, param3, param4, param5)
+L0286:     local fill = Skin.fill
+L0287:     local root = object.root
+L0288:     local v1 = "Seal"
+L0289:     local v2 = 10
+L0290:     local v3
+L0291:     if param2 then
+L0292:         v3 = color.leaf
+L0293:     else
+L0294:         v3 = color.blood
+L0295:     end
+L0296:     local v4 = fill(root, v1, param3, param4, param5, param5, v2, v3, 0, 0.5)
+L0297:     v4.AnchorPoint = new(0.5, 0.5)
+L0298:     Skin.stroke(v4, 3, color.cream)
+L0299:     if param2 then
+L0300:         Skin.tick(v4, param5 / 2, param5 / 2, param5 * 0.56, param5 * 0.14, color.white, 2)
+L0301:     else
+L0302:         Skin.cross(v4, param5 / 2, param5 / 2, param5 * 0.38, param5 * 0.14, color.white, 2)
+L0303:     end
+L0304:     v4.Visible = false
+L0305:     return {
+L0306:         root = v4,
+L0307:         zoom = Skin.zoom(v4)
+L0308:     }
+L0309: end
+L0310: 
+L0311: local function come(object, param2, param3)
+L0312:     local v1 = param2 - param3
+L0313:     object.root.Visible = v1 >= 0
+L0314:     if v1 >= 0 then
+L0315:         object.zoom.Scale = max(0.01, Skin.still() and 1 or over(v1 / 0.28))
+L0316:     end
+L0317: end
+L0318: 
+L0319: local tbl_2 = {
+L0320:     function(param1, param2, param3)
+L0321:         local v1 = stage(param1, param2, param3, "rbxassetid://117119212781052")
+L0322:         local v2 = runner(v1, "H91", { "run" }, param3 * 1.02)
+L0323:         local v3 = sign(v1, "label_let_in", color.green)
+L0324:         local v4 = badge(v1, true, param2 - v1.side / 2, param3 * 0.45, (min(62, v1.side * 0.66)))
+L0325:         Skin.picture(v1.wall1, "Person", { "icons", "person" }, v1.side / 2 - 17, param3 * 0.28, 34, 34, 5)
+L0326:         local v5 = Skin.label(v1.wall1, "Count", 4, param3 * 0.28 + 34, v1.side - 12, 36, 5, "0 / 15", 30, color.cream, {
+L0327:             line = 1.6
+L0328:         })
+L0329:         return function(param1, callback)
+L0330:             local v6 = unit(param1 / 1.35)
+L0331:             local v7 = 5.6 - 4.45 * v6
+L0332:             v2.place(v7, 0, not (v6 < 1) and 0 or param1)
+L0333:             v2.play(v6 < 1 and "run" or "thank")
+L0334:             v3.root.Position = fromOffset(v1.dw / 2, (max(46, v2.root.Position.Y.Offset - param3 * 0.98 / v7 - 2)))
+L0335:             v3.root.Visible = param1 < 1.12
+L0336:             v3.zoom.Scale = 0.62 + 0.38 * v6
+L0337:             local v8 = param1 - 1.42
+L0338:             v4.root.Visible = v8 >= 0
+L0339:             if v8 >= 0 then
+L0340:                 v4.zoom.Scale = max(0.01, Skin.still() and 1 or over(v8 / 0.28))
+L0341:             end
+L0342:             if param1 > 1.42 then
+L0343:                 callback("in", function()
+L0344:                     Skin.write(v5, "1 / 15")
+L0345:                     Skin.pop(v5, 1.6, 0.3)
+L0346:                     Skin.cue("ding", 0.5)
+L0347:                 end)
+L0348:             end
+L0349:         end
+L0350:     end,
+L0351:     function(param1, param2, param3)
+L0352:         local v1 = stage(param1, param2, param3, "rbxassetid://98662394890430")
+L0353:         local v2 = runner(v1, "M102", { "rush" }, param3 * 1.1)
+L0354:         local v3 = sign(v1, "label_keep_out", color.red)
+L0355:         local v4 = key(v1, (min(64, v1.side * 0.72)))
+L0356:         local v5 = Skin.picture(v1.door, "Crack", { "crack" }, v1.dw * 0.5 - param3 * 0.62, -param3 * 0.14, param3 * 1.24, param3 * 1.24, 7)
+L0357:         v5.ImageTransparency = 1
+L0358:         return function(param1, callback)
+L0359:             local v6 = unit(param1 / 1.28)
+L0360:             local v7 = 5.4 - 4.25 * v6
+L0361:             local v8 = param1 - 1.28
+L0362:             local v9 = (not (v8 > 0) or Skin.still()) and 0 or sin(v8 * 46) * 5 * exp(-v8 * 4.5)
+L0363:             v2.place(v7, v9, not (v6 < 1) and 0 or param1)
+L0364:             v2.play(v6 < 1 and "rush" or "grip")
+L0365:             v3.root.Position = fromOffset(v1.dw / 2, (max(46, v2.root.Position.Y.Offset - param3 * 1.04 / v7 - 2)))
+L0366:             v3.root.Visible = param1 < 1.2
+L0367:             local press = v4.press
+L0368:             local v10
+L0369:             if param1 < 1.02 then
+L0370:                 v10 = soft(0.55, 1.02, param1)
+L0371:             else
+L0372:                 v10 = 1 - soft(1.35, 1.7, param1)
+L0373:             end
+L0374:             press(v10)
+L0375:             v1.doors(soft(1.02, 1.2, param1) ^ 2)
+L0376:             if param1 > 1.02 then
+L0377:                 callback("press", function()
+L0378:                     Skin.cue("tap", 0.6)
+L0379:                 end)
+L0380:             end
+L0381:             if param1 > 1.2 then
+L0382:                 callback("slam", function()
+L0383:                     Skin.cue("thud", 0.7)
+L0384:                 end)
+L0385:             end
+L0386:             v1.door.Position = fromOffset(v1.side + v9 * 0.7, 0)
+L0387:             v5.ImageTransparency = v8 > 0 and 0.1 or 1
+L0388:         end
+L0389:     end,
+L0390:     function(param1, param2, param3)
+L0391:         local v1 = stage(param1, param2, param3, "rbxassetid://117119212781052")
+L0392:         local v2 = runner(v1, "M71", { "walk" }, param3 * 1.05)
+L0393:         local v3 = key(v1, (min(64, v1.side * 0.72)))
+L0394:         local tbl = {}
+L0395:         local v4 = min(38, v1.dw / 7)
+L0396:         local v5 = Skin.fill(v1.root, "Bar", param2 / 2, 8, v4 * 4 + 46, v4 + 14, 9, color.ink, 0.2, 0.5)
+L0397:         v5.AnchorPoint = new(0.5, 0)
+L0398:         Skin.stroke(v5, 2, color.brass)
+L0399:         for key_2, value in ipairs({
+L0400:             "Y",
+L0401:             "M",
+L0402:             "T",
+L0403:             "Z"
+L0404:         }) do
+L0405:             local v6 = Skin.fill(v5, "Lamp" .. key_2, v4 / 2 + 12 + (key_2 - 1) * (v4 + 7.5), v4 / 2 + 7, v4, v4, 2, color.wood2, 0, 0.5)
+L0406:             v6.AnchorPoint = new(0.5, 0.5)
+L0407: 
+L0408:             tbl[key_2] = {
+L0409:                 root = v6,
+L0410:                 edge = Skin.stroke(v6, 2.5, Skin.rider(key_2)),
+L0411:                 zoom = Skin.zoom(v6),
+L0412:                 text = Skin.label(v6, "Letter", 0, 0, v4, v4, 2, value, floor(v4 * 0.86), Skin.rider(key_2), {
+L0413:                     min = 8
+L0414:                 })
+L0415:             }
+L0416:         end
+L0417:         local tbl_2 = {
+L0418:             0.28,
+L0419:             0.68,
+L0420:             1.08,
+L0421:             1.48
+L0422:         }
+L0423:         return function(param1, callback)
+L0424:             for key, value in ipairs(tbl) do
+L0425:                 local v4 = tbl_2[key] <= param1
+L0426:                 local root = value.root
+L0427:                 local backgroundColor3
+L0428:                 if v4 then
+L0429:                     backgroundColor3 = color.green
+L0430:                 else
+L0431:                     backgroundColor3 = color.wood2
+L0432:                 end
+L0433:                 root.BackgroundColor3 = backgroundColor3
+L0434:                 local text = value.text
+L0435:                 local ink
+L0436:                 if v4 then
+L0437:                     ink = color.ink
+L0438:                 else
+L0439:                     ink = Skin.rider(key)
+L0440:                 end
+L0441:                 text.TextColor3 = ink
+L0442:                 local edge = value.edge
+L0443:                 local cream
+L0444:                 if v4 then
+L0445:                     cream = color.cream
+L0446:                 else
+L0447:                     cream = Skin.rider(key)
+L0448:                 end
+L0449:                 edge.Color = cream
+L0450:                 value.zoom.Scale = (not v4 or Skin.still()) and 1 or exp(-(param1 - tbl_2[key]) * 9) * 0.5 + 1
+L0451:                 if v4 then
+L0452:                     callback("lamp" .. key, function()
+L0453:                         Skin.cue("click", 0.6)
+L0454:                     end)
+L0455:                 end
+L0456:             end
+L0457:             local total = 0.1 * unit((param1 - 0.28) / 0.4) + 0.16 * unit((param1 - 0.68) / 0.4) + 0.22 * unit((param1 - 1.08) / 0.4)
+L0458:             if tbl_2[4] <= param1 then
+L0459:                 total = total + (1 - total) * soft(1.48, 1.62, param1) ^ 2
+L0460:             end
+L0461:             v1.doors(total)
+L0462:             local v4 = param1 - 1.62
+L0463:             if v4 > 0 then
+L0464:                 callback("slam", function()
+L0465:                     Skin.cue("thud", 0.8)
+L0466:                 end)
+L0467:             end
+L0468:             v1.door.Position = fromOffset(v1.side + ((not (v4 > 0) or Skin.still()) and 0 or sin(v4 * 50) * 4 * exp(-v4 * 5)), 0)
+L0469:             v2.place(4.6 - 2.6 * unit(param1 / 1.7), 0, param1)
+L0470:             local press = v3.press
+L0471:             local v5
+L0472:             if param1 >= 0.28 and param1 < 1.7 then
+L0473:                 local v6 = sin((param1 - 0.28) / 0.4 * 3.141592653589793 + 1.5707963267948966)
+L0474:                 v5 = math.abs(v6) * 0.5 + 0.5
+L0475:             else
+L0476:                 v5 = 0.2
+L0477:             end
+L0478:             press(v5)
+L0479:         end
+L0480:     end,
+L0481:     function(param1, param2, param3)
+L0482:         local v1 = Skin.fill(param1, "Stage", 0, 0, param2, param3, 2, color.white, 0, 10)
+L0483:         Skin.gradient(v1, fromRGB(64, 44, 28), color.deep)
+L0484:         v1.ClipsDescendants = true
+L0485:         local v2 = param3 * 1.9 < param2 and 20 or 10
+L0486:         local v3 = 100 / v2
+L0487:         local v4 = min((param2 - 24) / v2, (param3 - 16) / v3)
+L0488:         local v5 = (param2 - v4 * v2) / 2
+L0489:         local v6 = (param3 - v4 * v3) / 2
+L0490:         local tbl = {}
+L0491:         for i = 1, 100 do
+L0492:             local v7 = Skin.picture(v1, "P" .. i, { "icons", "person" }, v5 + (i - 1) % v2 * v4 + 1, v6 + (i - 1) // v2 * v4 + 1, v4 - 2, v4 - 2, 3)
+L0493: 
+L0494:             tbl[i] = {
+L0495:                 g = v7,
+L0496:                 x = v7.Position.X.Offset,
+L0497:                 y = v7.Position.Y.Offset,
+L0498:                 rank = i * 61 % 101
+L0499:             }
+L0500:         end
+L0501:         local v7 = Skin.fill(v1, "Band", 0, param3 / 2, param2, min(96, param3 * 0.5), 6, color.ink, 0.24)
+L0502:         v7.AnchorPoint = new(0, 0.5)
+L0503:         local v8 = min(96, param3 * 0.5)
+L0504:         Skin.fill(v7, "Line", 0, (v8 - 2) * 0, param2, 2, 1, color.brass)
+L0505:         Skin.fill(v7, "Line", 0, (v8 - 2) * 1, param2, 2, 1, color.brass)
+L0506:         local v9 = Skin.label(v7, "Big", 0, 0, param2, v8, 2, "32 / 100", floor(v8 * 1.02), color.gold, {
+L0507:             line = 4.5
+L0508:         })
+L0509:         local v10 = Skin.zoom(v9)
+L0510:         return function(param1, callback)
+L0511:             for _, value in ipairs(tbl) do
+L0512:                 local v1 = value.rank <= 32
+L0513:                 local v2 = param1 - (0.25 + (value.rank - 32) / 69 * 1.05)
+L0514:                 if v1 then
+L0515:                     local g = value.g
+L0516:                     local x = value.x
+L0517:                     local y = value.y
+L0518:                     local v3
+L0519:                     if param1 > 1.3 and not Skin.still() then
+L0520:                         local v4 = sin(param1 * 5 + value.rank)
+L0521:                         v3 = math.abs(v4) * 4
+L0522:                     else
+L0523:                         v3 = 0
+L0524:                     end
+L0525:                     g.Position = fromOffset(x, y - v3)
+L0526:                     local g_2 = value.g
+L0527:                     local white
+L0528:                     if param1 > 1.3 then
+L0529:                         white = fromRGB(255, 226, 150)
+L0530:                     else
+L0531:                         white = color.white
+L0532:                     end
+L0533:                     g_2.ImageColor3 = white
+L0534:                 elseif v2 > 0 then
+L0535:                     local v3 = unit(v2 / 0.3)
+L0536:                     value.g.ImageTransparency = 0.9 * v3
+L0537:                     value.g.Position = fromOffset(value.x, value.y + (Skin.still() and 0 or 16 * v3 * v3))
+L0538:                 end
+L0539:             end
+L0540:             v7.Visible = param1 > 1.35
+L0541:             if param1 > 1.35 then
+L0542:                 v10.Scale = max(0.01, Skin.still() and 1 or over((param1 - 1.35) / 0.3))
+L0543:                 callback("big", function()
+L0544:                     Skin.cue("thud", 0.8)
+L0545:                     Skin.buzz("knock")
+L0546:                 end)
+L0547:             end
+L0548:         end
+L0549:     end
+L0550: }
+L0551: 
+L0552: local function lay()
+L0553:     if not v2 then return end
+L0554:     local v3 = Skin.screen()
+L0555:     local AbsoluteSize = v1.AbsoluteSize
+L0556:     local v4
+L0557:     if AbsoluteSize.X > 60 then
+L0558:         v4 = AbsoluteSize.X
+L0559:     else
+L0560:         v4 = v3.w
+L0561:     end
+L0562:     local v5
+L0563:     if AbsoluteSize.Y > 60 then
+L0564:         v5 = AbsoluteSize.Y
+L0565:     else
+L0566:         v5 = v3.h
+L0567:     end
+L0568:     v2.scale.Scale = min(v3.s, v4 * 0.97 / v2.w, v5 * 0.955 / v2.h)
+L0569:     Skin.reletter(v2.root)
+L0570: end
+L0571: 
+L0572: local function riders()
+L0573:     if not v2 then return end
+L0574:     local v1 = #tbl
+L0575:     for key, value in ipairs(v2.seats) do
+L0576:         local v4 = tbl[key]
+L0577:         value.root.Visible = key <= v3
+L0578:         if v4 and not value.id then
+L0579:             Skin.pop(value.root, 0.2, 0.3)
+L0580:             Skin.cue("ding", 0.4)
+L0581:         end
+L0582:         local id
+L0583:         if v4 then
+L0584:             id = v4.id
+L0585:         else
+L0586:             id = v4
+L0587:         end
+L0588:         value.id = id
+L0589:         value.fill.BackgroundTransparency = v4 and 0 or 0.8
+L0590:         local fill = value.fill
+L0591:         local ink
+L0592:         if v4 then
+L0593:             ink = Skin.rider(key)
+L0594:         else
+L0595:             ink = color.ink
+L0596:         end
+L0597:         fill.BackgroundColor3 = ink
+L0598:         local edge = value.edge
+L0599:         local edge_2 = value.edge
+L0600:         local v5
+L0601:         if v4 then
+L0602:             v5 = color.ink
+L0603:         else
+L0604:             v5 = color.dim
+L0605:         end
+L0606:         edge.Color = v5
+L0607: 
+L0608:         edge_2.Transparency = v4 and 0 or 0.3
+L0609:         Skin.write(value.text, not v4 and "" or Skin.letter(v4.name))
+L0610:     end
+L0611:     Skin.write(v2.count, string.format("%d / %d", max(1, v1), v3))
+L0612: end
+L0613: 
+L0614: local function finish(param1)
+L0615:     if not v2 then return end
+L0616:     local v1 = v2
+L0617:     v2 = nil
+L0618:     Skin.unloop("Cards")
+L0619:     if v1.off then
+L0620:         v1.off()
+L0621:     end
+L0622:     if v1.screen then
+L0623:         v1.screen()
+L0624:     end
+L0625:     Input.unblock("cards")
+L0626:     local shade = v1.shade
+L0627:     local shade_2 = v1.shade
+L0628: 
+L0629:     shade.Modal = false
+L0630: 
+L0631:     shade_2.Active = false
+L0632:     Skin.tween(v1.shade, 0.14, {
+L0633:         BackgroundTransparency = 1
+L0634:     })
+L0635:     if not Skin.still() then
+L0636:         Skin.tween(Skin.zoom(v1.pop), 0.13, {
+L0637:             Scale = 0.8
+L0638:         }, Enum.EasingStyle.Back, Enum.EasingDirection.In)
+L0639:     end
+L0640:     task.delay(0.13, function()
+L0641:         v1.root:Destroy()
+L0642:         v1.shade:Destroy()
+L0643:     end)
+L0644:     if not v1.done then return end
+L0645:     local done = v1.done
+L0646:     local success, result = pcall(done, param1)
+L0647:     if not success then
+L0648:         warn("[CTE3 cards] " .. tostring(result))
+L0649:     end
+L0650: end
+L0651: 
+L0652: local function turn(param1)
+L0653:     local v1 = v2
+L0654:     if not v1 then return end
+L0655:     local v3 = #tbl <= 1
+L0656:     local v4 = param1 == 3 and v3 and 4 or param1
+L0657:     if v4 > 4 then
+L0658:         finish("read")
+L0659:     else
+L0660:         v1.dots[3].Visible = not v3
+L0661:         v1.spot = v1.spot or v1.dots[4].Position
+L0662:         local v5 = v1.dots[4]
+L0663:         local position
+L0664:         if v3 then
+L0665:             position = v1.dots[3].Position
+L0666:         else
+L0667:             position = v1.spot
+L0668:         end
+L0669:         v5.Position = position
+L0670:         local v6 = os.clock()
+L0671: 
+L0672:         v1.n = v4
+L0673:         v1.from = v6
+L0674:         v1.told = {}
+L0675:         if v1.picture then
+L0676:             v1.picture:Destroy()
+L0677:         end
+L0678:         v1.picture = node("Frame", v1.plate, "Picture", v1.px, v1.py, v1.pw, v1.ph, 5)
+L0679:         local v7 = tbl_2[v4]
+L0680:         local picture = v1.picture
+L0681:         local pw = v1.pw
+L0682:         local ph = v1.ph
+L0683:         local success, result = pcall(v7, picture, pw, ph)
+L0684:         local v8
+L0685:         if success then
+L0686:             v8 = result
+L0687:         else
+L0688:             v8 = nil
+L0689:         end
+L0690:         v1.step = v8
+L0691:         if not success then
+L0692:             warn("[CTE3 cards] " .. tostring(result))
+L0693:         end
+L0694:         local v9 = Skin.fill(v1.picture, "Rim", 0, 0, v1.pw, v1.ph, 20, color.ink, 1, 10)
+L0695:         Skin.stroke(v9, 2.5, color.brass)
+L0696:         local head = v1.head
+L0697:         local textColor3
+L0698:         if v4 == 2 then
+L0699:             textColor3 = color.red
+L0700:         elseif v4 == 1 then
+
+=== CLIENT Roof ===
+[LINES 1..500 of 717]
+L0001: local Stage = require(script.Parent:WaitForChild("Stage"))
+L0002: local View = require(script.Parent:WaitForChild("View"))
+L0003: local new = Vector3.new
+L0004: local new_2 = CFrame.new
+L0005: local fromRGB = Color3.fromRGB
+L0006: local rad = math.rad
+L0007: local Material = Enum.Material
+L0008: local v1 = fromRGB(66, 59, 56)
+L0009: local v2 = fromRGB(34, 30, 30)
+L0010: local v3 = fromRGB(104, 58, 42)
+L0011: local v4 = fromRGB(186, 138, 44)
+L0012: local v5 = fromRGB(176, 130, 66)
+L0013: local angles = CFrame.Angles(0, 0, 1.5707963267948966)
+L0014: local angles_2 = CFrame.Angles(0, 1.5707963267948966, 0)
+L0015: local module = {}
+L0016: local Model
+L0017: local tbl = {}
+L0018: 
+L0019: local function part(name, size, param3, color, param5, shape)
+L0020:     local Part = Instance.new("Part")
+L0021:     Part.Name = name
+L0022:     Part.Anchored = true
+L0023:     Part.CanCollide = false
+L0024:     Part.CanQuery = false
+L0025:     Part.CanTouch = false
+L0026:     Part.CastShadow = false
+L0027:     if shape then
+L0028:         Part.Shape = shape
+L0029:     end
+L0030:     local v1 = Stage.cf * param3
+L0031:     local v2 = param5 or Material.Metal
+L0032: 
+L0033:     Part.Size = size
+L0034:     Part.CFrame = v1
+L0035:     Part.Color = color
+L0036:     Part.Material = v2
+L0037:     Part.Parent = Model
+L0038:     return Part
+L0039: end
+L0040: 
+L0041: local function pipe(name, param2, param3, param4, color)
+L0042:     local size = new(param2, param3, param3)
+L0043:     local Metal = Material.Metal
+L0044:     local Cylinder = Enum.PartType.Cylinder
+L0045:     local Part = Instance.new("Part")
+L0046:     Part.Name = name
+L0047:     Part.Anchored = true
+L0048:     Part.CanCollide = false
+L0049:     Part.CanQuery = false
+L0050:     Part.CanTouch = false
+L0051:     Part.CastShadow = false
+L0052:     if Cylinder then
+L0053:         Part.Shape = Cylinder
+L0054:     end
+L0055:     local v1 = Stage.cf * param4
+L0056:     local v2 = Metal or Material.Metal
+L0057: 
+L0058:     Part.Size = size
+L0059:     Part.CFrame = v1
+L0060:     Part.Color = color
+L0061:     Part.Material = v2
+L0062:     Part.Parent = Model
+L0063:     return Part
+L0064: end
+L0065: 
+L0066: local function light(param1, color, range, brightness)
+L0067:     local v1 = new_2(param1)
+L0068:     local Glow = Instance.new("Part")
+L0069:     Glow.Name = "Glow"
+L0070:     Glow.Anchored = true
+L0071:     Glow.CanCollide = false
+L0072:     Glow.CanQuery = false
+L0073:     Glow.CanTouch = false
+L0074:     Glow.CastShadow = false
+L0075:     local v2 = Stage.cf * v1
+L0076:     local Metal = Material.Metal
+L0077: 
+L0078:     Glow.Size = Vector3.new(0.4, 0.4, 0.4)
+L0079:     Glow.CFrame = v2
+L0080:     Glow.Color = color
+L0081:     Glow.Material = Metal
+L0082:     Glow.Parent = Model
+L0083:     Glow.Transparency = 1
+L0084:     local PointLight = Instance.new("PointLight")
+L0085:     PointLight.Color = color
+L0086:     PointLight.Range = range
+L0087:     PointLight.Brightness = brightness
+L0088:     PointLight.Shadows = false
+L0089:     PointLight.Parent = Glow
+L0090: end
+L0091: 
+L0092: function module.clear()
+L0093:     if Model then
+L0094:         Model:Destroy()
+L0095:     end
+L0096:     Model = nil
+L0097:     table.clear(tbl)
+L0098: end
+L0099: 
+L0100: function module.build()
+L0101:     module.clear()
+L0102:     if not Stage.folder then return end
+L0103:     Model = Instance.new("Model")
+L0104:     local v6 = Model
+L0105:     local v7 = Model
+L0106:     local folder = Stage.folder
+L0107: 
+L0108:     v6.Name = "Roof"
+L0109: 
+L0110:     v7.Parent = folder
+L0111:     local hatch = Stage.Config.hatch
+L0112:     local v8 = hatch and hatch.at or Vector3.new(0, 11, 3.5)
+L0113:     local v9 = (hatch and hatch.size or 4.6) / 2 + 0.25
+L0114:     local v10 = Stage.Config.roof or 12
+L0115:     for _, value in ipairs({
+L0116:         {
+L0117:             -10.4,
+L0118:             v8.X - v9,
+L0119:             -10.4,
+L0120:             10.4
+L0121:         },
+L0122:         {
+L0123:             v8.X + v9,
+L0124:             10.4,
+L0125:             -10.4,
+L0126:             10.4
+L0127:         },
+L0128:         {
+L0129:             v8.X - v9,
+L0130:             v8.X + v9,
+L0131:             -10.4,
+L0132:             v8.Z - v9
+L0133:         },
+L0134:         {
+L0135:             v8.X - v9,
+L0136:             v8.X + v9,
+L0137:             v8.Z + v9,
+L0138:             10.4
+L0139:         }
+L0140:     }) do
+L0141:         local size = new(value[2] - value[1], 0.3, value[4] - value[3])
+L0142:         local v11 = new_2((value[1] + value[2]) / 2, v10 - 0.15, (value[3] + value[4]) / 2)
+L0143:         local DiamondPlate = Material.DiamondPlate
+L0144:         local Plate = Instance.new("Part")
+L0145:         Plate.Name = "Plate"
+L0146:         Plate.Anchored = true
+L0147:         Plate.CanCollide = false
+L0148:         Plate.CanQuery = false
+L0149:         Plate.CanTouch = false
+L0150:         Plate.CastShadow = false
+L0151:         local v12 = Stage.cf * v11
+L0152:         local v13 = DiamondPlate or Material.Metal
+L0153: 
+L0154:         Plate.Size = size
+L0155:         Plate.CFrame = v12
+L0156:         Plate.Color = v1
+L0157:         Plate.Material = v13
+L0158:         Plate.Parent = Model
+L0159:     end
+L0160:     local v11 = 15.1 - v10
+L0161:     local v12 = v9 * 2 + 0.3
+L0162:     for _, value in ipairs({ -1, 1 }) do
+L0163:         local size = new(0.3, v11, v12)
+L0164:         local v13 = new_2(v8.X + value * (v9 + 0.02), v10 + v11 / 2, v8.Z)
+L0165:         local CorrodedMetal = Material.CorrodedMetal
+L0166:         local Box = Instance.new("Part")
+L0167:         Box.Name = "Box"
+L0168:         Box.Anchored = true
+L0169:         Box.CanCollide = false
+L0170:         Box.CanQuery = false
+L0171:         Box.CanTouch = false
+L0172:         Box.CastShadow = false
+L0173:         local v14 = Stage.cf * v13
+L0174:         local v15 = CorrodedMetal or Material.Metal
+L0175: 
+L0176:         Box.Size = size
+L0177:         Box.CFrame = v14
+L0178:         Box.Color = v3
+L0179:         Box.Material = v15
+L0180:         Box.Parent = Model
+L0181:         local size_2 = new(v12, v11, 0.3)
+L0182:         local v16 = new_2(v8.X, v10 + v11 / 2, v8.Z + value * (v9 + 0.02))
+L0183:         local CorrodedMetal_2 = Material.CorrodedMetal
+L0184:         local Box_2 = Instance.new("Part")
+L0185:         Box_2.Name = "Box"
+L0186:         Box_2.Anchored = true
+L0187:         Box_2.CanCollide = false
+L0188:         Box_2.CanQuery = false
+L0189:         Box_2.CanTouch = false
+L0190:         Box_2.CastShadow = false
+L0191:         local v17 = Stage.cf * v16
+L0192:         local v18 = CorrodedMetal_2 or Material.Metal
+L0193: 
+L0194:         Box_2.Size = size_2
+L0195:         Box_2.CFrame = v17
+L0196:         Box_2.Color = v3
+L0197:         Box_2.Material = v18
+L0198:         Box_2.Parent = Model
+L0199:         local size_3 = new(0.36, 0.3, v12 + 0.06)
+L0200:         local v19 = new_2(v8.X + value * (v9 + 0.02), 15.1, v8.Z)
+L0201:         local Rim = Instance.new("Part")
+L0202:         Rim.Name = "Rim"
+L0203:         Rim.Anchored = true
+L0204:         Rim.CanCollide = false
+L0205:         Rim.CanQuery = false
+L0206:         Rim.CanTouch = false
+L0207:         Rim.CastShadow = false
+L0208:         local v20 = Stage.cf * v19
+L0209:         local Metal = Material.Metal
+L0210: 
+L0211:         Rim.Size = size_3
+L0212:         Rim.CFrame = v20
+L0213:         Rim.Color = v4
+L0214:         Rim.Material = Metal
+L0215:         Rim.Parent = Model
+L0216:         local size_4 = new(v12 + 0.06, 0.3, 0.36)
+L0217:         local v21 = new_2(v8.X, 15.1, v8.Z + value * (v9 + 0.02))
+L0218:         local Rim_2 = Instance.new("Part")
+L0219:         Rim_2.Name = "Rim"
+L0220:         Rim_2.Anchored = true
+L0221:         Rim_2.CanCollide = false
+L0222:         Rim_2.CanQuery = false
+L0223:         Rim_2.CanTouch = false
+L0224:         Rim_2.CastShadow = false
+L0225:         local v22 = Stage.cf * v21
+L0226:         local Metal_2 = Material.Metal
+L0227: 
+L0228:         Rim_2.Size = size_4
+L0229:         Rim_2.CFrame = v22
+L0230:         Rim_2.Color = v4
+L0231:         Rim_2.Material = Metal_2
+L0232:         Rim_2.Parent = Model
+L0233:         for _, value_2 in ipairs({
+L0234:             -0.68,
+L0235:             -0.23,
+L0236:             0.23,
+L0237:             0.68
+L0238:         }) do
+L0239:             local v23 = new_2(v8.X + value * (v9 + 0.02), 15.1, v8.Z + value_2 * v9)
+L0240:             local Stripe = Instance.new("Part")
+L0241:             Stripe.Name = "Stripe"
+L0242:             Stripe.Anchored = true
+L0243:             Stripe.CanCollide = false
+L0244:             Stripe.CanQuery = false
+L0245:             Stripe.CanTouch = false
+L0246:             Stripe.CastShadow = false
+L0247:             local v24 = Stage.cf * v23
+L0248:             local Metal_3 = Material.Metal
+L0249: 
+L0250:             Stripe.Size = Vector3.new(0.38, 0.32, 0.5)
+L0251:             Stripe.CFrame = v24
+L0252:             Stripe.Color = v2
+L0253:             Stripe.Material = Metal_3
+L0254:             Stripe.Parent = Model
+L0255:             local v25 = new_2(v8.X + value_2 * v9, 15.1, v8.Z + value * (v9 + 0.02))
+L0256:             local Stripe_2 = Instance.new("Part")
+L0257:             Stripe_2.Name = "Stripe"
+L0258:             Stripe_2.Anchored = true
+L0259:             Stripe_2.CanCollide = false
+L0260:             Stripe_2.CanQuery = false
+L0261:             Stripe_2.CanTouch = false
+L0262:             Stripe_2.CastShadow = false
+L0263:             local v26 = Stage.cf * v25
+L0264:             local Metal_4 = Material.Metal
+L0265: 
+L0266:             Stripe_2.Size = Vector3.new(0.5, 0.32, 0.38)
+L0267:             Stripe_2.CFrame = v26
+L0268:             Stripe_2.Color = v2
+L0269:             Stripe_2.Material = Metal_4
+L0270:             Stripe_2.Parent = Model
+L0271:         end
+L0272:     end
+L0273:     local v13 = new(v8.X, v10 + 0.6, v8.Z)
+L0274:     local v14 = fromRGB(255, 188, 112)
+L0275:     local v15 = new_2(v13)
+L0276:     local Glow = Instance.new("Part")
+L0277:     Glow.Name = "Glow"
+L0278:     Glow.Anchored = true
+L0279:     Glow.CanCollide = false
+L0280:     Glow.CanQuery = false
+L0281:     Glow.CanTouch = false
+L0282:     Glow.CastShadow = false
+L0283:     local v16 = Stage.cf * v15
+L0284:     local Metal = Material.Metal
+L0285: 
+L0286:     Glow.Size = Vector3.new(0.4, 0.4, 0.4)
+L0287:     Glow.CFrame = v16
+L0288:     Glow.Color = v14
+L0289:     Glow.Material = Metal
+L0290:     Glow.Parent = Model
+L0291:     Glow.Transparency = 1
+L0292:     local PointLight = Instance.new("PointLight")
+L0293:     PointLight.Color = v14
+L0294:     PointLight.Range = 9
+L0295:     PointLight.Brightness = 1.5
+L0296:     PointLight.Shadows = false
+L0297:     PointLight.Parent = Glow
+L0298:     for i = -2, 2 do
+L0299:         local tbl_2 = {}
+L0300:         local v17 = v9 * 2
+L0301:         local v18 = new_2(v8.X + i * v9 / 2.6, 15.16, v8.Z) * angles_2
+L0302:         local size = new(v17, 0.16, 0.16)
+L0303:         local Metal_2 = Material.Metal
+L0304:         local Cylinder = Enum.PartType.Cylinder
+L0305:         local Bar = Instance.new("Part")
+L0306:         Bar.Name = "Bar"
+L0307:         Bar.Anchored = true
+L0308:         Bar.CanCollide = false
+L0309:         Bar.CanQuery = false
+L0310:         Bar.CanTouch = false
+L0311:         Bar.CastShadow = false
+L0312:         if Cylinder then
+L0313:             Bar.Shape = Cylinder
+L0314:         end
+L0315:         local v19 = Stage.cf * v18
+L0316:         local v20 = Metal_2 or Material.Metal
+L0317: 
+L0318:         Bar.Size = size
+L0319:         Bar.CFrame = v19
+L0320:         Bar.Color = v1
+L0321:         Bar.Material = v20
+L0322:         Bar.Parent = Model
+L0323:         tbl_2[1], tbl_2[2] = Bar, new_2(v8.X + i * v9 / 2.6, 15.16, v8.Z) * angles_2
+L0324:         table.insert(tbl, tbl_2)
+L0325:     end
+L0326:     for _, value in ipairs({ -0.5, 0.5 }) do
+L0327:         local tbl_2 = {}
+L0328:         local v17 = v9 * 2
+L0329:         local v18 = new_2(v8.X, 15.2, v8.Z + value * v9)
+L0330:         local size = new(v17, 0.2, 0.2)
+L0331:         local Metal_2 = Material.Metal
+L0332:         local Cylinder = Enum.PartType.Cylinder
+L0333:         local Bar = Instance.new("Part")
+L0334:         Bar.Name = "Bar"
+L0335:         Bar.Anchored = true
+L0336:         Bar.CanCollide = false
+L0337:         Bar.CanQuery = false
+L0338:         Bar.CanTouch = false
+L0339:         Bar.CastShadow = false
+L0340:         if Cylinder then
+L0341:             Bar.Shape = Cylinder
+L0342:         end
+L0343:         local v19 = Stage.cf * v18
+L0344:         local v20 = Metal_2 or Material.Metal
+L0345: 
+L0346:         Bar.Size = size
+L0347:         Bar.CFrame = v19
+L0348:         Bar.Color = v1
+L0349:         Bar.Material = v20
+L0350:         Bar.Parent = Model
+L0351:         do
+L0352:             local results = table.pack(Bar, new_2(v8.X, 15.2, v8.Z + value * v9))
+L0353:             table.move(results, 1, results.n, 1, tbl_2)
+L0354:         end
+L0355:         table.insert(tbl, tbl_2)
+L0356:     end
+L0357:     for _, value in ipairs({ -3, -4.2 }) do
+L0358:         local v17 = new_2(0, v10 + 1, value)
+L0359:         local CorrodedMetal = Material.CorrodedMetal
+L0360:         local Beam = Instance.new("Part")
+L0361:         Beam.Name = "Beam"
+L0362:         Beam.Anchored = true
+L0363:         Beam.CanCollide = false
+L0364:         Beam.CanQuery = false
+L0365:         Beam.CanTouch = false
+L0366:         Beam.CastShadow = false
+L0367:         local v18 = Stage.cf * v17
+L0368:         local v19 = CorrodedMetal or Material.Metal
+L0369: 
+L0370:         Beam.Size = Vector3.new(17.6, 1.1, 0.36)
+L0371:         Beam.CFrame = v18
+L0372:         Beam.Color = v3
+L0373:         Beam.Material = v19
+L0374:         Beam.Parent = Model
+L0375:     end
+L0376:     for _, value in ipairs({ -1, 1 }) do
+L0377:         local v17 = new_2(value * 8.5, v10 + 0.85, -3.6)
+L0378:         local Post = Instance.new("Part")
+L0379:         Post.Name = "Post"
+L0380:         Post.Anchored = true
+L0381:         Post.CanCollide = false
+L0382:         Post.CanQuery = false
+L0383:         Post.CanTouch = false
+L0384:         Post.CastShadow = false
+L0385:         local v18 = Stage.cf * v17
+L0386:         local Metal_2 = Material.Metal
+L0387: 
+L0388:         Post.Size = Vector3.new(0.7, 1.7, 1.8)
+L0389:         Post.CFrame = v18
+L0390:         Post.Color = v2
+L0391:         Post.Material = Metal_2
+L0392:         Post.Parent = Model
+L0393:         for _, value_2 in ipairs({ -0.13, 0.13 }) do
+L0394:             local v19 = new_2(value_2, v10 + 25.4, -3.6 + value * 1.2) * angles
+L0395:             local Metal_3 = Material.Metal
+L0396:             local Cylinder = Enum.PartType.Cylinder
+L0397:             local Rope = Instance.new("Part")
+L0398:             Rope.Name = "Rope"
+L0399:             Rope.Anchored = true
+L0400:             Rope.CanCollide = false
+L0401:             Rope.CanQuery = false
+L0402:             Rope.CanTouch = false
+L0403:             Rope.CastShadow = false
+L0404:             if Cylinder then
+L0405:                 Rope.Shape = Cylinder
+L0406:             end
+L0407:             local v20 = Stage.cf * v19
+L0408:             local v21 = Metal_3 or Material.Metal
+L0409: 
+L0410:             Rope.Size = Vector3.new(46, 0.13, 0.13)
+L0411:             Rope.CFrame = v20
+L0412:             Rope.Color = v2
+L0413:             Rope.Material = v21
+L0414:             Rope.Parent = Model
+L0415:         end
+L0416:     end
+L0417:     local v17 = new_2(0, v10 + 2.4, -3.6)
+L0418:     local Metal_2 = Material.Metal
+L0419:     local Cylinder = Enum.PartType.Cylinder
+L0420:     local Wheel = Instance.new("Part")
+L0421:     Wheel.Name = "Wheel"
+L0422:     Wheel.Anchored = true
+L0423:     Wheel.CanCollide = false
+L0424:     Wheel.CanQuery = false
+L0425:     Wheel.CanTouch = false
+L0426:     Wheel.CastShadow = false
+L0427:     if Cylinder then
+L0428:         Wheel.Shape = Cylinder
+L0429:     end
+L0430:     local v18 = Stage.cf * v17
+L0431:     local v19 = Metal_2 or Material.Metal
+L0432: 
+L0433:     Wheel.Size = Vector3.new(0.5, 2.7, 2.7)
+L0434:     Wheel.CFrame = v18
+L0435:     Wheel.Color = v1
+L0436:     Wheel.Material = v19
+L0437:     Wheel.Parent = Model
+L0438:     local v20 = new_2(0, v10 + 2.4, -3.6)
+L0439:     local Metal_3 = Material.Metal
+L0440:     local Cylinder_2 = Enum.PartType.Cylinder
+L0441:     local Wheel_2 = Instance.new("Part")
+L0442:     Wheel_2.Name = "Wheel"
+L0443:     Wheel_2.Anchored = true
+L0444:     Wheel_2.CanCollide = false
+L0445:     Wheel_2.CanQuery = false
+L0446:     Wheel_2.CanTouch = false
+L0447:     Wheel_2.CastShadow = false
+L0448:     if Cylinder_2 then
+L0449:         Wheel_2.Shape = Cylinder_2
+L0450:     end
+L0451:     local v21 = Stage.cf * v20
+L0452:     local v22 = Metal_3 or Material.Metal
+L0453: 
+L0454:     Wheel_2.Size = Vector3.new(0.56, 2.1, 2.1)
+L0455:     Wheel_2.CFrame = v21
+L0456:     Wheel_2.Color = v2
+L0457:     Wheel_2.Material = v22
+L0458:     Wheel_2.Parent = Model
+L0459:     local v23 = new_2(0, v10 + 2.4, -3.6)
+L0460:     local Metal_4 = Material.Metal
+L0461:     local Cylinder_3 = Enum.PartType.Cylinder
+L0462:     local Hub = Instance.new("Part")
+L0463:     Hub.Name = "Hub"
+L0464:     Hub.Anchored = true
+L0465:     Hub.CanCollide = false
+L0466:     Hub.CanQuery = false
+L0467:     Hub.CanTouch = false
+L0468:     Hub.CastShadow = false
+L0469:     if Cylinder_3 then
+L0470:         Hub.Shape = Cylinder_3
+L0471:     end
+L0472:     local v24 = Stage.cf * v23
+L0473:     local v25 = Metal_4 or Material.Metal
+L0474: 
+L0475:     Hub.Size = Vector3.new(1.3, 0.6, 0.6)
+L0476:     Hub.CFrame = v24
+L0477:     Hub.Color = v5
+L0478:     Hub.Material = v25
+L0479:     Hub.Parent = Model
+L0480:     for _, value in ipairs({ -1, 1 }) do
+L0481:         for _, value_2 in ipairs({
+L0482:             -9.6,
+L0483:             -3.2,
+L0484:             3.2,
+L0485:             9.6
+L0486:         }) do
+L0487:             local v26 = new_2(value * 9.6, v10 + 1.55, value_2) * angles
+L0488:             local Metal_5 = Material.Metal
+L0489:             local Cylinder_4 = Enum.PartType.Cylinder
+L0490:             local Rail = Instance.new("Part")
+L0491:             Rail.Name = "Rail"
+L0492:             Rail.Anchored = true
+L0493:             Rail.CanCollide = false
+L0494:             Rail.CanQuery = false
+L0495:             Rail.CanTouch = false
+L0496:             Rail.CastShadow = false
+L0497:             if Cylinder_4 then
+L0498:                 Rail.Shape = Cylinder_4
+L0499:             end
+L0500:             local v27 = Stage.cf * v26
+
+=== SHARED Rules (L190..L360) ===
+[LINES 190..360 of 1463]
+L0190:     calm = 0.5,
+L0191:     rash = 0.8,
+L0192:     stand = 0.5,
+L0193:     near = 3
+L0194: }
+L0195: 
+L0196: function module.closing(param1)
+L0197:     if param1 <= 1 then
+L0198:         return T.shut
+L0199:     else
+L0200:         return T.mate
+L0201:     end
+L0202: end
+L0203: 
+L0204: function module.inside(param1, param2)
+L0205:     local v1
+L0206:     if param1 == nil or param2 == nil then
+L0207:         v1 = false
+L0208:     else
+L0209:         v1 = param1 <= param2 + T.slack
+L0210:     end
+L0211:     return v1
+L0212: end
+L0213: 
+L0214: function module.bumps(param1, param2)
+L0215:     local v1
+L0216:     if param2 + T.slack < param1 then
+L0217:         v1 = param1 <= param2 + 0.8
+L0218:     else
+L0219:         v1 = false
+L0220:     end
+L0221:     return v1
+L0222: end
+L0223: 
+L0224: local tbl = {
+L0225:     person = true,
+L0226:     friend = true,
+L0227:     double = true
+L0228: }
+L0229: 
+L0230: function module.judge(object, object_2)
+L0231:     local tbl_2 = {
+L0232:         outcome = "ok",
+L0233:         delta = 0,
+L0234:         inside = {},
+L0235:         left = {},
+L0236:         lost = {},
+L0237:         real = {},
+L0238:         doubles = {},
+L0239:         healed = {},
+L0240:         cut = {}
+L0241:     }
+L0242:     local v1 = object_2.breach or object_2.shut or (1 / 0)
+L0243:     local flag = false
+L0244:     local flag_2 = false
+L0245:     for _, value in ipairs(object.cast or {}) do
+L0246:         if value.role == "monster" then
+L0247:             flag = true
+L0248:         else
+L0249:             local flag_3 = true
+L0250:             local at
+L0251:             if tbl[value.role] and not (object_2.gone and object_2.gone[value.k]) then
+L0252:                 at = value.at
+L0253:                 if value.bait or value.lost then
+L0254:                     at = object_2.free and object_2.free[value.k] or nil
+L0255:                 end
+L0256:                 flag_3 = value.lost and not at
+L0257:             end
+L0258:             if not flag_3 then
+L0259:                 flag_2 = true
+L0260:                 local v2 = value.role == "double"
+L0261:                 local flag_4 = false
+L0262:                 if at then
+L0263:                     local v3
+L0264:                     if v2 then
+L0265:                         v3 = at <= v1
+L0266:                     else
+L0267:                         v3 = module.inside(at, v1)
+L0268:                     end
+L0269:                     flag_4 = v3
+L0270:                 end
+L0271:                 if flag_4 then
+L0272:                     local inside = tbl_2.inside
+L0273:                     local k = value.k
+L0274:                     table.insert(inside, k)
+L0275:                     if v2 then
+L0276:                         local doubles = tbl_2.doubles
+L0277:                         local k_2 = value.k
+L0278:                         table.insert(doubles, k_2)
+L0279:                     else
+L0280:                         local real = tbl_2.real
+L0281:                         local k_2 = value.k
+L0282:                         table.insert(real, k_2)
+L0283:                     end
+L0284:                     if not v2 and (value.heart or value.back or value.bait or value.lost) then
+L0285:                         local healed = tbl_2.healed
+L0286:                         local k_2 = value.k
+L0287:                         table.insert(healed, k_2)
+L0288:                     end
+L0289:                 else
+L0290:                     local left = tbl_2.left
+L0291:                     local k = value.k
+L0292:                     table.insert(left, k)
+L0293:                     if not (v2 or value.bait or value.won) then
+L0294:                         if value.mode == "scene" and not object_2.breach and v1 < (value.run or 0) then
+L0295:                             local cut = tbl_2.cut
+L0296:                             local k_2 = value.k
+L0297:                             table.insert(cut, k_2)
+L0298:                         else
+L0299:                             local lost = tbl_2.lost
+L0300:                             local k_2 = value.k
+L0301:                             table.insert(lost, k_2)
+L0302:                         end
+L0303:                     end
+L0304:                 end
+L0305:             end
+L0306:         end
+L0307:     end
+L0308:     if object_2.breach then
+L0309:         tbl_2.outcome = "breach"
+L0310:     elseif #tbl_2.lost > 0 then
+L0311:         tbl_2.outcome = "left"
+L0312:     elseif not (flag or flag_2) then
+L0313:         tbl_2.outcome = "empty"
+L0314:     end
+L0315:     local v2 = (tbl_2.outcome == "breach" or #tbl_2.lost > 0) and 1 or 0
+L0316: 
+L0317:     tbl_2.delta = clamp(min(1, #tbl_2.healed) - v2, -1, 1)
+L0318:     if object_2.shut and object_2.foe and not object_2.breach then
+L0319:         tbl_2.margin = floor((object_2.foe - object_2.shut) * 1000 + 0.5) / 1000
+L0320:     end
+L0321:     return tbl_2
+L0322: end
+L0323: 
+L0324: function module.arrives(object, param2, param3, option)
+L0325:     local v1 = module.at(object, param2)
+L0326:     if v1 <= T.gap then
+L0327:         return "shut"
+L0328:     end
+L0329:     if object.v < 0 then
+L0330:         if option == "reach" then
+L0331:             return "shut"
+L0332:         end
+L0333:         local flag = true
+L0334:         if option ~= "door" then
+L0335:             local v2
+L0336:             if param3 <= 1 then
+L0337:                 v2 = T.gripAlone
+L0338:             else
+L0339:                 v2 = T.grip
+L0340:             end
+L0341:             flag = v1 < v2
+L0342:         end
+L0343:         if flag then
+L0344:             return "grip"
+L0345:         end
+L0346:     end
+L0347:     return "breach"
+L0348: end
+L0349: 
+L0350: module.easy = {
+L0351:     door = 7,
+L0352:     late = 1,
+L0353:     first = 1,
+L0354:     taps = 3,
+L0355:     seconds = 4.5,
+L0356:     enough = 2,
+L0357:     lively = 5
+L0358: }
+L0359: 
+L0360: function module.gentle(param1, value)
