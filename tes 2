@@ -9,7 +9,7 @@
 --   [4] Fix Watcher, Dice (Jaws), Hostage Rescue, & Net-Direct Trapdoor
 --   [5] Built-in [LOG] Button: Rekam paket anomali tembus + Uncut Source
 -- ====================================================================
---[[
+
 for _, gKey in ipairs({
     "KimCloseItAllInOne3D",
     "KimAutoLiftGuard3D",
@@ -1916,4 +1916,3 @@ _G.KimCloseItAllInOne3D = {
     State = state,
     Config = cfg,
 }
-]]--
